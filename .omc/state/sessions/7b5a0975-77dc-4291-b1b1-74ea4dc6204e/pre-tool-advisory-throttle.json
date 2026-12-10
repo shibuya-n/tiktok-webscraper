@@ -1,22 +1,38 @@
 {
   "version": 1,
   "entries": {
-    "445ed27a3872b681d98190bae61ccb84954e1bc4e140df5370be958dee776b3a": {
-      "last_emitted_at_ms": 1796939287059,
-      "message": "Verify changes work after editing. Test functionality before marking complete."
-    },
-    "466399dafa2d20f60587180bad0a07358eb7f2bce724df0ff682f038ad33f5ad": {
-      "last_emitted_at_ms": 1796939270805,
-      "message": "Read multiple files in parallel when possible for faster analysis."
-    },
     "459c54e5f35d6a58dcd90d2aecc21fa6d1f35d241bc5b134c506f87dc7b6d67b": {
-      "last_emitted_at_ms": 1796939249026,
+      "last_emitted_at_ms": 1796943000883,
       "message": "Combine searches in parallel when investigating multiple patterns."
     },
     "79a93d4a2f8f50b95f852280616242fee1855dc99a3c75211917f55e72e95fae": {
-      "last_emitted_at_ms": 1796939090463,
+      "last_emitted_at_ms": 1796942799835,
       "message": "Use parallel execution for independent tasks. Use run_in_background for long operations (npm install, builds, tests)."
+    },
+    "808cb04420bcb368ab4716038ddd950b51198d0402b6cf8e965d66ca42ebccbe": {
+      "last_emitted_at_ms": 1796942747413,
+      "message": "[SLOP WARNING] Detected fallback/workaround language in this tool input. Do not make potential slop: avoid ad-hoc fallback layers, workaround shims, or environment-specific patches unless explicitly justified. For architecture concerns, consult the architect for a concrete design first. If this seems environment-specific, ask the user to confirm constraints before proceeding.\n\nVerify changes work after editing. Test functionality before marking complete."
+    },
+    "466399dafa2d20f60587180bad0a07358eb7f2bce724df0ff682f038ad33f5ad": {
+      "last_emitted_at_ms": 1796942677476,
+      "message": "Read multiple files in parallel when possible for faster analysis."
+    },
+    "445ed27a3872b681d98190bae61ccb84954e1bc4e140df5370be958dee776b3a": {
+      "last_emitted_at_ms": 1796942257748,
+      "message": "Verify changes work after editing. Test functionality before marking complete."
+    },
+    "cb48babe265a150728feef5769e5dbc2bf6e1396c52cc8583717e77da30653e2": {
+      "last_emitted_at_ms": 1796941157809,
+      "message": "[SLOP WARNING] Detected fallback/workaround language in this tool input. Do not make potential slop: avoid ad-hoc fallback layers, workaround shims, or environment-specific patches unless explicitly justified. For architecture concerns, consult the architect for a concrete design first. If this seems environment-specific, ask the user to confirm constraints before proceeding.\n\nSpawning agent: oh-my-claudecode:executor (inherit) | Task: Fix element selection and scraping steps | Active agents: 2"
+    },
+    "d09c763d72c0e4dadc3584c902bcdb4096786f3ad61dd4b64fa2cda99bd03604": {
+      "last_emitted_at_ms": 1796941129334,
+      "message": "[SLOP WARNING] Detected fallback/workaround language in this tool input. Do not make potential slop: avoid ad-hoc fallback layers, workaround shims, or environment-specific patches unless explicitly justified. For architecture concerns, consult the architect for a concrete design first. If this seems environment-specific, ask the user to confirm constraints before proceeding.\n\nSpawning agent: oh-my-claudecode:executor (inherit) | Task: Fix scrolling, page stability and anti-bot measures | Active agents: 1"
+    },
+    "a6f8233b516f218ef3c97dd388e7e7f83769004739439a8c5a5b3bc60663f2c6": {
+      "last_emitted_at_ms": 1796941109407,
+      "message": "Spawning agent: oh-my-claudecode:executor (inherit) | Task: Fix bio link extraction and Oracle domain flow"
     }
   },
-  "updated_at": "2026-12-10T21:48:07.059Z"
+  "updated_at": "2026-12-10T22:50:00.883Z"
 }

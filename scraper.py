@@ -6,12 +6,21 @@
 
 import json
 import os
+import random
 import re
 import time
 import csv
 import hashlib
 from datetime import datetime
 from playwright.sync_api import sync_playwright
+
+# Try to import playwright-stealth for better anti-detection
+try:
+    from playwright_stealth import stealth_sync
+    HAS_STEALTH = True
+except ImportError:
+    stealth_sync = None
+    HAS_STEALTH = False
 
 from scam_detector import score_video, is_scam, get_scam_reasons, get_score_label, is_scam_with_reasons
 from sheet_logger import log_to_sheet, get_log_count, check_for_duplicates
@@ -37,12 +46,113 @@ from drive_uploader import upload_json
 def _safe_print(text: str) -> str:
     """Preserve unicode for console output (emoji support)."""
     try:
+        # Test if the text can be encoded to the console's encoding
+        import sys
+        encoding = sys.stdout.encoding or 'utf-8'
+        text.encode(encoding)
         return text
     except UnicodeEncodeError:
-        return text.encode('ascii', 'replace').decode('ascii')
+        # Replace characters that can't be encoded
+        import sys
+        encoding = sys.stdout.encoding or 'utf-8'
+        return text.encode(encoding, 'replace').decode(encoding)
 
 
 class TikTokScraper:
+    # Fallback selector chains for TikTok elements (data-e2e attributes change frequently)
+    SELECTORS = {
+        "video_desc": [
+            "[data-e2e='video-desc']",
+            "[data-e2e='video-description']",
+            "div[data-e2e*='desc']",
+            "span[data-e2e*='desc']",
+        ],
+        "like_count": [
+            "[data-e2e='like-count']",
+            "[data-e2e='like'] span",
+            "button[aria-label*='like'] span",
+        ],
+        "comment_count": [
+            "[data-e2e='comment-count']",
+            "[data-e2e='comment'] span",
+            "button[aria-label*='comment'] span",
+        ],
+        "share_count": [
+            "[data-e2e='share-count']",
+            "[data-e2e='share'] span",
+            "button[aria-label*='share'] span",
+        ],
+        "user_bio": [
+            "[data-e2e='user-bio']",
+            "[data-e2e='bio']",
+            "div[data-e2e*='bio']",
+        ],
+        "user_link": [
+            "[data-e2e='user-link']",
+            "[data-e2e='bio-link']",
+            "a[data-e2e*='link']",
+        ],
+        "followers_count": [
+            "[data-e2e='followers-count']",
+            "[data-e2e='followers'] span",
+            "strong[data-e2e*='follower']",
+        ],
+        "likes_count": [
+            "[data-e2e='likes-count']",
+            "[data-e2e='likes'] span",
+            "strong[data-e2e*='like']",
+        ],
+        "ad_tag": [
+            "[data-e2e='ad-tag']",
+            "[data-e2e='ad']",
+            "div[data-e2e*='ad']",
+        ],
+        "share_icon": [
+            "[data-e2e='share-icon']",
+            "[data-e2e='share']",
+            "button[aria-label*='share']",
+        ],
+        "share_copy": [
+            "[data-e2e='share-copy']",
+            "[data-e2e='copy-link']",
+            "button:has-text('Copy link')",
+        ],
+        "hashtag": [
+            "a[href*='/tag/']",
+            "[data-e2e='video-hashtag']",
+            "a[href*='hashtag']",
+        ],
+        "author_href": [
+            "[class*='DivCreatorInfoContainer'] a[href^='/@']",
+            "[data-e2e='video-author'] a[href^='/@']",
+            "a[href^='/@'][data-e2e*='author']",
+        ],
+        "live_indicator": [
+            "a[href*='/live']",
+            "[data-e2e='live-badge']",
+            "[data-e2e='live-icon']",
+        ],
+        "ad_link": [
+            "[data-e2e='ttam-ads-cta']",
+            "[data-e2e='ad-cta']",
+            "a[data-e2e*='ad']",
+        ],
+        "author_href": [
+            "[class*='DivCreatorInfoContainer'] a[href^='/@']",
+            "a[href^='/@'][data-e2e*='author']",
+            "a[href^='/@'][class*='author']",
+        ],
+        "hashtag": [
+            "a[href*='/tag/']",
+            "a[data-e2e*='hashtag']",
+            "strong[data-e2e*='tag']",
+        ],
+        "live_indicator": [
+            "a[href*='/live']",
+            "[data-e2e*='live']",
+            "span:has-text('LIVE')",
+        ],
+    }
 
     def __init__(self):
         self.oracle = OracleRunner()  # lazy-loads model, caches scored domains
@@ -53,41 +163,74 @@ class TikTokScraper:
         print(f"\n[{timestamp}] --- Starting scan ---------------------------------------------")
 
         with sync_playwright() as p:
-            context, _, page = self._launch_browser(p)
+            browser, context, page = self._launch_browser(p)
 
             try:
                 self._open_tiktok(page)
                 self._scroll_and_scan(page)
             finally:
-                context.close()  # close context, not browser
+                try:
+                    context.close()
+                except Exception:
+                    pass
+                try:
+                    browser.close()
+                except Exception:
+                    pass
 
         total = get_log_count()
         print(f"[{datetime.now().strftime('%H:%M:%S')}] --- Scan complete. Total logged: {total} ------------------\n")
 
     def _launch_browser(self, playwright):
-        context = playwright.chromium.launch_persistent_context(
-            user_data_dir=USER_DATA_DIR,
+        # Use regular browser launch (not persistent) to avoid context issues
+        # Randomize viewport slightly to avoid fingerprinting
+        viewport_width = random.randint(1200, 1400)
+        viewport_height = random.randint(750, 900)
+
+        browser = playwright.chromium.launch(
             headless=HEADLESS,
+            args=[
+                "--disable-blink-features=AutomationControlled",
+                "--disable-dev-shm-usage",
+                "--disable-features=IsolateOrigins,site-per-process",
+                "--disable-site-isolation-trials",
+                "--no-first-run",
+                "--no-default-browser-check",
+                "--disable-extensions",
+                "--disable-component-extensions-with-background-pages",
+            ],
+        )
+        context = browser.new_context(
             user_agent=(
                 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                 "AppleWebKit/537.36 (KHTML, like Gecko) "
                 "Chrome/124.0.0.0 Safari/537.36"
-
             ),
-            viewport={"width": 1280, "height": 800},
-
+            viewport={"width": viewport_width, "height": viewport_height},
+            locale="en-US",
+            timezone_id="America/New_York",
+            permissions=["clipboard-read", "clipboard-write"],
+            color_scheme="light",
+            reduced_motion="no-preference",
         )
-        context.grant_permissions(["clipboard-read", "clipboard-write"])
-        self._load_cookies(context)
 
+        # Apply stealth if available
         page = context.new_page()
-        return context, context, page  # no separate browser object
+        if HAS_STEALTH and stealth_sync:
+            stealth_sync(page)
+
+        self._load_cookies(context)
+        return browser, context, page
 
     def _open_tiktok(self, page):
         print(f"  [BROWSER] Opening {TIKTOK_URL} ...")
-        page.goto(TIKTOK_URL)
+        page.goto(TIKTOK_URL, wait_until="domcontentloaded")
         page.wait_for_timeout(PAGE_LOAD_WAIT_MS)
-        self._dismiss_popups(page, per_selector_timeout=400)
+
+        # More robust popup dismissal with multiple passes
+        self._dismiss_popups(page, per_selector_timeout=800)
+        page.wait_for_timeout(500)
+        self._dismiss_popups(page, per_selector_timeout=500)
 
         # TikTok seems to require a genuine user gesture (a real click)
         # before it'll honor keyboard/scroll navigation on a fresh load.
@@ -95,11 +238,16 @@ class TikTokScraper:
         # two clicks on the video in quick succession is TikTok's
         # double-tap-to-like gesture, which was liking video 1 every run.
         try:
+            # Human-like mouse movement before clicking
+            page.mouse.move(random.randint(1000, 1200), random.randint(350, 450), steps=random.randint(5, 15))
+            page.wait_for_timeout(random.randint(100, 300))
             page.mouse.click(1100, 400)
-            page.wait_for_timeout(200)
+            page.wait_for_timeout(random.randint(200, 500))
         except Exception:
             pass
 
+        # Wait for feed to stabilize
+        page.wait_for_timeout(2000)
         print(f"  [BROWSER] Page loaded.")
 
     def _dismiss_popups(self, page, per_selector_timeout: int = 1000):
@@ -184,6 +332,8 @@ class TikTokScraper:
 
             if video_data['isAd']:
                 ad_link = self._get_ad_link(page)
+                # Unwrap ad link if it's a TikTok redirect wrapper
+                ad_link = _unwrap_tiktok_redirect(ad_link)
                 video_data['bio_link'] = ad_link
                 video_data['bio_link_source'] = 'ad' if ad_link else 'ad_failed'
 
@@ -238,13 +388,12 @@ class TikTokScraper:
 
     def _extract_video_data(self, page) -> dict | None:
         try:
-            # data-e2e subject to change, if they do then inspect tiktok page
-            description = self._safe_text(page, "[data-e2e='video-desc']")
+            description = self._safe_text_with_fallbacks(page, "video_desc")
             hashtags    = self._get_hashtags(page)
             author      = self._get_author(page)
-            likes       = self._safe_text(page, "[data-e2e='like-count']")
-            comments    = self._safe_text(page, "[data-e2e='comment-count']")
-            shares      = self._safe_text(page, "[data-e2e='share-count']")
+            likes       = self._safe_text_with_fallbacks(page, "like_count")
+            comments    = self._safe_text_with_fallbacks(page, "comment_count")
+            shares      = self._safe_text_with_fallbacks(page, "share_count")
             isAd        = self._find_ad(page)
 
 
@@ -330,38 +479,75 @@ class TikTokScraper:
         # pick out the truly active one — it was producing false positives.
         # Comparing the same author/caption text we're about to extract
         # guarantees the success check and the actual extraction agree.
-        old_caption = self._safe_text(page, "[data-e2e='video-desc']")
+        old_caption = self._safe_text_with_fallbacks(page, "video_desc")
         old_author = self._get_author_href(page)
 
         scrolled = False
         for attempt in range(1, max_attempts + 1):
-            page.bring_to_front()
+            try:
+                page.bring_to_front()
+            except Exception:
+                # Page may be detached - try to recover
+                try:
+                    page = page.context.pages[-1]  # Get the last active page
+                    page.bring_to_front()
+                except Exception:
+                    pass  # Continue anyway
 
             if attempt > 1:
-                # Only bother clearing stray modals on retries — the first
-                # attempt already had this done once at page load, and
-                # checking here on every single scroll was pure overhead.
-                page.keyboard.press("Escape")
+                # Only bother clearing stray modals on retries
+                try:
+                    page.keyboard.press("Escape")
+                except Exception:
+                    pass
                 self._dismiss_popups(page, per_selector_timeout=300)
 
-            page.evaluate("document.body.focus()")
+            try:
+                page.evaluate("document.body.focus()")
+            except Exception:
+                pass
 
-            if attempt == 1:
-                page.keyboard.press("ArrowDown")
-            else:
-                # Mix in a wheel scroll on later attempts in case ArrowDown
-                # alone isn't registering as real input.
-                page.mouse.wheel(0, 1000)
-                page.wait_for_timeout(150)
-                page.keyboard.press("ArrowDown")
+            # Use evaluate to scroll the feed container directly - more reliable
+            # and less likely to trigger anti-bot detection than keyboard/mouse
+            try:
+                page.evaluate("""
+                    () => {
+                        // Try to find the feed container and scroll it
+                        const feedSelectors = [
+                            '[data-e2e="feed-list"]',
+                            '.DivFeedContainer',
+                            '.FeedContainer',
+                            'main',
+                            'body'
+                        ];
+                        for (const sel of feedSelectors) {
+                            const el = document.querySelector(sel);
+                            if (el) {
+                                el.scrollTop += window.innerHeight * 0.9;
+                                return true;
+                            }
+                        }
+                        // Fallback: scroll the window
+                        window.scrollBy(0, window.innerHeight * 0.9);
+                        return true;
+                    }
+                """)
+                # Add small randomized delay to mimic human behavior
+                page.wait_for_timeout(random.randint(300, 800))
+            except Exception as e:
+                # Fallback to keyboard if evaluate fails
+                if attempt == 1:
+                    page.keyboard.press("ArrowDown")
+                else:
+                    page.mouse.wheel(0, 1000)
+                    page.wait_for_timeout(150)
+                    page.keyboard.press("ArrowDown")
 
-            # Poll for caption or author to actually change, using the same
-            # selectors extraction uses — no fixed sleep, resolves as soon
-            # as the change happens.
+            # Poll for caption or author to actually change
             deadline = time.time() + (SCROLL_WAIT_MS / 1000)
             changed = False
             while time.time() < deadline:
-                cur_caption = self._safe_text(page, "[data-e2e='video-desc']")
+                cur_caption = self._safe_text_with_fallbacks(page, "video_desc")
                 cur_author = self._get_author_href(page)
 
                 author_changed = bool(cur_author) and cur_author != old_author
@@ -475,6 +661,15 @@ class TikTokScraper:
         except Exception:
             return ""
 
+    def _safe_text_with_fallbacks(self, page, selector_key: str) -> str:
+        """Try each selector in the fallback chain until one returns text."""
+        selectors = self.SELECTORS.get(selector_key, [])
+        for sel in selectors:
+            text = self._safe_text(page, sel)
+            if text:
+                return text
+        return ""
+
     def _extract_account_page(self, page, author: str) -> dict:
         if not author:
             return {}
@@ -484,16 +679,13 @@ class TikTokScraper:
             new_page.goto(profile_url)
             new_page.wait_for_timeout(3000)
 
-            try:
-                bio = new_page.locator("[data-e2e='user-bio']").first.inner_text(timeout=3000)
-            except:
-                bio = ""
+            bio = self._safe_text_with_fallbacks(new_page, "user_bio")
 
             raw_link      = self._get_bio_link(new_page)
             link          = _unwrap_tiktok_redirect(raw_link)
             link_info     = classify_bio_link(raw_link)
-            followers     = self._safe_text(new_page, "[data-e2e='followers-count']")
-            total_likes   = self._safe_text(new_page, "[data-e2e='likes-count']")
+            followers     = self._safe_text_with_fallbacks(new_page, "followers_count")
+            total_likes   = self._safe_text_with_fallbacks(new_page, "likes_count")
 
             new_page.close()
 
@@ -520,58 +712,73 @@ class TikTokScraper:
         # Now checks whether an ad-tag element is actually present on screen,
         # same viewport-position approach as the rest of the extraction.
         try:
-            return bool(page.evaluate(
-                """(sel) => {
-                    const els = [...document.querySelectorAll(sel)];
-                    return els.some(el => {
-                        const r = el.getBoundingClientRect();
-                        return r.width > 0 && r.height > 0 &&
-                            r.top < window.innerHeight && r.bottom > 0 &&
-                            r.left < window.innerWidth && r.right > 0;
-                    });
-                }""",
-                "[data-e2e='ad-tag']"
-            ))
+            selectors = self.SELECTORS.get("ad_tag", ["[data-e2e='ad-tag']"])
+            for sel in selectors:
+                if page.evaluate(
+                    """(sel) => {
+                        const els = [...document.querySelectorAll(sel)];
+                        return els.some(el => {
+                            const r = el.getBoundingClientRect();
+                            return r.width > 0 && r.height > 0 &&
+                                r.top < window.innerHeight && r.bottom > 0 &&
+                                r.left < window.innerWidth && r.right > 0;
+                        });
+                    }""",
+                    sel
+                ):
+                    return True
+            return False
         except Exception:
             return False
     def _is_live(self, page) -> bool:
         try:
-            return bool(page.evaluate(
-                """() => {
-                    const anchors = [...document.querySelectorAll("a[href*='/live']")];
-                    return anchors.some(a => {
-                        const r = a.getBoundingClientRect();
-                        const inViewport = r.width > 0 && r.height > 0 &&
-                            r.top < window.innerHeight && r.bottom > 0 &&
-                            r.left < window.innerWidth && r.right > 0;
-                        if (!inViewport) return false;
+            # Try multiple selectors for live detection
+            live_selectors = self.SELECTORS.get("live_indicator", ["a[href*='/live']"])
+            for sel in live_selectors:
+                if page.evaluate(
+                    """(sel) => {
+                        const anchors = [...document.querySelectorAll(sel)];
+                        return anchors.some(a => {
+                            const r = a.getBoundingClientRect();
+                            const inViewport = r.width > 0 && r.height > 0 &&
+                                r.top < window.innerHeight && r.bottom > 0 &&
+                                r.left < window.innerWidth && r.right > 0;
+                            if (!inViewport) return false;
 
-                        const href = a.getAttribute('href') || '';
-                        const isLivePath = /\\/@[^/]+\\/live(\\?|$)/.test(href);
-                        const isLiveTarget = a.getAttribute('target') === 'tiktok_live_view_window';
+                            const href = a.getAttribute('href') || '';
+                            const isLivePath = /\\/@[^/]+\\/live(\\?|$)/.test(href);
+                            const isLiveTarget = a.getAttribute('target') === 'tiktok_live_view_window';
 
-                        return isLivePath && isLiveTarget;
-                    });
-                }"""
-            ))
+                            return isLivePath && isLiveTarget;
+                        });
+                    }""",
+                    sel
+                ):
+                    return True
+            return False
         except Exception:
             return False
     def _get_author_href(self, page) -> str:
         try:
-            href = page.evaluate(
-                """() => {
-                    const anchors = [...document.querySelectorAll("[class*='DivCreatorInfoContainer'] a[href^='/@']")];
-                    for (const a of anchors) {
-                        const r = a.getBoundingClientRect();
-                        const inViewport = r.width > 0 && r.height > 0 &&
-                            r.top < window.innerHeight && r.bottom > 0 &&
-                            r.left < window.innerWidth && r.right > 0;
-                        if (inViewport) return a.getAttribute('href') || "";
-                    }
-                    return "";
-                }"""
-            )
-            return href or ""
+            author_selectors = self.SELECTORS.get("author_href", ["[class*='DivCreatorInfoContainer'] a[href^='/@']"])
+            for sel in author_selectors:
+                href = page.evaluate(
+                    """(sel) => {
+                        const anchors = [...document.querySelectorAll(sel)];
+                        for (const a of anchors) {
+                            const r = a.getBoundingClientRect();
+                            const inViewport = r.width > 0 && r.height > 0 &&
+                                r.top < window.innerHeight && r.bottom > 0 &&
+                                r.left < window.innerWidth && r.right > 0;
+                            if (inViewport) return a.getAttribute('href') || "";
+                        }
+                        return "";
+                    }""",
+                    sel
+                )
+                if href:
+                    return href
+            return ""
         except Exception:
             return ""
 
@@ -584,56 +791,94 @@ class TikTokScraper:
 
     def _get_hashtags(self, page) -> list:
         try:
-            tags = page.evaluate(
-                """() => {
-                    const els = [...document.querySelectorAll("a[href*='/tag/']")];
-                    return els.filter(el => {
-                        const r = el.getBoundingClientRect();
-                        return r.width > 0 && r.height > 0 &&
-                            r.top < window.innerHeight && r.bottom > 0 &&
-                            r.left < window.innerWidth && r.right > 0;
-                    }).map(el => (el.innerText || "").trim()).filter(Boolean);
-                }"""
-            )
-            return tags or []
+            hashtag_selectors = self.SELECTORS.get("hashtag", ["a[href*='/tag/']"])
+            for sel in hashtag_selectors:
+                tags = page.evaluate(
+                    """(sel) => {
+                        const els = [...document.querySelectorAll(sel)];
+                        return els.filter(el => {
+                            const r = el.getBoundingClientRect();
+                            return r.width > 0 && r.height > 0 &&
+                                r.top < window.innerHeight && r.bottom > 0 &&
+                                r.left < window.innerWidth && r.right > 0;
+                        }).map(el => (el.innerText || "").trim()).filter(Boolean);
+                    }""",
+                    sel
+                )
+                if tags:
+                    return tags
+            return []
         except Exception:
             return []
 
     def _get_bio_link(self, page) -> str:
         try:
-            link = page.evaluate(
-                """() => {
-                    const el = document.querySelector("[data-e2e='user-link']");
-                    return el ? el.getAttribute('href') : "";
-                }"""
-            )
-            return link or ""
+            link_selectors = self.SELECTORS.get("user_link", ["[data-e2e='user-link']"])
+            for sel in link_selectors:
+                link = page.evaluate(
+                    """(sel) => {
+                        const el = document.querySelector(sel);
+                        return el ? el.getAttribute('href') : "";
+                    }""",
+                    sel
+                )
+                if link:
+                    return link
+            return ""
         except Exception:
             return ""
     def _get_video_link(self, page) -> str:
+        # First, try to get URL from address bar or data attributes (fallback before share modal)
         try:
-            index = page.evaluate(
-                """(sel) => {
-                    const els = [...document.querySelectorAll(sel)];
-                    return els.findIndex(el => {
-                        const r = el.getBoundingClientRect();
-                        return r.width > 0 && r.height > 0 &&
-                            r.top < window.innerHeight && r.bottom > 0 &&
-                            r.left < window.innerWidth && r.right > 0;
-                    });
-                }""",
-                "[data-e2e='share-icon']"
-            )
+            # Try to extract video URL from current page URL pattern
+            current_url = page.url
+            if "/video/" in current_url:
+                # Extract the video URL from the current page
+                return current_url.split("?")[0]
+        except Exception:
+            pass
+
+        # Fallback: use share modal (original fragile method)
+        try:
+            share_selectors = self.SELECTORS.get("share_icon", ["[data-e2e='share-icon']"])
+            copy_selectors = self.SELECTORS.get("share_copy", ["[data-e2e='share-copy']"])
+
+            index = -1
+            for sel in share_selectors:
+                idx = page.evaluate(
+                    """(sel) => {
+                        const els = [...document.querySelectorAll(sel)];
+                        return els.findIndex(el => {
+                            const r = el.getBoundingClientRect();
+                            return r.width > 0 && r.height > 0 &&
+                                r.top < window.innerHeight && r.bottom > 0 &&
+                                r.left < window.innerWidth && r.right > 0;
+                        });
+                    }""",
+                    sel
+                )
+                if idx != -1:
+                    index = idx
+                    break
+
             if index == -1:
                 return ""
 
-            sharebtn = page.locator("[data-e2e='share-icon']")
-            sharebtn = page.locator("[data-e2e='share-icon']").nth(index)
+            sharebtn = page.locator(share_selectors[0]).nth(index)
             sharebtn.click(timeout=5000)
 
-            copybtn = page.locator("[data-e2e='share-copy']").first
-            copybtn.click(timeout=1000)
-            page.wait_for_timeout(300)  # let the clipboard write land
+            copybtn = None
+            for sel in copy_selectors:
+                try:
+                    copybtn = page.locator(sel).first
+                    if copybtn.is_visible(timeout=1000):
+                        break
+                except Exception:
+                    continue
+
+            if copybtn:
+                copybtn.click(timeout=1000)
+                page.wait_for_timeout(300)
 
             link = page.evaluate("() => navigator.clipboard.readText()")
 
@@ -644,13 +889,18 @@ class TikTokScraper:
             return ""
     def _get_ad_link(self, page) -> str:
         try:
-            link = page.evaluate(
-                """() => {
-                    const el = document.querySelector("[data-e2e='ttam-ads-cta']");
-                    return el ? el.getAttribute('href') : "";
-                }"""
-            )
-            return link or ""
+            ad_selectors = self.SELECTORS.get("ad_link", ["[data-e2e='ttam-ads-cta']"])
+            for sel in ad_selectors:
+                link = page.evaluate(
+                    """(sel) => {
+                        const el = document.querySelector(sel);
+                        return el ? el.getAttribute('href') : "";
+                    }""",
+                    sel
+                )
+                if link:
+                    return link
+            return ""
         except Exception:
             return ""
 

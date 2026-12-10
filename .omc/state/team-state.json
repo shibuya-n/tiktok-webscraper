@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "current_phase": "team-exec",
+  "task_description": "fix the bugs in the scraping codebase; it isn't scraping the right things; such as the bio link that gets fed into the oracle domain and classifier; i think theres also issues with the scraping steps as well; make sure the scraper automatically scrolls properly, clicks on the right elements to properly perform its tasks, and also can bypass any anti bot countermeasures from tiktok",
+  "team_name": "fix-tiktok-scraper-bugs",
+  "agent_count": "3",
+  "agent_types": "executor",
+  "fix_loop_count": "0",
+  "max_fix_loops": "3",
+  "linked_ralph": "false",
+  "stage_history": "team-plan:2026-12-10T22:15:00Z,team-prd:2026-12-10T22:17:00Z,team-exec:2026-12-10T22:18:00Z",
+  "_meta": {
+    "mode": "team",
+    "sessionId": null,
+    "updatedAt": "2026-12-10T22:20:08.114Z",
+    "updatedBy": "state_write_tool"
+  }
+}

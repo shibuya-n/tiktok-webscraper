@@ -1,0 +1,332 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1796940695759,
+  "projectRoot": "C:\\Users\\aduon\\Documents\\GitHub\\tiktok-webscraper",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml",
+          "requirements.txt"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "pip",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "browser_profile": {
+      "path": "browser_profile",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1796940695710,
+      "keyFiles": [
+        "Last Browser",
+        "Last Version",
+        "Local State",
+        "Variations"
+      ]
+    },
+    "datasets": {
+      "path": "datasets",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1796940695710,
+      "keyFiles": [
+        "majestic_million.csv",
+        "top-1m.csv",
+        "tranco_GQG5K.csv"
+      ]
+    },
+    "debug": {
+      "path": "debug",
+      "purpose": null,
+      "fileCount": 33,
+      "lastAccessed": 1796940695711,
+      "keyFiles": [
+        "stuck_005345.png",
+        "stuck_005425.png",
+        "stuck_005518.png",
+        "stuck_005625.png",
+        "stuck_005800.png"
+      ]
+    },
+    "frames": {
+      "path": "frames",
+      "purpose": null,
+      "fileCount": 1090,
+      "lastAccessed": 1796940695714,
+      "keyFiles": [
+        "clean_.riririaa_766039159565_20260922_120340.json",
+        "clean_.riririaa_766039159565_20260922_120340_f0.png",
+        "clean_.riririaa_766039159565_20260922_120340_f1.png",
+        "clean_.riririaa_766039159565_20260922_120340_f2.png",
+        "clean_ahmedmusa755_768761849202_20260922_113428.json"
+      ]
+    },
+    "oracle": {
+      "path": "oracle",
+      "purpose": null,
+      "fileCount": 11,
+      "lastAccessed": 1796940695715,
+      "keyFiles": [
+        "domains_to_crawl.txt",
+        "extract_images.py",
+        "feature_prep.py",
+        "ml_oracle_results.csv",
+        "oracle_ml_runner.py"
+      ]
+    },
+    "outputs": {
+      "path": "outputs",
+      "purpose": null,
+      "fileCount": 12,
+      "lastAccessed": 1796940695715,
+      "keyFiles": [
+        "01_missing_values.png",
+        "02_engagement_histograms.png",
+        "03_videos_per_creator.png",
+        "04_boxplots_outliers.png",
+        "05_followers_vs_likes.png"
+      ]
+    },
+    "source": {
+      "path": "source",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1796940695716,
+      "keyFiles": [
+        "pyvenv.cfg"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 6,
+      "lastAccessed": 1796940695716,
+      "keyFiles": [
+        "test_live_fetch.py",
+        "test_ml_oracle_full.py",
+        "test_ml_oracle_simple.py",
+        "test_read_csv.py",
+        "test_scam_detector.py"
+      ]
+    },
+    "venv": {
+      "path": "venv",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1796940695716,
+      "keyFiles": [
+        "pyvenv.cfg"
+      ]
+    },
+    "__pycache__": {
+      "path": "__pycache__",
+      "purpose": null,
+      "fileCount": 20,
+      "lastAccessed": 1796940695717,
+      "keyFiles": [
+        "config.cpython-311.pyc",
+        "config.cpython-312.pyc",
+        "config.cpython-313.pyc",
+        "drive_uploader.cpython-311.pyc",
+        "drive_uploader.cpython-313.pyc"
+      ]
+    },
+    "source\\Lib": {
+      "path": "source\\Lib",
+      "purpose": "Library code",
+      "fileCount": 0,
+      "lastAccessed": 1796940695719,
+      "keyFiles": []
+    },
+    "source\\Scripts": {
+      "path": "source\\Scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 23,
+      "lastAccessed": 1796940695720,
+      "keyFiles": [
+        "activate",
+        "activate.bat",
+        "activate.fish"
+      ]
+    },
+    "venv\\Lib": {
+      "path": "venv\\Lib",
+      "purpose": "Library code",
+      "fileCount": 0,
+      "lastAccessed": 1796940695720,
+      "keyFiles": []
+    },
+    "venv\\Scripts": {
+      "path": "venv\\Scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 10,
+      "lastAccessed": 1796940695720,
+      "keyFiles": [
+        "activate",
+        "activate.bat",
+        "activate.fish"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "oracle/feature_prep.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940709334,
+      "type": "file"
+    },
+    {
+      "path": "oracle/extract_images.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940712339,
+      "type": "file"
+    },
+    {
+      "path": "oracle/predict_oracle_model.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940715605,
+      "type": "file"
+    },
+    {
+      "path": "oracle/run_full_pipeline.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940718017,
+      "type": "file"
+    },
+    {
+      "path": "analysis.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940722109,
+      "type": "file"
+    },
+    {
+      "path": "drive_uploader.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940733547,
+      "type": "file"
+    },
+    {
+      "path": "link_classifier.py",
+      "accessCount": 2.9961658801963162,
+      "lastAccessed": 1796941125422,
+      "type": "file"
+    },
+    {
+      "path": "setup_profile.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940740499,
+      "type": "file"
+    },
+    {
+      "path": "sheet_logger.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940743629,
+      "type": "file"
+    },
+    {
+      "path": "tests/__init__.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940750012,
+      "type": "file"
+    },
+    {
+      "path": "tests/test_scam_detector.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940754285,
+      "type": "file"
+    },
+    {
+      "path": "tests/test_ml_oracle_simple.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940757233,
+      "type": "file"
+    },
+    {
+      "path": "tests/test_ml_oracle_full.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940760678,
+      "type": "file"
+    },
+    {
+      "path": "tests/test_live_fetch.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940764501,
+      "type": "file"
+    },
+    {
+      "path": "tests/test_read_csv.py",
+      "accessCount": 1,
+      "lastAccessed": 1796940768668,
+      "type": "file"
+    },
+    {
+      "path": "config.py",
+      "accessCount": 2.9932146093402214,
+      "lastAccessed": 1796941345660,
+      "type": "file"
+    },
+    {
+      "path": "oracle_runner.py",
+      "accessCount": 4.955521076341212,
+      "lastAccessed": 1796942489630,
+      "type": "file"
+    },
+    {
+      "path": "scraper.py",
+      "accessCount": 68.4653557055283,
+      "lastAccessed": 1796942747906,
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "accessCount": 1,
+      "lastAccessed": 1796940832496,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 13.852646080746394,
+      "lastAccessed": 1796943001668,
+      "type": "directory"
+    },
+    {
+      "path": "oracle/oracle_ml_runner.py",
+      "accessCount": 4.9996005882521395,
+      "lastAccessed": 1796941067158,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

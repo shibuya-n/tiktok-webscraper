@@ -1162,7 +1162,7 @@
     }
   },
   "linktr.ee": {
-    "ts": 1794988689.7156515,
+    "ts": 1796940312.3090777,
     "result": {
       "prob": 0.04200000315904617,
       "is_fraud": false
@@ -1187,6 +1187,34 @@
     "result": {
       "prob": 0.7799995541572571,
       "is_fraud": true
+    }
+  },
+  "schaapcitroen.nl": {
+    "ts": 1796939973.3078806,
+    "result": {
+      "prob": 0.1720000058412552,
+      "is_fraud": false
+    }
+  },
+  "it.com": {
+    "ts": 1796940335.2834852,
+    "result": {
+      "prob": 0.02800000086426735,
+      "is_fraud": false
+    }
+  },
+  "lnk.to": {
+    "ts": 1796940365.261002,
+    "result": {
+      "prob": 0.05800000578165054,
+      "is_fraud": false
+    }
+  },
+  "livekindred.com": {
+    "ts": 1796940394.6750305,
+    "result": {
+      "prob": 0.02200000174343586,
+      "is_fraud": false
     }
   }
 }

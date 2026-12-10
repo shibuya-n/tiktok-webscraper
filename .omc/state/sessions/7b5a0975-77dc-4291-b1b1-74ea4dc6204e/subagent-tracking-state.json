@@ -10,10 +10,66 @@
       "synthetic": true,
       "telemetry_status": "unmatched_stop",
       "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "a48b9cfb4aa82805b",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-10T21:52:32.605Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-10T21:52:32.605Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "acb700164c6d464c6",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-10T22:11:34.871Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-10T22:11:34.871Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "ac4039e2becc04c11",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-10T22:16:23.068Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-10T22:16:23.068Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "a8f6183b8c4e42893",
+      "agent_type": "oh-my-claudecode:executor",
+      "started_at": "2026-12-10T22:45:18.767Z",
+      "parent_mode": "team",
+      "status": "completed",
+      "completed_at": "2026-12-10T22:48:27.211Z",
+      "duration_ms": 188444
+    },
+    {
+      "agent_id": "a2142e9f98a477570",
+      "agent_type": "oh-my-claudecode:executor",
+      "started_at": "2026-12-10T22:18:54.891Z",
+      "parent_mode": "team",
+      "status": "running"
+    },
+    {
+      "agent_id": "a181adf95a8ec76a3",
+      "agent_type": "oh-my-claudecode:executor",
+      "started_at": "2026-12-10T22:19:24.761Z",
+      "parent_mode": "team",
+      "status": "running"
     }
   ],
-  "total_spawned": 0,
-  "total_completed": 1,
+  "total_spawned": 4,
+  "total_completed": 7,
   "total_failed": 0,
-  "last_updated": "2026-12-10T20:04:42.864Z"
+  "last_updated": "2026-12-10T22:48:27.244Z"
 }
