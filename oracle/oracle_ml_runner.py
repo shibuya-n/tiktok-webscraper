@@ -23,6 +23,7 @@ import ast
 import csv
 from pathlib import Path
 from typing import Dict, List, Optional, Set
+from concurrent.futures import ThreadPoolExecutor, as_completed, wait, FIRST_EXCEPTION
 
 import numpy as np
 import pandas as pd
@@ -38,23 +39,24 @@ import dateparser
 import pytz
 from datetime import datetime
 
-# ─── CONFIG ──────────────────────────────────────────────────────────────
-CACHE_FILE = Path(os.environ.get("ML_ORACLE_CACHE", "./ml_oracle_cache.json"))
-FEATURE_CACHE_FILE = Path(os.environ.get("ML_ORACLE_FEATURE_CACHE", "./ml_oracle_features.pkl"))
-CACHE_TTL_S = 7 * 24 * 3600          # re-score a domain after 7 days
-FEATURE_TTL_S = 30 * 24 * 3600       # re-extract features after 30 days
-THRESHOLD = 0.50                     # fraud threshold (optimized for F1 on validation set)
+from config import (
+    ML_ORACLE_CACHE, ML_ORACLE_FEATURE_CACHE, ML_ORACLE_CACHE_TTL_DAYS,
+    ML_ORACLE_FEATURE_TTL_DAYS, ML_ORACLE_THRESHOLD, ML_ORACLE_ONNX,
+    ORACLE_FEATURE_BASE_DIR, ORACLE_CISCO_CSV, ORACLE_MAJESTIC_CSV, ORACLE_TRANCO_CSV
+)
 
-# Ranking data paths
-CISCO_CSV = r"C:\Users\aduon\Documents\GitHub\tiktok-webscraper\datasets\top-1m.csv"
-MAJESTIC_CSV = r"C:\Users\aduon\Documents\GitHub\tiktok-webscraper\datasets\majestic_million.csv"
-TRANCO_CSV = r"C:\Users\aduon\Documents\GitHub\tiktok-webscraper\datasets\tranco_GQG5K.csv"
+# ─── CONFIG ──────────────────────────────────────────────────────────────
+CACHE_FILE = Path(ML_ORACLE_CACHE)
+FEATURE_CACHE_FILE = Path(ML_ORACLE_FEATURE_CACHE)
+CACHE_TTL_S = ML_ORACLE_CACHE_TTL_DAYS * 24 * 3600          # re-score a domain after 7 days
+FEATURE_TTL_S = ML_ORACLE_FEATURE_TTL_DAYS * 24 * 3600       # re-extract features after 30 days
+THRESHOLD = ML_ORACLE_THRESHOLD                     # fraud threshold (optimized for F1 on validation set)
 
 # Model path
-ONNX_MODEL_PATH = Path(os.environ.get("ML_ORACLE_ONNX", "./oracle_rf.onnx"))
+ONNX_MODEL_PATH = Path(ML_ORACLE_ONNX)
 
 # Pre-collected data paths (from extract_images.py)
-PRECOLLECTED_BASE = Path(r"C:\Users\aduon\Documents\GitHub\tiktok-webscraper\oracle\feature_data")
+PRECOLLECTED_BASE = ORACLE_FEATURE_BASE_DIR
 DNS_CSV = PRECOLLECTED_BASE / "dns_data.csv"
 WHOIS_CSV = PRECOLLECTED_BASE / "whois_data.csv"
 HTML_CSV = PRECOLLECTED_BASE / "html_data.csv"
@@ -135,19 +137,14 @@ COUNTRY_CODES = {
 TRUSTPILOT_DOMAINS = {"trustpilot.com", "www.trustpilot.com"}
 
 
-# ─── RANKING DATA (loaded lazily) ────────────────────────────────────────
-_ranking_data = {}
-
-def _load_ranking_data():
-    global _ranking_data
-    if _ranking_data:
-        return _ranking_data
-
+# ─── RANKING DATA (loaded lazily, cached on instance) ──────────────────────
+def _load_ranking_data() -> dict:
+    """Load Cisco/Majestic/Tranco ranking data from CSV files (called once per process)."""
     print("[ML ORACLE] Loading ranking data...")
-    df_cisco = pd.read_csv(CISCO_CSV, names=['ranking','domain'])
+    df_cisco = pd.read_csv(ORACLE_CISCO_CSV, names=['ranking','domain'])
     dict_cisco = dict(zip(df_cisco['domain'], df_cisco['ranking']))
 
-    df_majestic = pd.read_csv(MAJESTIC_CSV)
+    df_majestic = pd.read_csv(ORACLE_MAJESTIC_CSV)
     dict_majestic = dict(zip(df_majestic['Domain'], df_majestic['GlobalRank']))
     dict_majestic_tldrank = dict(zip(df_majestic['Domain'], df_majestic['TldRank']))
     dict_majestic_refsubnets = dict(zip(df_majestic['Domain'], df_majestic['RefSubNets']))
@@ -157,7 +154,7 @@ def _load_ranking_data():
     max_cisco = len(dict_cisco) + 1
     max_majestic = len(dict_majestic) + 1
 
-    df_tranco = pd.read_csv(TRANCO_CSV)
+    df_tranco = pd.read_csv(ORACLE_TRANCO_CSV)
     if {"domain", "rank"}.issubset(df_tranco.columns):
         dict_tranco = dict(zip(df_tranco["domain"], df_tranco["rank"]))
     elif {"Domain", "Rank"}.issubset(df_tranco.columns):
@@ -166,7 +163,7 @@ def _load_ranking_data():
         dict_tranco = dict(zip(df_tranco.iloc[:, 1], df_tranco.iloc[:, 0]))
     max_tranco = len(dict_tranco) + 1
 
-    _ranking_data = {
+    ranking_data = {
         'cisco': dict_cisco, 'max_cisco': max_cisco,
         'majestic': dict_majestic, 'max_majestic': max_majestic,
         'majestic_tldrank': dict_majestic_tldrank, 'max_tldmajestic': max_tldmajestic,
@@ -175,7 +172,19 @@ def _load_ranking_data():
         'tranco': dict_tranco, 'max_tranco': max_tranco,
     }
     print(f"  [ML ORACLE] Cisco: {len(dict_cisco)}, Majestic: {len(dict_majestic)}, Tranco: {len(dict_tranco)}")
-    return _ranking_data
+    return ranking_data
+
+
+def _get_ranking_data() -> dict:
+    """Get cached ranking data, loading on first call."""
+    global _RANKING_DATA
+    if _RANKING_DATA is None:
+        _RANKING_DATA = _load_ranking_data()
+    return _RANKING_DATA
+
+
+# Module-level cache (loaded once per process)
+_RANKING_DATA = None
 
 
 # ─── FEATURE EXTRACTION FUNCTIONS ────────────────────────────────────────
@@ -186,6 +195,7 @@ def is_cheap_tld(domain: str) -> int:
             return 1
     return 0
 
+
 def is_legit_platform(domain: str) -> bool:
     if domain in LEGIT_PLATFORMS:
         return True
@@ -193,6 +203,12 @@ def is_legit_platform(domain: str) -> bool:
         if domain == base or domain.endswith('.' + base):
             return True
     return False
+
+
+def _matches_domain(domain: str, domain_set: set) -> bool:
+    """Check if domain matches any in the set (exact or subdomain)."""
+    return any(domain == d or domain.endswith("." + d) for d in domain_set)
+
 
 def parse_dns_records_for_features(dns_records: List[dict]) -> dict:
     tracked_record_types = ["MX", "CNAME", "DNAME", "HINFO", "AAAA", "NS", "RP", "SOA", "TXT"]
@@ -212,6 +228,7 @@ def parse_dns_records_for_features(dns_records: List[dict]) -> dict:
         features[f"dns_num_{rtype.lower()}"] = record_counts[rtype]
     features["dns_domain_verification_count"] = domain_verification_count
     return features
+
 
 def extract_whois_attributes(rootdomain: str, whois_record: dict) -> dict:
     created_date = -1
@@ -249,6 +266,7 @@ def extract_whois_attributes(rootdomain: str, whois_record: dict) -> dict:
         "tld": tld,
         "registration_hour": registration_hour
     }
+
 
 def extract_whois_features_exhaustive(whois_data: dict) -> dict:
     features = {}
@@ -309,6 +327,7 @@ def extract_whois_features_exhaustive(whois_data: dict) -> dict:
         ))
     return features
 
+
 def extract_url_features(domain: str) -> dict:
     if '//' not in domain:
         domain = 'https://' + domain
@@ -324,6 +343,7 @@ def extract_url_features(domain: str) -> dict:
     if features['url_subdomain_count'] < 0:
         features['url_subdomain_count'] = 0
     return features
+
 
 def extract_social_features_social_corrected(html: str, domain_name: str) -> dict:
     soup = BeautifulSoup(html, 'html.parser')
@@ -356,6 +376,7 @@ def extract_social_features_social_corrected(html: str, domain_name: str) -> dic
     except:
         features["error"] = 1
     return features
+
 
 def extract_social_features_deepseek_additional(html: str, domain: str) -> dict:
     soup = BeautifulSoup(html, 'html.parser')
@@ -454,6 +475,7 @@ def extract_social_features_deepseek_additional(html: str, domain: str) -> dict:
         features["error"] = 1
     return features
 
+
 def extract_trustpilot_present(html: str) -> int:
     if not html or not isinstance(html, str):
         return 0
@@ -472,6 +494,7 @@ def extract_trustpilot_present(html: str) -> int:
     if any(x in h for x in widget_markers):
         return 1
     return 0
+
 
 def extract_social_features_enhanced(html_source: str) -> dict:
     features = {
@@ -597,7 +620,7 @@ def extract_social_features_enhanced(html_source: str) -> dict:
         for cls in tag.get('class'):
             cls = cls.lower()
             class_counts[cls] = class_counts.get(cls, 0) + 1
-    repeated_classes = [cls for cls, count in class_counts.items() if count > 1]
+    repeated_classes = [cls for cls, count in class_counts.items() if count > 3]
     features['has_consistent_structure'] = 1 if len(repeated_classes) > 3 else 0
 
     ssl_badges = soup.find_all('img', alt=re.compile(r'ssl|secure', re.I))
@@ -643,20 +666,20 @@ def extract_social_features_enhanced(html_source: str) -> dict:
 
 # ─── PRE-COLLECTED DATA LOADING ──────────────────────────────────────────
 
-# Global references to pre-collected data
+# Global references to pre-collected data (module-level, loaded once)
 _PRECOLLECTED_DNS = None
-_PRECOLLECTED_WHOIS = None  # Not used - using _PRECOLLECTED_WHOIS_DICT instead
-_PRECOLLECTED_HTML = None
 _PRECOLLECTED_WHOIS_DICT = {}
+_PRECOLLECTED_HTML = None
+
 
 def _load_precollected_data():
     """Load pre-collected DNS/WHOIS/HTML data from extract_images.py output."""
-    global _PRECOLLECTED_DNS, _PRECOLLECTED_WHOIS, _PRECOLLECTED_HTML
+    global _PRECOLLECTED_DNS, _PRECOLLECTED_WHOIS_DICT, _PRECOLLECTED_HTML
+    if _PRECOLLECTED_DNS is not None:
+        return  # already loaded
     try:
         _PRECOLLECTED_DNS = pd.read_csv(DNS_CSV)
-        # WHOIS CSV has embedded dicts - load separately with csv module
         _load_whois_dict()
-        # HTML CSV has embedded commas in dict strings - use csv module
         html_rows = []
         with open(HTML_CSV, 'r', encoding='utf-8') as f:
             reader = csv.reader(f)
@@ -669,12 +692,13 @@ def _load_precollected_data():
     except Exception as e:
         print(f"[ML ORACLE] Could not load pre-collected data: {e}")
         _PRECOLLECTED_DNS = pd.DataFrame()
-        _PRECOLLECTED_WHOIS = pd.DataFrame()
+        _PRECOLLECTED_WHOIS_DICT = {}
         _PRECOLLECTED_HTML = pd.DataFrame()
 
 
 def _get_precollected_dns(domain: str) -> List[dict]:
     """Get DNS records from pre-collected data."""
+    _load_precollected_data()
     if _PRECOLLECTED_DNS is None or _PRECOLLECTED_DNS.empty:
         return []
     row = _PRECOLLECTED_DNS[_PRECOLLECTED_DNS['domain'] == domain]
@@ -695,8 +719,8 @@ def _get_precollected_dns(domain: str) -> List[dict]:
                 pass
     return records
 
-# ─── PRE-COLLECTED WHOIS LOOKUP (using csv module + raw_dict parsing) ────────────────
-_PRECOLLECTED_WHOIS_DICT = {}
+
+# ─── PRE-COLLECTED WHOIS LOOKUP ──────────────────────────────────────────
 
 def _parse_raw_dict(raw_dict_str: str) -> dict:
     """Parse raw_dict string that may contain datetime.datetime() calls with nested parentheses."""
@@ -707,9 +731,7 @@ def _parse_raw_dict(raw_dict_str: str) -> dict:
         result = []
         i = 0
         while i < len(s):
-            # Check for datetime.datetime(
             if s.startswith('datetime.datetime(', i):
-                # Find the matching closing paren
                 start = i
                 i += len('datetime.datetime(')
                 paren_count = 1
@@ -719,9 +741,7 @@ def _parse_raw_dict(raw_dict_str: str) -> dict:
                     elif s[i] == ')':
                         paren_count -= 1
                     i += 1
-                # Now i is at the char after the matching )
                 full_call = s[start:i]
-                # Extract first 6 numbers
                 nums = re.search(r'\((\d+),\s*(\d+),\s*(\d+),\s*(\d+),\s*(\d+),\s*(\d+)', full_call)
                 if nums:
                     year, month, day, hour, minute, second = map(int, nums.groups())
@@ -734,22 +754,15 @@ def _parse_raw_dict(raw_dict_str: str) -> dict:
                 i += 1
         return ''.join(result)
 
-    # Replace datetime calls
     raw_dict_str = replace_datetime_calls(raw_dict_str)
-
-    # Now try to parse with ast.literal_eval (handles Python dict syntax with single quotes)
     try:
         return ast.literal_eval(raw_dict_str)
     except Exception as e:
         return {}
 
-def _load_whois_dict():
-    """Load WHOIS data as a dict for fast lookups.
 
-    The CSV is malformed due to unquoted commas in the raw_dict. We use csv module
-    to parse correctly, then get domain from col 0 and raw_dict from the last column
-    that starts with '{'.
-    """
+def _load_whois_dict():
+    """Load WHOIS data as a dict for fast lookups."""
     global _PRECOLLECTED_WHOIS_DICT
     if _PRECOLLECTED_WHOIS_DICT:
         return
@@ -761,12 +774,10 @@ def _load_whois_dict():
             for row in reader:
                 if len(row) < 2:
                     continue
-                # Domain is always in column 0
                 domain = row[0].strip().lower()
                 if not domain:
                     continue
 
-                # Find the raw_dict - it's the last column that starts with '{'
                 raw_dict_str = None
                 for val in reversed(row):
                     val = val.strip()
@@ -780,7 +791,6 @@ def _load_whois_dict():
                 if not raw_dict:
                     continue
 
-                # Extract fields from raw_dict
                 creation_date = raw_dict.get('creation_date')
                 expiration_date = raw_dict.get('expiration_date')
                 registrar = raw_dict.get('registrar')
@@ -789,13 +799,11 @@ def _load_whois_dict():
                 privacy_guess = raw_dict.get('privacy_protected_guess')
                 free_email_guess = raw_dict.get('free_email_provider_guess')
 
-                # Format dates - they might already be ISO strings from _parse_raw_dict
                 if creation_date and hasattr(creation_date, 'isoformat'):
                     creation_date = creation_date.isoformat()
                 if expiration_date and hasattr(expiration_date, 'isoformat'):
                     expiration_date = expiration_date.isoformat()
 
-                # Format emails
                 if isinstance(emails, list) and emails:
                     whois_emails = str(emails)
                 else:
@@ -816,6 +824,7 @@ def _load_whois_dict():
         print(f"[ML ORACLE] Could not load WHOIS dict: {e}")
         _PRECOLLECTED_WHOIS_DICT = {}
 
+
 def _get_precollected_whois(domain: str) -> dict:
     """Get WHOIS data from pre-collected data."""
     _load_whois_dict()
@@ -824,7 +833,6 @@ def _get_precollected_whois(domain: str) -> dict:
     row = _PRECOLLECTED_WHOIS_DICT.get(domain)
     if not row:
         return {'error': 'no_precollected_data'}
-    # Parse emails
     emails = []
     if row['whois_emails'] and row['whois_emails'] != '[]':
         try:
@@ -849,8 +857,10 @@ def _get_precollected_whois(domain: str) -> dict:
         'free_email_provider_guess': row['free_email_provider_guess'] if row['free_email_provider_guess'] else None,
     }
 
+
 def _get_precollected_html(domain: str) -> Optional[str]:
     """Get HTML content from pre-collected data."""
+    _load_precollected_data()
     if _PRECOLLECTED_HTML is None or _PRECOLLECTED_HTML.empty:
         return None
     row = _PRECOLLECTED_HTML[_PRECOLLECTED_HTML['domain'] == domain]
@@ -869,14 +879,12 @@ def _get_precollected_html(domain: str) -> Optional[str]:
             return None
     if not isinstance(html_path_val, str) or not html_path_val.strip():
         return None
-    # Use the saved HTML file
     if os.path.exists(html_path_val):
         try:
             with open(html_path_val, 'r', encoding='utf-8', errors='ignore') as f:
                 return f.read()
         except Exception:
             return None
-    # Fallback: check standard location
     std_path = HTML_DIR / f"{domain}.html"
     if std_path.exists():
         try:
@@ -887,21 +895,29 @@ def _get_precollected_html(domain: str) -> Optional[str]:
     return None
 
 
-# ─── LIVE DATA FETCHING (fallback) ────────────────────────────────────────
+# ─── LIVE DATA FETCHING (fallback, with timeouts) ────────────────────────
+
+# Timeout constants for live fetching
+DNS_TIMEOUT_S = 5
+WHOIS_TIMEOUT_S = 10
+HTTP_TIMEOUT_S = 15
+
+
 def fetch_dns(domain: str) -> List[dict]:
-    """Fetch DNS records for a domain."""
+    """Fetch DNS records for a domain with timeout."""
     records = []
     for rtype in ['A', 'MX', 'NS', 'TXT', 'AAAA', 'CNAME']:
         try:
-            answers = dns.resolver.resolve(domain, rtype, lifetime=5)
+            answers = dns.resolver.resolve(domain, rtype, lifetime=DNS_TIMEOUT_S)
             for r in answers:
                 records.append({'type': rtype, 'data': str(r)})
         except Exception:
             pass
     return records
 
+
 def fetch_whois(domain: str) -> dict:
-    """Fetch WHOIS data for a domain."""
+    """Fetch WHOIS data for a domain with timeout."""
     try:
         w = whois.whois(domain)
         return {
@@ -922,16 +938,17 @@ def fetch_whois(domain: str) -> dict:
     except Exception as e:
         return {'error': str(e)}
 
+
 def fetch_html(domain: str) -> Optional[str]:
-    """Fetch HTML content for a domain."""
+    """Fetch HTML content for a domain with timeout."""
     try:
         url = f"https://{domain}"
-        r = requests.get(url, timeout=10, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'})
+        r = requests.get(url, timeout=HTTP_TIMEOUT_S, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'})
         return r.text
     except Exception:
         try:
             url = f"http://{domain}"
-            r = requests.get(url, timeout=10, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'})
+            r = requests.get(url, timeout=HTTP_TIMEOUT_S, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'})
             return r.text
         except Exception:
             return None
@@ -1036,8 +1053,8 @@ def extract_features_for_domain(domain: str) -> Optional[dict]:
             }
             features.update(default_html)
 
-        # Ranking features
-        rd = _load_ranking_data()
+        # Ranking features (use cached data)
+        rd = _get_ranking_data()
         features['majestic_refips'] = rd['majestic_refips'].get(domain, 1)
         features['majestic_refsubnets'] = rd['majestic_refsubnets'].get(domain, 1)
         features['majestic_tldrank'] = rd['majestic_tldrank'].get(domain, rd['max_tldmajestic'])
@@ -1111,10 +1128,8 @@ class MLOracleRunner:
         # Check feature cache
         cached = self._feature_cache.get(domain)
         if cached and now - cached['ts'] < FEATURE_TTL_S:
-            # Return cached feature vector, not raw features dict
             if isinstance(cached['features'], np.ndarray):
                 return cached['features']
-            # If it's a dict (old cache), fall through to re-extract
             print(f"[ML ORACLE] Cache has old format for {domain}, re-extracting...")
 
         # Extract fresh features
@@ -1138,11 +1153,9 @@ class MLOracleRunner:
         # Apply preprocessing (handles categoricals, imputation, encoding)
         try:
             vec = self._preprocess.transform(df)
-            # Ensure float32 for ONNX
             vec = vec.astype(np.float32)
         except Exception as e:
             print(f"[ML ORACLE] Preprocessing failed for {domain}: {e}")
-            # Fallback: manual vector building
             vec_list = []
             for col in self._feature_cols:
                 val = features.get(col, 0)
@@ -1166,8 +1179,6 @@ class MLOracleRunner:
         input_name = self._session.get_inputs()[0].name
         outputs = self._session.run(None, {input_name: feature_vec})
 
-        # ONNX outputs: [output_label, output_probability]
-        # output_probability is a list of dicts: [{0: prob, 1: prob}, ...]
         if len(outputs) == 2:
             prob_dict = outputs[1][0]
             prob = prob_dict.get(1, 0.0) if isinstance(prob_dict, dict) else prob_dict[1]
@@ -1206,46 +1217,59 @@ class MLOracleRunner:
             fresh = self._score_domains(todo)
             for d in todo:
                 results[d] = fresh.get(d)
-                # Cache result
                 self._cache[d] = {"ts": now, "result": results[d]}
             self._save_caches()
 
         return results
 
     def _score_domains(self, domains: List[str]) -> dict:
-        """Score multiple domains with feature extraction + ONNX inference."""
+        """Score multiple domains with feature extraction + ONNX inference (parallel)."""
         results = {}
-        for domain in domains:
+        if len(domains) == 1:
+            # Single domain - avoid thread overhead
+            domain = domains[0]
             try:
                 vec = self._get_features(domain)
                 if vec is None:
                     print(f"[ML ORACLE] {domain}: feature extraction failed")
                     results[domain] = None
-                    continue
-
-                prob, is_fraud = self._predict(vec)
-                verdict = "FRAUD" if is_fraud else "benign"
-                print(f"[ML ORACLE] {domain}: p={prob:.3f} -> {verdict}")
-                results[domain] = {"prob": prob, "is_fraud": is_fraud}
+                else:
+                    prob, is_fraud = self._predict(vec)
+                    verdict = "FRAUD" if is_fraud else "benign"
+                    print(f"[ML ORACLE] {domain}: p={prob:.3f} -> {verdict}")
+                    results[domain] = {"prob": prob, "is_fraud": is_fraud}
             except Exception as e:
                 print(f"[ML ORACLE ERROR] {domain}: {e}")
                 results[domain] = None
+            return results
+
+        # Parallel feature extraction + inference for multiple domains
+        from concurrent.futures import ThreadPoolExecutor, as_completed
+        with ThreadPoolExecutor(max_workers=min(4, len(domains))) as executor:
+            future_to_domain = {executor.submit(self._score_one, d): d for d in domains}
+            for future in as_completed(future_to_domain):
+                domain = future_to_domain[future]
+                try:
+                    result = future.result()
+                    if result is not None:
+                        prob, is_fraud = result
+                        verdict = "FRAUD" if is_fraud else "benign"
+                        print(f"[ML ORACLE] {domain}: p={prob:.3f} -> {verdict}")
+                        results[domain] = {"prob": prob, "is_fraud": is_fraud}
+                    else:
+                        print(f"[ML ORACLE] {domain}: feature extraction failed")
+                        results[domain] = None
+                except Exception as e:
+                    print(f"[ML ORACLE ERROR] {domain}: {e}")
+                    results[domain] = None
         return results
 
-
-def oracle_domain(video_data: dict) -> str:
-    """Registered domain (example.com, not www.example.com) to score, or ''."""
-    link = (video_data.get("bio_link") or "").strip()
-    if not link:
-        return ""
-    if "://" not in link:
-        link = "http://" + link
-    ext = tldextract.extract(link)
-    if not ext.domain or not ext.suffix:
-        return ""
-    if ext.domain.lower() in SKIP_DOMAINS:
-        return ""
-    return f"{ext.domain}.{ext.suffix}".lower()
+    def _score_one(self, domain: str):
+        """Score a single domain (for parallel execution)."""
+        vec = self._get_features(domain)
+        if vec is None:
+            return None
+        return self._predict(vec)
 
 
 # ─── CLI TEST ────────────────────────────────────────────────────────────

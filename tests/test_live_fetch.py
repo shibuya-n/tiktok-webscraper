@@ -2,6 +2,10 @@
 """
 Test live DNS/WHOIS/HTML fetching for a few domains.
 """
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
 import dns.resolver
 import whois
 import requests

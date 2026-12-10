@@ -20,10 +20,13 @@ from pathlib import Path
 
 import tldextract
 
+from config import ORACLE_CACHE, ORACLE_CACHE_TTL_DAYS, ORACLE_THRESHOLD, ML_ORACLE_ONNX
+from oracle.oracle_ml_runner import MLOracleRunner
+
 # ── Configuration ──────────────────────────────────────────────────────────────
-CACHE_FILE = Path(os.environ.get("ORACLE_CACHE", "./oracle_cache.json"))
-CACHE_TTL_S = 7 * 24 * 3600      # re-score a domain after 7 days (matches ML oracle)
-THRESHOLD = 0.50                 # fraud threshold (matches ML oracle)
+CACHE_FILE = Path(ORACLE_CACHE)
+CACHE_TTL_S = ORACLE_CACHE_TTL_DAYS * 24 * 3600      # re-score a domain after 7 days (matches ML oracle)
+THRESHOLD = ORACLE_THRESHOLD                 # fraud threshold (matches ML oracle)
 
 # Domains the oracle should never be pointed at (social platforms etc.).
 SKIP_DOMAINS = {
@@ -79,7 +82,6 @@ class OracleRunner:
 
         # Use ML oracle for scoring
         if self._ml_runner is None:
-            from oracle.oracle_ml_runner import MLOracleRunner
             self._ml_runner = MLOracleRunner()
 
         try:

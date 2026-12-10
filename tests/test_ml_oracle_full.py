@@ -2,12 +2,14 @@
 """
 Test the ML oracle model using feature_prep.py to extract features for annotated domains.
 """
-import os
 import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+import os
 import pandas as pd
 import numpy as np
 import joblib
-from pathlib import Path
 
 # Set up paths to local datasets
 os.environ["ORACLE_CISCO_CSV"] = r"C:\Users\aduon\Documents\GitHub\tiktok-webscraper\datasets\top-1m.csv"

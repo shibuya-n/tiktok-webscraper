@@ -1,0 +1,2 @@
+timestamp,video_url,author,description,hashtags,likes,comments,shares,is_ad,scam_score,risk_label,scam_reasons,bio,bio_link,bio_link_type,total_followers,total_likes,oracle_domain,oracle_prob,oracle_is_fraud,frame_paths,error,retry_count
+2026-12-10 13:56:57,https://tiktok.com/@test/video/123,test,test,,,,,False,5,Suspicious,Keyword: free,,,,,,,,False,./frame1.png,sheets_append_failed,0
