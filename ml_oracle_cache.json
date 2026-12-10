@@ -1,0 +1,1192 @@
+{
+  "112click.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4580000638961792,
+      "is_fraud": false
+    }
+  },
+  "1ml.co.in": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6739997863769531,
+      "is_fraud": true
+    }
+  },
+  "aaswing.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.67799973487854,
+      "is_fraud": true
+    }
+  },
+  "actipose.lu": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6919997334480286,
+      "is_fraud": true
+    }
+  },
+  "activeplusglobal.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5559999346733093,
+      "is_fraud": true
+    }
+  },
+  "aquasupplyusa.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7859994769096375,
+      "is_fraud": true
+    }
+  },
+  "arabura.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6979996562004089,
+      "is_fraud": true
+    }
+  },
+  "artsupplystation.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.725999653339386,
+      "is_fraud": true
+    }
+  },
+  "autohaus-devant.de": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5419999361038208,
+      "is_fraud": true
+    }
+  },
+  "ayaronlinebusinessllc.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7859995365142822,
+      "is_fraud": true
+    }
+  },
+  "ayraaclothing.in": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.42600005865097046,
+      "is_fraud": false
+    }
+  },
+  "babibimodel.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.37800002098083496,
+      "is_fraud": false
+    }
+  },
+  "bamert.ch": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7679995894432068,
+      "is_fraud": true
+    }
+  },
+  "barbecuegrillsalescente.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8199995160102844,
+      "is_fraud": true
+    }
+  },
+  "beany-sport.de": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4819999933242798,
+      "is_fraud": false
+    }
+  },
+  "beecollectibles.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5019999742507935,
+      "is_fraud": true
+    }
+  },
+  "bicyclecenterr.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7879995703697205,
+      "is_fraud": true
+    }
+  },
+  "boardgameisland.ie": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5299999713897705,
+      "is_fraud": true
+    }
+  },
+  "bravaio.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4880000054836273,
+      "is_fraud": false
+    }
+  },
+  "bravat-vietnam.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6539998054504395,
+      "is_fraud": true
+    }
+  },
+  "brewelite.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.3400000333786011,
+      "is_fraud": false
+    }
+  },
+  "brixzoom.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5899998545646667,
+      "is_fraud": true
+    }
+  },
+  "brixzoon.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.48200005292892456,
+      "is_fraud": false
+    }
+  },
+  "brookstreampsychiatry.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.47200000286102295,
+      "is_fraud": false
+    }
+  },
+  "buyoffroadparts.co.uk": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7219996452331543,
+      "is_fraud": true
+    }
+  },
+  "camerahubz.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7779995203018188,
+      "is_fraud": true
+    }
+  },
+  "casadavarandadecor.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6899996995925903,
+      "is_fraud": true
+    }
+  },
+  "citigravel.ca": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4360000193119049,
+      "is_fraud": false
+    }
+  },
+  "cognisurge-official.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.2600000202655792,
+      "is_fraud": false
+    }
+  },
+  "coleandharrison.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4440000057220459,
+      "is_fraud": false
+    }
+  },
+  "cozynooks.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5479999780654907,
+      "is_fraud": true
+    }
+  },
+  "creationwith.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6939996480941772,
+      "is_fraud": true
+    }
+  },
+  "cttopkmall.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.3100000321865082,
+      "is_fraud": false
+    }
+  },
+  "cvetochki-saratov.ru": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4960000216960907,
+      "is_fraud": false
+    }
+  },
+  "dawndune.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6499997973442078,
+      "is_fraud": true
+    }
+  },
+  "dbypclothing.in": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5739998817443848,
+      "is_fraud": true
+    }
+  },
+  "deadlockia.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8239995241165161,
+      "is_fraud": true
+    }
+  },
+  "dranksofficial.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.3360000252723694,
+      "is_fraud": false
+    }
+  },
+  "dreamdubai.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6539998054504395,
+      "is_fraud": true
+    }
+  },
+  "dreh-st.de": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5459999442100525,
+      "is_fraud": true
+    }
+  },
+  "dshine.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6139998435974121,
+      "is_fraud": true
+    }
+  },
+  "ductnest.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7179996371269226,
+      "is_fraud": true
+    }
+  },
+  "dukesfashion.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6099998950958252,
+      "is_fraud": true
+    }
+  },
+  "e-riders.eu": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7619995474815369,
+      "is_fraud": true
+    }
+  },
+  "elixircomponents.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.47200003266334534,
+      "is_fraud": false
+    }
+  },
+  "ellsboutique.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5220000147819519,
+      "is_fraud": true
+    }
+  },
+  "elpanuozzo.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6279998421669006,
+      "is_fraud": true
+    }
+  },
+  "enigmagulf.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7999995350837708,
+      "is_fraud": true
+    }
+  },
+  "enjoyposter.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.35200005769729614,
+      "is_fraud": false
+    }
+  },
+  "enredados.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6759997606277466,
+      "is_fraud": true
+    }
+  },
+  "epixen.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6939996480941772,
+      "is_fraud": true
+    }
+  },
+  "ericatravel.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.635999858379364,
+      "is_fraud": true
+    }
+  },
+  "eterinis.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6919997930526733,
+      "is_fraud": true
+    }
+  },
+  "everlygoods.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.591999888420105,
+      "is_fraud": true
+    }
+  },
+  "fabricstorehub.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.815999448299408,
+      "is_fraud": true
+    }
+  },
+  "fallenfootwear.ca": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6079999208450317,
+      "is_fraud": true
+    }
+  },
+  "fashionapparelstore.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8099995255470276,
+      "is_fraud": true
+    }
+  },
+  "fevmenmall.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.33000004291534424,
+      "is_fraud": false
+    }
+  },
+  "fluffyfriendsshop.uk": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8159995675086975,
+      "is_fraud": true
+    }
+  },
+  "foltyn.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4540000557899475,
+      "is_fraud": false
+    }
+  },
+  "footfetishthebrand.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5019999742507935,
+      "is_fraud": true
+    }
+  },
+  "freshchoicesshelf.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7679995894432068,
+      "is_fraud": true
+    }
+  },
+  "galleryflowlab.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7879995703697205,
+      "is_fraud": true
+    }
+  },
+  "gamingesportsgear.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8219994902610779,
+      "is_fraud": true
+    }
+  },
+  "gardenbloomsupply.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8079994916915894,
+      "is_fraud": true
+    }
+  },
+  "gardenutilitytools.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5239999890327454,
+      "is_fraud": true
+    }
+  },
+  "garylinda-jewellery.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5699999332427979,
+      "is_fraud": true
+    }
+  },
+  "giantmaxx.org": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4520000219345093,
+      "is_fraud": false
+    }
+  },
+  "gitedelarhosnes.be": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6199998259544373,
+      "is_fraud": true
+    }
+  },
+  "gracehavelock.nz": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5019999742507935,
+      "is_fraud": true
+    }
+  },
+  "handicraftroots.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.2800000011920929,
+      "is_fraud": false
+    }
+  },
+  "heartsdress.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5799999237060547,
+      "is_fraud": true
+    }
+  },
+  "homedesignhardware.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.559999942779541,
+      "is_fraud": true
+    }
+  },
+  "homeemporiumstore.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5999999046325684,
+      "is_fraud": true
+    }
+  },
+  "houseplantsmarket.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7179996371269226,
+      "is_fraud": true
+    }
+  },
+  "hummelonlineshop-muenchen.de": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.543999969959259,
+      "is_fraud": true
+    }
+  },
+  "influentback.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.817999541759491,
+      "is_fraud": true
+    }
+  },
+  "japan-headspa.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.47999998927116394,
+      "is_fraud": false
+    }
+  },
+  "jomasshop-nz.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.617999792098999,
+      "is_fraud": true
+    }
+  },
+  "juiceboxstudio.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5359999537467957,
+      "is_fraud": true
+    }
+  },
+  "karukritam.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8099995255470276,
+      "is_fraud": true
+    }
+  },
+  "kimonoya-japan.net": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6999996900558472,
+      "is_fraud": true
+    }
+  },
+  "kitchentoolnook.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.33799999952316284,
+      "is_fraud": false
+    }
+  },
+  "kjplussizefashion.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6039999127388,
+      "is_fraud": true
+    }
+  },
+  "kuechen-mohr.de": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5260000228881836,
+      "is_fraud": true
+    }
+  },
+  "latetedeboeuf.be": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.623999834060669,
+      "is_fraud": true
+    }
+  },
+  "lawonderlandmarijuanadispensary.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.47200000286102295,
+      "is_fraud": false
+    }
+  },
+  "lensgearshop.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7799994945526123,
+      "is_fraud": true
+    }
+  },
+  "likilstore.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6399998068809509,
+      "is_fraud": true
+    }
+  },
+  "liquoramerican.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7119996547698975,
+      "is_fraud": true
+    }
+  },
+  "livinglifestore.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5379999279975891,
+      "is_fraud": true
+    }
+  },
+  "lndnstudio.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5779999494552612,
+      "is_fraud": true
+    }
+  },
+  "lojalardecharme.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7559995651245117,
+      "is_fraud": true
+    }
+  },
+  "luxoraliving.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5019999742507935,
+      "is_fraud": true
+    }
+  },
+  "magicalsciencepte.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6959996819496155,
+      "is_fraud": true
+    }
+  },
+  "marobrain.us": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7299996614456177,
+      "is_fraud": true
+    }
+  },
+  "marynanouri-school.gr": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6499998569488525,
+      "is_fraud": true
+    }
+  },
+  "medicalsupplycanada.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7239996194839478,
+      "is_fraud": true
+    }
+  },
+  "medsonlineeurope.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.47200000286102295,
+      "is_fraud": false
+    }
+  },
+  "medtactpro.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6999996900558472,
+      "is_fraud": true
+    }
+  },
+  "memoried.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6859997510910034,
+      "is_fraud": true
+    }
+  },
+  "metzgerei-karlwinkler.de": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7919995784759521,
+      "is_fraud": true
+    }
+  },
+  "minopia.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.559999942779541,
+      "is_fraud": true
+    }
+  },
+  "modafinilaustraliadirect.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.741999626159668,
+      "is_fraud": true
+    }
+  },
+  "modernhomelifestyle.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5799999237060547,
+      "is_fraud": true
+    }
+  },
+  "modernlightingwarehouse.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7299996614456177,
+      "is_fraud": true
+    }
+  },
+  "musicgearcorner.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7839995622634888,
+      "is_fraud": true
+    }
+  },
+  "mwbernau.de": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8039994835853577,
+      "is_fraud": true
+    }
+  },
+  "mycomfortstore.in": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7879995703697205,
+      "is_fraud": true
+    }
+  },
+  "mysmartbuystore.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5039999485015869,
+      "is_fraud": true
+    }
+  },
+  "natesgardensupply.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.3720000386238098,
+      "is_fraud": false
+    }
+  },
+  "notablegemsstation.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5779998898506165,
+      "is_fraud": true
+    }
+  },
+  "novethery.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4240000247955322,
+      "is_fraud": false
+    }
+  },
+  "oakbrookflorists.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.17400000989437103,
+      "is_fraud": false
+    }
+  },
+  "oceanpromotions.us": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6279998421669006,
+      "is_fraud": true
+    }
+  },
+  "opsonn.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.575999915599823,
+      "is_fraud": true
+    }
+  },
+  "orbismoveis.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4200000762939453,
+      "is_fraud": false
+    }
+  },
+  "petfame.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.725999653339386,
+      "is_fraud": true
+    }
+  },
+  "picklerises.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7779995799064636,
+      "is_fraud": true
+    }
+  },
+  "poppymaeflorida.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5979998111724854,
+      "is_fraud": true
+    }
+  },
+  "prettyandnaughty.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5199999809265137,
+      "is_fraud": true
+    }
+  },
+  "primewellnesspath.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7279996871948242,
+      "is_fraud": true
+    }
+  },
+  "promodemaquininhas.com.br": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7019996643066406,
+      "is_fraud": true
+    }
+  },
+  "promoprint.hu": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7399996519088745,
+      "is_fraud": true
+    }
+  },
+  "provenwinnersendlessaisle.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5719999074935913,
+      "is_fraud": true
+    }
+  },
+  "pureutiliy.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6179998517036438,
+      "is_fraud": true
+    }
+  },
+  "ramzhealings.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7699995636940002,
+      "is_fraud": true
+    }
+  },
+  "rebensonntag.de": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7479996681213379,
+      "is_fraud": true
+    }
+  },
+  "rosevaleboutique.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.531999945640564,
+      "is_fraud": true
+    }
+  },
+  "rougeamoi.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.406000018119812,
+      "is_fraud": false
+    }
+  },
+  "rshomeimprovements.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5739998817443848,
+      "is_fraud": true
+    }
+  },
+  "samitrove.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4240000545978546,
+      "is_fraud": false
+    }
+  },
+  "selamtravel.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.827999472618103,
+      "is_fraud": true
+    }
+  },
+  "shop-shapeon.us": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.527999997138977,
+      "is_fraud": true
+    }
+  },
+  "soonfitz.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.440000057220459,
+      "is_fraud": false
+    }
+  },
+  "sossousremyemporium.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6259998083114624,
+      "is_fraud": true
+    }
+  },
+  "sparkshotco.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6579997539520264,
+      "is_fraud": true
+    }
+  },
+  "spinbeauty.us": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6119998097419739,
+      "is_fraud": true
+    }
+  },
+  "steckowych.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.741999626159668,
+      "is_fraud": true
+    }
+  },
+  "stylorae.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7599996328353882,
+      "is_fraud": true
+    }
+  },
+  "sydneywear.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5619999170303345,
+      "is_fraud": true
+    }
+  },
+  "tagheuerindia.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.667999804019928,
+      "is_fraud": true
+    }
+  },
+  "tepolin.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.35600003600120544,
+      "is_fraud": false
+    }
+  },
+  "themajesticbath.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.29600000381469727,
+      "is_fraud": false
+    }
+  },
+  "thetoypod.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.8239994645118713,
+      "is_fraud": true
+    }
+  },
+  "thewhitecollectionbridal.co.uk": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.48399999737739563,
+      "is_fraud": false
+    }
+  },
+  "timekeeper.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5360000133514404,
+      "is_fraud": true
+    }
+  },
+  "todorokiwholesale.site": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6479997634887695,
+      "is_fraud": true
+    }
+  },
+  "trooushop.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6019998788833618,
+      "is_fraud": true
+    }
+  },
+  "trykneepro.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5999999046325684,
+      "is_fraud": true
+    }
+  },
+  "vanillashadows.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6419997811317444,
+      "is_fraud": true
+    }
+  },
+  "veloreaco.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4919999837875366,
+      "is_fraud": false
+    }
+  },
+  "veloxfitness.store": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5799999237060547,
+      "is_fraud": true
+    }
+  },
+  "vinocellarsupply.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7839995622634888,
+      "is_fraud": true
+    }
+  },
+  "voltarisio.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7039997577667236,
+      "is_fraud": true
+    }
+  },
+  "waqias.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5040000081062317,
+      "is_fraud": true
+    }
+  },
+  "waterbottlehub.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7899996042251587,
+      "is_fraud": true
+    }
+  },
+  "wearshoppe.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7119996547698975,
+      "is_fraud": true
+    }
+  },
+  "weartosupportveterans.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6019998788833618,
+      "is_fraud": true
+    }
+  },
+  "winlar.org": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.6399998068809509,
+      "is_fraud": true
+    }
+  },
+  "winstarmarketing.shop": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.4180000424385071,
+      "is_fraud": false
+    }
+  },
+  "woodsupply.ae": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7899996042251587,
+      "is_fraud": true
+    }
+  },
+  "wywpoo.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.40799999237060547,
+      "is_fraud": false
+    }
+  },
+  "xn--kjpsmertestillendepillernorge-66c.no": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.7479996085166931,
+      "is_fraud": true
+    }
+  },
+  "york-fashion.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.5559999346733093,
+      "is_fraud": true
+    }
+  },
+  "zahiarentacar.com": {
+    "ts": 1794988531.0779235,
+    "result": {
+      "prob": 0.21000002324581146,
+      "is_fraud": false
+    }
+  },
+  "linktr.ee": {
+    "ts": 1794988689.7156515,
+    "result": {
+      "prob": 0.04200000315904617,
+      "is_fraud": false
+    }
+  },
+  "example.com": {
+    "ts": 1795554202.6364005,
+    "result": {
+      "prob": 0.12600000202655792,
+      "is_fraud": false
+    }
+  },
+  "nike-sale.top": {
+    "ts": 1795554202.6364005,
+    "result": {
+      "prob": 0.7799996137619019,
+      "is_fraud": true
+    }
+  },
+  "shop-deals.xyz": {
+    "ts": 1795554202.6364005,
+    "result": {
+      "prob": 0.7799995541572571,
+      "is_fraud": true
+    }
+  }
+}

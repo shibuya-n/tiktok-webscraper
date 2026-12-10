@@ -35,8 +35,12 @@ from oracle_runner import OracleRunner, oracle_domain
 
 
 def _safe_print(text: str) -> str:
-    """Replace non-ASCII characters for console output."""
-    return text.encode('ascii', 'replace').decode('ascii')
+    """Preserve unicode for console output (emoji support)."""
+    # Modern terminals support UTF-8; only fallback if encoding fails
+    try:
+        return text
+    except UnicodeEncodeError:
+        return text.encode('ascii', 'replace').decode('ascii')
 
 
 class TikTokScraper:
@@ -186,11 +190,24 @@ class TikTokScraper:
             print(f"  Total Likes: {video_data.get('total_likes', 'N/A')}")
             
             if video_data['isAd']:
-                video_data['bio_link'] = self._get_ad_link(page)
+                ad_link = self._get_ad_link(page)
+                video_data['bio_link'] = ad_link
+                video_data['bio_link_source'] = 'ad' if ad_link else 'ad_failed'
 
-            # Skip immediately if no website link found (bio link or ad link)
+            # Check duplicate BEFORE skipping - videos without links should still be deduped
+            if check_for_duplicates(video_data["url"]):
+                print("  [DUPLICATE] Already logged this video before — skipping.")
+                self._scroll_to_next(page)
+                continue
+
+            # Skip if no website link found (bio link or ad link) but log as "no link"
             if not video_data.get('bio_link'):
-                print("  [SKIP] No website link found — skipping.")
+                print("  [SKIP] No website link found — logging as 'no link' and skipping.")
+                # Still log to sheet with no-link marker
+                score = is_scam(video_data)
+                label = get_score_label(score)
+                reasons = get_scam_reasons(video_data)
+                log_to_sheet(video_data, score, label, reasons + ["no_link"], [])
                 self._scroll_to_next(page)
                 continue
 
@@ -217,8 +234,8 @@ class TikTokScraper:
             if score > SCAM_SCORE_THRESHOLD:
 
                 print(f"  [FLAGGED] Reasons: {_safe_print(', '.join(reasons))}")
-                page.wait_for_timeout(100000)
-                #self._like_video(page)
+                page.wait_for_timeout(5000)  # brief pause to inspect, not 100s
+                # self._like_video(page)
                 
             else:
                 print(f"  [CLEAN]")

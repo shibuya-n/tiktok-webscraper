@@ -1,0 +1,1666 @@
+<!DOCTYPE html><html class="js" lang="en" style="--header-height: 127px;"><head><script data-source-attribution="shopify.exit_interstitial">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),nn=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let T=Object.getOwnPropertyDescriptor(m,d);if(T)return T}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(nn(y,d).get),J=(y,d)=>i(nn(y,d).set);var rn=i(String.prototype.endsWith),xr=i(String.prototype.slice),I=i(RegExp.prototype.exec),Or=/^_(self|top|parent)$/i,kr=/(^|\s)noreferrer(\s|$)/i,sn=/^(no-referrer(-when-downgrade)?|same-origin|(strict-)?origin(-when-cross-origin)?|unsafe-url)$/i,Cr=/^(never|default|always|origin-when-crossorigin)$/i,cn=/^(no-referrer|same-origin|never)$/i,Ir=/\s(musical_ly|trill)_|\sBytedanceWebview\//,on=y=>rn(y,".")?xr(y,0,-1):y,ln=y=>{let d=on(y),m=`.${d}`;return T=>{let N=on(T);return N===d||rn(N,m)}},an=(y,d,m)=>y!==void 0&&(y.protocol==="https:"||y.protocol==="http:")&&y.origin!==d&&!m(y.hostname),Bt=(y,d,m)=>y!==null&&I(kr,y)!==null?!0:d!==null&&I(sn,d)!==null?I(cn,d)!==null:m,pn=(y,d)=>I(sn,y)!==null||I(Cr,y)!==null?I(cn,y)!==null:d,Q=(y,{metaKey:d,ctrlKey:m,shiftKey:T,button:N})=>y&&I(Or,y)===null?y:d||m||T||N===1?"_blank":"",un=y=>I(Ir,y)!==null;var fn="http://www.w3.org/1999/xhtml",Mr="http://www.w3.org/2000/svg",Dr="http://www.w3.org/1999/xlink",zt=["rel","referrerpolicy","download","ping","hreflang","type"],it=Object.freeze({__proto__:null,metaKey:!1,ctrlKey:!1,shiftKey:!1,button:0}),Lr=Object.freeze({__proto__:null,composed:!0}),vr=/(?:^|[\s,])noreferrer(?=[\s,=]|$)\s*(?:=[\s=]*([^\s,=]*))?(?![\s\S]*[\s,]noreferrer(?:[\s,=]|$))/i,Ar=/^(|yes|true|[+-]?0*[1-9].*)$/i,qt=/<(?:(!--)|([!?]|\/(?![a-z]))|(\/?)([a-z][^\t\n\f\r />]*))/gi,Yt=/--!?>/g,Gt=/>/g,P=/([\t\n\f\r /]*)(?:(>)|([^\t\n\f\r />][^\t\n\f\r />=]*)[\t\n\f\r ]*(?:=[\t\n\f\r ]*(?:"([^"]*)"?|'([^']*)'?|([^\t\n\f\r >]*)))?)/y,Xt=/<\/([a-z]+)[\t\n\f\r />]/gi,at=/<(\/?)script[\t\n\f\r />]|<!--|-->/gi,pt=/&#(?:x([0-9a-f]+)|([0-9]+));?/gi,Z=/<template[\t\n\f\r />]/gi,ut=/[=][\t\n\f\r ]*["']?/g,dn={__proto__:null,iframe:!0,noembed:!0,noframes:!0,plaintext:!0,script:!0,style:!0,textarea:!0,title:!0,xmp:!0},Pr={__proto__:null,math:!0,select:!0,svg:!0},Fr="shopify-exit-interstitial";function yn(y){let d=window;if(d.top!==d)return;let m=document,T=d.navigation,N=location.origin,b=URL,ft=a(b.prototype,"href"),hn=a(b.prototype,"origin"),mn=a(b.prototype,"protocol"),gn=a(b.prototype,"hostname"),En=J(b.prototype,"search"),Vt=FormData,Jt=i(FormData.prototype.forEach),_n=URLSearchParams,F=typeof DataTransfer=="function"?DataTransfer:void 0,wn=F&&a(DataTransfer.prototype,"items"),Tn=F&&a(DataTransfer.prototype,"files"),Rn=F&&i(DataTransferItemList.prototype.add),Sn=F&&J(HTMLInputElement.prototype,"files"),Nn=i(URLSearchParams.prototype.toString),bn=i(URLSearchParams.prototype.append),Qt=i(Event.prototype.preventDefault),Zt=i(Event.prototype.stopImmediatePropagation),dt=i(Event.prototype.composedPath),te=a(Event.prototype,"type"),ee=a(Event.prototype,"target"),ne=typeof SubmitEvent=="function"?a(SubmitEvent.prototype,"submitter"):void 0,xn=typeof File=="function"?a(File.prototype,"name"):void 0,oe=a(HTMLButtonElement.prototype,"form"),re=a(HTMLInputElement.prototype,"form"),On=a(Event.prototype,"cancelable"),yt=a(Event.prototype,"defaultPrevented"),kn=a(Event.prototype,"cancelBubble"),Cn=a(MouseEvent.prototype,"button"),In=a(MouseEvent.prototype,"metaKey"),Mn=a(MouseEvent.prototype,"ctrlKey"),Dn=a(MouseEvent.prototype,"shiftKey"),Ln=T&&a(NavigateEvent.prototype,"destination"),vn=T&&a(NavigationDestination.prototype,"url"),se=T&&a(NavigateEvent.prototype,"navigationType"),An=T&&a(NavigateEvent.prototype,"formData"),ce=T&&"sourceElement"in NavigateEvent.prototype?a(NavigateEvent.prototype,"sourceElement"):void 0,w=i(Element.prototype.getAttribute),Pn=i(Element.prototype.getAttributeNS),x=i(Element.prototype.setAttribute),Fn=i(Element.prototype.remove),ht=i(Node.prototype.appendChild),mt=a(Element.prototype,"localName"),K=a(Element.prototype,"namespaceURI"),Hn=i(Document.prototype.querySelector),Un=i(Document.prototype.querySelectorAll),Wn=a(NodeList.prototype,"length"),$n=i(NodeList.prototype.item),tt=a(Node.prototype,"baseURI"),Kn=a(Document.prototype,"URL"),jn=a(Document.prototype,"documentElement"),et=a(Node.prototype,"isConnected"),le=a(Node.prototype,"ownerDocument"),M=a(Node.prototype,"parentNode"),ie=i(Node.prototype.getRootNode),Bn=a(ShadowRoot.prototype,"host"),zn=a(Element.prototype,"assignedSlot"),qn=a(Text.prototype,"assignedSlot"),Yn=a(HTMLInputElement.prototype,"type"),Gn=a(HTMLButtonElement.prototype,"type"),Xn=i(Element.prototype.querySelector),Vn=i(Element.prototype.matches),Jn=a(Event.prototype,"bubbles"),Qn=a(Event.prototype,"composed"),Zn=i(EventTarget.prototype.dispatchEvent),j=i(Document.prototype.createElement),ae=i(HTMLElement.prototype.click),pe=i(HTMLFormElement.prototype.submit),to=J(HTMLTextAreaElement.prototype,"value"),eo=i(Element.prototype.closest),ue=typeof HTMLDialogElement=="function"&&typeof HTMLDialogElement.prototype.close=="function"?i(HTMLDialogElement.prototype.close):void 0,fe=i(d.open),no=i(location.assign),oo=i(location.replace),ro=encodeURIComponent,so=i(String.prototype.startsWith),_=i(RegExp.prototype.exec),de=i(String.prototype.charCodeAt),H=i(String.prototype.slice),D=i(String.prototype.toLowerCase),co=String.fromCharCode,ye=Number.parseInt,he=i(d.setTimeout),U=i(EventTarget.prototype.addEventListener),gt=i(EventTarget.prototype.removeEventListener),nt=i(d.addEventListener),lo=Object.defineProperties,me=Reflect.defineProperty,O=Reflect.apply,Et=(t,e)=>me(t,t.length,{__proto__:null,value:e,writable:!0,enumerable:!0,configurable:!0}),_t=t=>{let e=[],n=[HTMLElement.prototype,SVGElement.prototype,Document.prototype,d];for(let o=0;o<n.length;o+=1)try{e[e.length]={get:a(n[o],t),set:J(n[o],t)}}catch{}return e},io={click:_t("onclick"),auxclick:_t("onauxclick"),submit:_t("onsubmit")},B=WeakMap,wt=WeakSet,z=i(WeakMap.prototype.get),Tt=i(WeakMap.prototype.set),ge=i(WeakMap.prototype.delete),Rt=i(WeakSet.prototype.add),ot=i(WeakSet.prototype.has),ao=ln(y.site),St=un(navigator.userAgent),Ee=ft(new b(y.exitPath,N)),po=`${Ee}?`,L=(t,e)=>{try{let n=new b(t,e);return{href:ft(n),origin:hn(n),protocol:mn(n),hostname:gn(n)}}catch{return}},uo=(t,e,n)=>{let o=n?"&noreferrer=1":"";return`${Ee}?q=${ro(t.href)}&trigger=${e}${o}`},rt=()=>{let t=Un(m,'meta[name="referrer" i][content]'),e=!1;for(let n=0;n<Wn(t);n+=1)e=pn(w($n(t,n),"content"),e);return e},q=(t,e,{target:n,noReferrer:o,replaces:r})=>{let s=uo(t,e,o);if(n){fe(d,s,n,"noopener");return}(r?oo:no)(location,s)},k=t=>an(t,N,ao),st=0,Nt,bt=!1,xt=t=>{if(st>0){Nt=t;return}t()},fo=t=>{if(st-=1,t&&(bt=!0),st>0)return;let e=bt?void 0:Nt;Nt=void 0,bt=!1,e&&e()},yo=t=>t!==void 0&&so(t.href,po),R=t=>{try{return mt(t)}catch{return}},_e=t=>Bt(w(t,"rel"),w(t,"referrerpolicy"),rt()),ho=t=>{let e=ce?ce(t):null,n=e===null?void 0:R(e);return n==="a"||n==="area"?_e(e):rt()},mo=t=>{let e=L(vn(Ln(t)));if(yo(e)){Zt(t);return}if(!On(t)||se(t)==="traverse"||!k(e)||An(t)!==null)return;Qt(t);let n={target:"",noReferrer:ho(t),replaces:se(t)==="replace"};xt(()=>q(e,"navigate",n))},we=t=>{let e=w(t,"href");return e===null&&K(t)===Mr?Pn(t,Dr,"href"):e},go=t=>{let e=dt(t);for(let n=0;n<e.length;n+=1){let o=e[n],r=R(o);if(r==="a"||r==="area"){let s=we(o);if(s!==null)return{node:o,href:s}}}},Te=()=>{let t=Hn(m,"base[target]");return t?w(t,"target"):""},Re=t=>w(t,"target")??Te(),Se=t=>{try{return{metaKey:In(t),ctrlKey:Mn(t),shiftKey:Dn(t),button:Cn(t)}}catch{return}},Ne=new wt,Eo=t=>{let e=!1,n=()=>{e=!0},o=()=>e||ot(Ne,t);return lo(t,{__proto__:null,preventDefault:{__proto__:null,configurable:!0,value:n},defaultPrevented:{__proto__:null,configurable:!0,get:o},returnValue:{__proto__:null,configurable:!0,get:()=>!o(),set:r=>{r||n()}}}),o},_o={click:new B,auxclick:new B,submit:new B},wo=(t,e)=>{let n=io[t],o=_o[t],r=[],s=c=>{for(let p=0;p<r.length;p+=1)if(r[p]===c)return!0;return!1},l=(c,p,h)=>{let g=i(h);function A(E){let S=g(this,E);return S===!1&&typeof E=="object"&&E!==null&&Rt(Ne,E),S}return{target:c,accessor:p,handler:h,wrapper:A,inFlight:0}},u=()=>{for(let c=0;c<e.length;c+=1)for(let p=0;p<n.length;p+=1){let h;try{h=n[p].get(e[c])}catch{continue}if(typeof h=="function"){let g=z(o,e[c]);(!g||g.wrapper!==h)&&(g=l(e[c],n[p],h),n[p].set(e[c],g.wrapper),Tt(o,e[c],g)),s(g)||(g.inFlight+=1,Et(r,g))}break}};return u(),{wrap:u,unwrap:()=>{for(let c=0;c<r.length;c+=1){let p=r[c];p.inFlight-=1,!(p.inFlight>0)&&(z(o,p.target)===p&&ge(o,p.target),p.accessor.get(p.target)===p.wrapper&&p.accessor.set(p.target,p.handler))}}}},Y={__proto__:null,go:()=>!1},To=(t,e)=>w(t,"download")!==null&&(e.origin===N||e.protocol==="blob:"||e.protocol==="data:"),Ro=(t,e,n)=>{let o=Q(Re(t),n),r=[];for(let l=0;l<zt.length;l+=1){let u=w(t,zt[l]);u!==null&&Et(r,[zt[l],u])}let s=To(t,e);return{__proto__:null,go:()=>{let l=j(m,"a");x(l,"href",e.href),x(l,"target",o||"_self");for(let u=0;u<r.length;u+=1)x(l,r[u][0],r[u][1]);return ae(l),o===""&&!s}}},be=t=>{let e=we(t);return e===null?void 0:L(e,tt(m))},xe=(t,e,n)=>{let o=be(t);if(!o)return Y;if(!k(o))return Ro(t,o,n);let r={target:St?"":Q(Re(t),n),noReferrer:_e(t),replaces:!1};return{__proto__:null,here:r.target==="",go:()=>(q(o,e,r),r.target==="")}},So=(t,e,n)=>({__proto__:null,plan:()=>xe(t,e,n)}),Oe=(t,e,n,o)=>{st+=1;let r=dt(t),s=r.length-1,l=wo(e,r),u,f,c=h=>{h===t&&u&&!u()&&(f=n.plan())};o&&(o.plan=()=>{f||c(t)});let p=h=>{h===t&&(l.wrap(),kn(t)&&c(h))};for(let h=0;h<s;h+=1)U(r[h],e,p,!0),U(r[h],e,p,!1);yt(t)||(Qt(t),u=Eo(t)),U(r[s],e,c,!1),he(d,()=>{let h=!1;try{l.unwrap();for(let g=0;g<s;g+=1)gt(r[g],e,p,!0),gt(r[g],e,p,!1);gt(r[s],e,c,!1),u&&!u()&&(f||(f=n.plan()),h=f.go())}finally{fo(h)}},0)},Ot=new B,No=(t,e)=>{let n=dt(t);for(let o=0;o<n.length;o+=1){let r=n[o],s=R(r);if(s==="button"||s==="input"){let l={__proto__:null,details:e,plan:void 0};Tt(Ot,r,l),he(d,()=>{ge(Ot,r),l.plan?.()},0);return}}},kt=(t,e)=>{if(e&&yt(t))return;let n=te(t),o=Se(t);if(!o||n==="auxclick"&&o.button!==1)return;!e&&n==="click"&&No(t,o);let r=go(t);!r||!k(L(r.href,tt(m)))||Oe(t,n,So(r.node,n,o))},G=(t,e,n,o)=>(e?w(e,n):null)??w(t,o),ke=(t,e)=>D(G(t,e,"formmethod","method")??""),bo=(t,e,n)=>Q(G(t,e,"formtarget","target")??Te(),n),Ce=(t,e)=>{let n=G(t,e,"formaction","action");return n?L(n,tt(m)):L(Kn(m))},Ct=(t,e)=>{let n=ke(t,e);if(n==="post"||n==="dialog")return;let o=Ce(t,e);return o&&(o.protocol==="https:"||o.protocol==="http:")?o:void 0},Ie=(t,e)=>{if((e&&(R(e)==="button"?oe:re)(e))===t)try{return new Vt(t,e)}catch{}return new Vt(t)},It=t=>{let e="",n=0;for(let o=0;o<t.length;o+=1){let r=de(t,o);(r===13||r===10)&&(e+=`${H(t,n,o)}\r
+`,r===13&&de(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+H(t,n)},xo=t=>{try{return It(xn(t))}catch{return""}},Oo=(t,e,n)=>{let o;try{o=Ie(t,e)}catch{return}try{let r=new b(n.href),s=new _n;return Jt(o,(l,u)=>{bn(s,It(u),typeof l=="string"?It(l):xo(l))}),En(r,`?${Nn(s)}`),L(ft(r))??n}catch{return n}},ko=(t,e)=>{let n=[],o=!0;try{Jt(Ie(t,e),(r,s)=>{typeof r!="string"&&!F&&(o=!1),Et(n,[s,r])})}catch{return}return o?n:void 0},Co=(t,e)=>{let n;if(typeof e!="string"){n=j(m,"input");let o=new F;Rn(wn(o),e),x(n,"type","file"),Sn(n,Tn(o))}else e!=="UTF-8"&&D(t)==="_charset_"?(n=j(m,"textarea"),to(n,e)):(n=j(m,"input"),x(n,"type","hidden"),x(n,"value",e));return x(n,"name",t),n},Mt=null,Io=(t,e)=>{let n=j(m,"form");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&x(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)ht(n,Co(e[o][0],e[o][1]));Mt=n;try{ht(jn(m),n),pe(n)}finally{Mt=null,Fn(n)}},Mo=t=>{if(!(!t||R(t)==="input"&&D(w(t,"type")??"")==="image"))return w(t,"value")??void 0},Do=t=>{ee(t)===Mt&&Zt(t)},Me=(t,e,n)=>{if(!et(t))return Y;if(ke(t,e)==="dialog"){let c=ue&&eo(t,"dialog"),p=Mo(e);return{__proto__:null,go:()=>(c&&ue(c,p),!1)}}let r=Ct(t,e),s=bo(t,e,n);if(k(r)){let c={target:St?"":s,noReferrer:Bt(w(t,"rel"),null,rt()),replaces:!1},p=Oo(t,e,r);return p&&et(t)?{__proto__:null,here:c.target==="",go:()=>(q(p,"submit",c),c.target==="")}:Y}let l=Ce(t,e);if(!l)return Y;let u=["action",l.href,"method",G(t,e,"formmethod","method"),"enctype",G(t,e,"formenctype","enctype"),"target",s||"_self","accept-charset",w(t,"accept-charset"),"rel",w(t,"rel")],f=ko(t,e);return f&&et(t)?{__proto__:null,go:()=>(Io(u,f),s==="")}:Y},Lo=(t,e,n)=>({__proto__:null,plan:()=>Me(t,e,n)}),vo=t=>{if(!t.isTrusted)return;let e=ee(t);if(R(e)!=="form")return;let n=ne?ne(t):null;if(!k(Ct(e,n)))return;let o=n?z(Ot,n):void 0;Oe(t,"submit",Lo(e,n,o?.details??it),o)},Dt=t=>{try{return Bn(t)}catch{return null}},Ao=t=>{try{return zn(t)}catch{try{return qn(t)}catch{return null}}},Po=(t,e,n)=>{let o=Ao(t);if(o)return o;let r=M(t);return r===null&&(n||t!==e)?Dt(t):r},Lt=t=>{try{return R(t)!=="fieldset"&&Vn(t,":disabled")}catch{return!1}},Fo=t=>{try{let e=R(t);if(e==="summary"){let o=M(t);return R(o)==="details"&&Xn(o,":scope > summary")===t}if(e==="button"){let o=Gn(t);return(o==="submit"||o==="reset")&&oe(t)!==null&&!Lt(t)}let n=e==="input"?Yn(t):"";return n==="submit"||n==="image"||n==="reset"?re(t)!==null&&!Lt(t):n==="checkbox"||n==="radio"||n==="file"||n==="color"}catch{return!1}},Ho=(t,e,n)=>{let o,r;try{o=le(t),r=ie(t)}catch{return}if(!(o!==m||(n?ie(t,Lr):r)===m))for(let s=t;s!==null;){let l=R(s);if(l==="a"||l==="area")return l==="a"||et(s)?s:void 0;if(!e||Fo(s))return;s=Po(s,r,n)}},De=t=>{t.here?xt(t.go):t.go()},Le=(t,e,n,o)=>{let r=Ho(t,e,n);return!r||!k(be(r))?!1:(De(xe(r,"click",o)),!0)},Uo=t=>{try{return te(t)}catch{return}};HTMLElement.prototype.click={click(){(Lt(this)||!Le(this,!0,!0,it))&&ae(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(Uo(t)==="click"&&!yt(t)){let e=Se(t);if(e&&Le(this,Jn(t),Qn(t),e))return!0}return Zn(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=R(this)==="form"&&le(this)===m&&k(Ct(this,null))?Me(this,null,it):void 0;if(t){De(t);return}pe(this)}}.submit;let Wo=t=>{let e=_(vr,t);return e!==null&&_(Ar,e[1]??"")!==null};y.windowOpen==="enforce"&&(d.open={open(t,e,n){let o=t===void 0?"":`${t}`,r=e===void 0?"_blank":`${e}`,s=n===void 0?"":`${n}`,l=L(o,tt(m));if(!k(l))return fe(d,o,r,s);let u={target:St?"":Q(r||"_blank",it),noReferrer:Wo(s)||rt(),replaces:!1};return u.target===""?xt(()=>q(l,"navigate",u)):q(l,"navigate",u),null}}.open);let $o=i(Element.prototype.attachShadow),Ko=a(ShadowRoot.prototype,"mode"),X=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?i(n.get):void 0},vt=X(ShadowRoot.prototype,"clonable"),ve=X(ShadowRoot.prototype,"delegatesFocus"),Ae=X(ShadowRoot.prototype,"serializable"),Pe=X(ShadowRoot.prototype,"slotAssignment"),Fe=X(ShadowRoot.prototype,"customElementRegistry"),jo=d.customElements,Bo=Boolean,He=t=>kt(t,!0),zo=Node.prototype.cloneNode,qo=Document.prototype.importNode,Ue=HTMLElement.prototype.attachInternals,W=a(Node.prototype,"firstChild"),Yo=a(Node.prototype,"lastChild"),ct=a(Node.prototype,"nextSibling"),Go=i(Node.prototype.contains),We=a(Node.prototype,"nodeName"),Xo=a(Element.prototype,"shadowRoot"),$e=a(HTMLTemplateElement.prototype,"content"),Vo=i(Element.prototype.matches),At=t=>{try{return Xo(t)}catch{return null}},Ke=t=>R(t)==="template"&&K(t)===fn,Jo=t=>{try{return!Vo(t,":defined")}catch{return!1}},Qo=t=>{let e={__proto__:null,mode:"closed",clonable:!0};if(ve&&(e.delegatesFocus=ve(t)),Ae&&(e.serializable=Ae(t)),Pe&&(e.slotAssignment=Pe(t)),Fe){let n=Fe(t);n!==jo&&(e.customElementRegistry=n)}return e},Pt=new B,je=new wt,Ft=!1,v,Ht=new wt,Be=(t,e)=>{let n=e,o=!1;if(vt&&e!==null&&(typeof e=="object"||typeof e=="function")){let s=`${e.mode}`,l=Bo(e.clonable);o=l&&s==="closed",n={__proto__:e,mode:s,clonable:l&&!o}}let r=$o(t,n);return Ko(r)==="closed"&&(U(r,"click",He,!0),U(r,"auxclick",He,!0)),o&&(Tt(Pt,t,r),Rt(je,r),Ft=!0),r},ze=(t,e,n)=>{let o;try{o=Be(e,Qo(t))}catch{return}for(let r=W(t);r;r=ct(r))ht(o,n(r))},qe=(t,e,n,o=W(t))=>{for(let r=o,s=W(e);r&&s;)n(r,s),r=ct(r),s=ct(s)},Zo=(t,e,n)=>{let o={__proto__:null},r=0;for(let l=t,u=M(l)||Dt(l);u;l=u,u=M(l)||Dt(l))o[r]=l,r+=1;let s=e;for(;s&&r>0;){r-=1;let l=o[r],u=M(l),f=null;u?n(s,u,(c,p)=>{p===l&&(f=c)}):f=At(s),s=f}return s},Ye=t=>{if(!v||!Jo(t)||ot(Ht,t))return;let e=Zo(t,v.source,v.pairs),n=e&&z(Pt,e);n&&R(t)===mt(e)&&K(t)===K(e)&&(Rt(Ht,t),ze(n,t,v.cloneChild))},tr={attachShadow(t){return Ye(this),Be(this,t)}}.attachShadow;if(Element.prototype.attachShadow=tr,Ue&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return Ye(this),O(Ue,this,t)}}.attachInternals),vt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,"clonable");me(ShadowRoot.prototype,"clonable",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return ot(je,this)||vt(this)}},"clonable").get})}let er=(t,e,n,o,r)=>{let s={__proto__:null},l=0,u=(f,c)=>{s[l]=f,s[l+1]=c,l+=2};for(r?u(t,e):o(t,e,u);l>0;){l-=2;let f=s[l],c=s[l+1];if(We(f)===We(c)){let p=z(Pt,f);p&&!ot(Ht,c)&&ze(p,c,n),o(f,c,u),Ke(f)&&Ke(c)&&u($e(f),$e(c));let h=At(f),g=At(c);h&&g&&u(h,g)}}},Ut=(t,e,n,o,r,s=qe,l=!0)=>{if(!Ft)return O(t,e,n);let u=v;v={__proto__:null,source:o,cloneChild:r,pairs:s};let f;try{f=O(t,e,n)}finally{v=u}return er(o,f,r,s,l),f},Wt={cloneNode(...t){return Ut(zo,this,t,this,e=>O(Wt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Wt;let Ge={importNode(...t){return Ut(qo,this,t,t[0],e=>O(Ge,this,[e,!0]))}}.importNode;Document.prototype.importNode=Ge;let nr=a(Range.prototype,"startContainer"),or=a(Range.prototype,"startOffset"),rr=a(Range.prototype,"endContainer"),sr=a(Range.prototype,"commonAncestorContainer"),cr=Range.prototype.cloneContents,lr=Range.prototype.extractContents,Xe=(t,e)=>{if(t===e||!Go(t,e))return null;let n=e;for(;M(n)!==t;)n=M(n);return n},ir=(t,e)=>{let n=W(t);for(let o=e;n&&o>0;o-=1)n=ct(n);return n},Ve=(t,e,n,o)=>{if(!Ft)return O(t,e,n);let r=nr(e),s=or(e),l=rr(e),u=(f,c,p)=>{let h=Xe(f,r),g=Xe(f,l);if(o&&(h||g||f===r||f===l)){let A=W(c),E=Yo(c);h&&A&&p(h,A),g&&E&&p(g,E);return}qe(f,c,p,f===r?ir(f,s):h??W(f))};return Ut(t,e,n,sr(e),f=>O(Wt,f,[!0]),u,!1)};Range.prototype.cloneContents={cloneContents(...t){return Ve(cr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return Ve(lr,this,t,!0)}}.extractContents;let ar=typeof TrustedHTML=="function"?i(TrustedHTML.prototype.toString):void 0,pr=d.trustedTypes,ur=typeof TrustedTypePolicyFactory=="function"?i(TrustedTypePolicyFactory.prototype.createPolicy):void 0,fr=typeof TrustedTypePolicy=="function"?i(TrustedTypePolicy.prototype.createHTML):void 0,V,$t,dr=t=>{if(V===void 0)try{V=ur(pr,Fr,{__proto__:null,createHTML:e=>{if(e!==$t)throw new TypeError("The exit interstitial policy makes only the markup that the guard opened.");return e}})}catch{V=null}if(V){$t=t;try{return fr(V,t)}catch{return}finally{$t=void 0}}},Je=(t,e)=>Pr[t]===!0||e&&t==="noscript",yr=t=>{let e="",n=0;pt.lastIndex=0;for(let o=_(pt,t);o;o=_(pt,t)){let r=o[1]?ye(o[1],16):ye(o[2],10);e+=`${H(t,n,o.index)}${r<128?co(r):"\uFFFD"}`,n=pt.lastIndex}return D(e+H(t,n))==="closed"},hr=(t,e,n)=>{if(n==="script"){let o=0;at.lastIndex=e;for(let r=_(at,t);r;r=_(at,t))if(r[1]==="/"){if(o<2)return r.index;o=1}else r[1]===""?o=o===1?2:o:r[0]==="-->"?o=0:(o=o||1,at.lastIndex=r.index+2)}else if(n!=="plaintext"){Xt.lastIndex=e;for(let o=_(Xt,t);o;o=_(Xt,t))if(D(o[1])===n)return o.index}return-1},mr=(t,e,n)=>{let o=!0,r;try{r=ar(t)}catch{o=!1,r=`${t}`}let s={__proto__:null},l=!1,u=(E,S)=>{let $=!S;P.lastIndex=E;for(let C=_(P,r);C;C=_(P,r)){if(C[2])return P.lastIndex;if(!$&&D(C[3])==="shadowrootmode"){$=!0;let jt=C[4]??C[5]??C[6];if(jt!==void 0&&yr(jt)){let tn=r[P.lastIndex-1],en=C[6]===void 0&&(tn==='"'||tn==="'")?P.lastIndex-1:P.lastIndex;s[en-jt.length]=en,l=!0}}}return-1},f=Je(e,n)?0:-1,c=f===0||dn[e]?-1:0,p;for(;c>=0;){p&&(c=hr(r,c,p),p=void 0),qt.lastIndex=c;let E=c<0?null:_(qt,r);if(!E)break;if(c=qt.lastIndex,E[1])r[c]===">"?c+=1:r[c]==="-"&&r[c+1]===">"?c+=2:(Yt.lastIndex=c,c=_(Yt,r)?Yt.lastIndex:-1);else if(E[2])Gt.lastIndex=c,c=_(Gt,r)?Gt.lastIndex:-1;else{let S=D(E[4]),$=E[3]==="";if(c=u(c,$&&S==="template"),$&&Je(S,n)){f=c;break}p=$&&dn[S]?S:void 0}}if(f>=0){Z.lastIndex=f;for(let E=_(Z,r);E;E=_(Z,r))u(Z.lastIndex-1,!0),Z.lastIndex=E.index+1}if(!l)return o?t:r;let h="",g=0;for(ut.lastIndex=0;_(ut,r);){let E=s[ut.lastIndex];E!==void 0&&(h+=`${H(r,g,ut.lastIndex)}open`,g=E)}let A=h+H(r,g);return o?dr(A)??t:A},gr=t=>{try{return K(t)===fn?mt(t):"svg"}catch{return}},Er=[[Element.prototype,"setHTMLUnsafe",!0],[ShadowRoot.prototype,"setHTMLUnsafe",!0],[Document,"parseHTMLUnsafe",!1],[Element.prototype,"setHTML",!0],[ShadowRoot.prototype,"setHTML",!0],[Document,"parseHTML",!1]];for(let[t,e,n]of Er){let o=t[e];typeof o=="function"&&(t[e]={[e](...r){return r.length>0&&(r[0]=mr(r[0],gr(this),n)),O(o,this,r)}}[e])}let Kt=()=>{T&&U(T,"navigate",mo,!0),nt(d,"click",kt,!0),nt(d,"auxclick",kt,!0),nt(d,"submit",vo,!0),nt(d,"formdata",Do,!0)};Kt();let lt=Reflect.apply,_r=Document.prototype.open,Qe=Document.prototype.write,wr=Document.prototype.writeln,Tr=d.trustedTypes?.emptyHTML??"",Rr=m.implementation.createDocument(null,null,null),Sr=a(DOMException.prototype,"name"),Nr=t=>{try{return Sr(t)==="InvalidStateError"}catch{return!1}},Ze=(t,e,n)=>{try{lt(e,Rr,n)}catch(o){if(!Nr(o))throw o}try{lt(Qe,t,[Tr])}finally{Kt()}return lt(e,t,n)},br={open(...t){try{return lt(_r,this,t)}finally{Kt()}},write(...t){return Ze(this,Qe,t)},writeln(...t){return Ze(this,wr,t)}};for(let t of["open","write","writeln"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:br[t]})}yn({"site":"medicalsupplycanada.com","exitPath":"\/url"});})();
+//# sourceURL=exit-interstitial.js
+</script>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="https://medicalsupplycanada.com/"><link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin=""><title>
+      Medical Supply Canada
+</title>
+
+    
+      <meta name="description" content="Discover a trusted medical supply business in Canada, offering high-quality healthcare products and equipment for hospitals, clinics, and home care. Reliable solutions, exceptional service, and nationwide delivery to meet your medical needs">
+    
+
+    
+
+<meta property="og:site_name" content="Medical Supply Canada">
+<meta property="og:url" content="https://medicalsupplycanada.com/">
+<meta property="og:title" content="Medical Supply Canada">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Discover a trusted medical supply business in Canada, offering high-quality healthcare products and equipment for hospitals, clinics, and home care. Reliable solutions, exceptional service, and nationwide delivery to meet your medical needs"><meta property="og:image" content="http://medicalsupplycanada.com/cdn/shop/files/MSClogo_e2cb375c-2409-436d-9e8a-c77fcce0aecd.png?height=628&amp;pad_color=ffffff&amp;v=1737566318&amp;width=1200">
+  <meta property="og:image:secure_url" content="https://medicalsupplycanada.com/cdn/shop/files/MSClogo_e2cb375c-2409-436d-9e8a-c77fcce0aecd.png?height=628&amp;pad_color=ffffff&amp;v=1737566318&amp;width=1200">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="628"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Medical Supply Canada">
+<meta name="twitter:description" content="Discover a trusted medical supply business in Canada, offering high-quality healthcare products and equipment for hospitals, clinics, and home care. Reliable solutions, exceptional service, and nationwide delivery to meet your medical needs">
+
+
+    <script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/constants.js?v=132983761750457495441737484894" defer="defer"></script>
+    <script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/pubsub.js?v=158357773527763999511737484896" defer="defer"></script>
+    <script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/global.js?v=152862011079830610291737484894" defer="defer"></script>
+    <script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/details-disclosure.js?v=13653116266235556501737484894" defer="defer"></script>
+    <script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/details-modal.js?v=25581673532751508451737484894" defer="defer"></script>
+    <script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/search-form.js?v=133129549252120666541737484896" defer="defer"></script><script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/animations.js?v=88693664871331136111737484894" defer="defer"></script><script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/64105971782/digital_wallets/dialog">
+<link rel="ucp" href="/.well-known/ucp" version="2026-08-25"><script async="async" src="/checkouts/internal/preloads.js?locale=en-CA"></script>
+<script id="shopify-features" type="application/json">{"accessToken":"61af4e9ed148e8b814b019740146f393","betas":["rich-media-storefront-analytics"],"domain":"medicalsupplycanada.com","predictiveSearch":true,"shopId":64105971782,"locale":"en"}</script>
+<script>var Shopify = Shopify || {};
+Shopify.shop = "b2futr-jx.myshopify.com";
+Shopify.locale = "en";
+Shopify.currency = {"active":"CAD","rate":"1.0"};
+Shopify.country = "CA";
+Shopify.theme = {"name":"Dawn","id":135006814278,"schema_name":"Dawn","schema_version":"15.2.0","theme_store_id":887,"role":"main"};
+Shopify.theme.handle = "null";
+Shopify.theme.style = {"id":null,"handle":null};
+Shopify.cdnHost = "medicalsupplycanada.com/cdn";
+Shopify.routes = Shopify.routes || {};
+Shopify.routes.root = "/";
+Shopify.shopJsCdnBaseUrl = "https://cdn.shopify.com/shopifycloud/shop-js";
+Shopify.SignInWithShop = Shopify.SignInWithShop || {};
+Shopify.SignInWithShop.User = Shopify.SignInWithShop.User || {};
+Shopify.SignInWithShop.User.recognized = false;</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script>!function(o){function n(){var o=[];function n(){o.push(Array.prototype.slice.apply(arguments))}return n.q=o,n}var t=o.Shopify=o.Shopify||{};t.loadFeatures=n(),t.autoloadFeatures=n()}(window);</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.SignInWithShop = window.Shopify.SignInWithShop || {};
+  window.Shopify.SignInWithShop.assetMetrics = { sampleRate: 0.25 };
+  window.Shopify.SignInWithShop.eligible = true;
+</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"index"}</script>
+<script defer="defer" async="" type="module" src="https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js"></script>
+<script type="module">
+  await import("https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js");
+
+  window.Shopify.SignInWithShop?.initShopCartSync?.({"fedCMEnabled":true,"windoidEnabled":true,"backendHost":"bWVkaWNhbHN1cHBseWNhbmFkYS5jb20="});
+
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
+  window.Shopify.featureAssets['shop-js'] = {"avatar":["modules/v2/loader.avatar.en.esm.js"],"checkout-modal":["modules/v2/loader.checkout-modal.en.esm.js"],"init-customer-accounts-sign-up":["modules/v2/loader.init-customer-accounts-sign-up.en.esm.js"],"init-customer-accounts":["modules/v2/loader.init-customer-accounts.en.esm.js"],"init-fed-cm":["modules/v2/loader.init-fed-cm.en.esm.js"],"init-shop-cart-sync":["modules/v2/loader.init-shop-cart-sync.en.esm.js"],"init-shop-email-lookup-coordinator":["modules/v2/loader.init-shop-email-lookup-coordinator.en.esm.js"],"init-shop-user-recognition":["modules/v2/loader.init-shop-user-recognition.en.esm.js"],"init-windoid":["modules/v2/loader.init-windoid.en.esm.js"],"lead-capture":["modules/v2/loader.lead-capture.en.esm.js"],"listener":["modules/v2/loader.listener.en.esm.js"],"pay-button":["modules/v2/loader.pay-button.en.esm.js"],"payment-terms":["modules/v2/loader.payment-terms.en.esm.js"],"shop-button":["modules/v2/loader.shop-button.en.esm.js"],"shop-cart-sync":["modules/v2/loader.shop-cart-sync.en.esm.js"],"shop-cash-offers":["modules/v2/loader.shop-cash-offers.en.esm.js"],"shop-follow-button":["modules/v2/loader.shop-follow-button.en.esm.js"],"shop-login-button":["modules/v2/loader.shop-login-button.en.esm.js"],"shop-login":["modules/v2/loader.shop-login.en.esm.js"],"shop-toast-manager":["modules/v2/loader.shop-toast-manager.en.esm.js"],"shop-user-recognition":["modules/v2/loader.shop-user-recognition.en.esm.js"]};
+</script>
+<script id="__st">var __st={"a":64105971782,"offset":-18000,"reqid":"eed3b402-608c-48e5-b429-52378e038f3f-1794980718","pageurl":"medicalsupplycanada.com\/","u":"002614ef731d","p":"home"};</script>
+<script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+<script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(','),a=t=>()=>t?[...document.querySelectorAll(t)].map((t=>t.form)):[];function s(){const t=[...o],e=r(t);return a(e)}const i='password',u='form_key',d=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',i],f=()=>{try{return window.sessionStorage}catch{return}},m='__shopify_v',_=t=>t.elements[u];function p(t,e,n=!1){try{const o=window.sessionStorage,c=JSON.parse(o.getItem(e)),{data:r}=function(t){const{data:e,action:n}=t;return t[m]||n?{data:e,action:n}:{data:t,action:n}}(c);for(const[e,n]of Object.entries(r))t.elements[e]&&(t.elements[e].value=n);n&&o.removeItem(e)}catch(o){console.error('form repopulation failed',{error:o})}}const l='form_type',E='cptcha';function T(t){t.dataset[E]=!0}const w=window,h=w.document,L='Shopify',v='ce_forms',y='captcha';let A=!1;((t,e)=>{const n=(g='f06e6c50-85a8-45c8-87d0-21a2b65856fe',I='https://cdn.shopify.com/shopifycloud/storefront-forms-hcaptcha/ce_storefront_forms_captcha_hcaptcha.v1.5.3.iife.js',D={infoText:'Protected by hCaptcha',privacyText:'Privacy',termsText:'Terms'},(t,e,n)=>{const o=w[L][v],c=o.bindForm;if(c)return c(t,g,e,D).then(n);var r;o.q.push([[t,g,e,D],n]),r=I,A||(h.body.append(Object.assign(h.createElement('script'),{id:'captcha-provider',async:!0,src:r})),A=!0)});var g,I,D;w[L]=w[L]||{},w[L][v]=w[L][v]||{},w[L][v].q=[],w[L][y]=w[L][y]||{},w[L][y].protect=function(t,e){n(t,void 0,e),T(t)},Object.freeze(w[L][y]),function(t,e,n,w,h,L){const[v,y,A,g]=function(t,e,n){const i=e?o:[],u=t?c:[],d=[...i,...u],f=r(d),m=r(i),_=r(d.filter((([t,e])=>n.includes(e))));return[a(f),a(m),a(_),s()]}(w,h,L),I=t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form},D=t=>v().includes(t);t.addEventListener('submit',(t=>{const e=I(t);if(!e)return;const n=D(e)&&!e.dataset.hcaptchaBound&&!e.dataset.recaptchaBound,o=_(e),c=g().includes(e)&&(!o||!o.value);(n||c)&&t.preventDefault(),c&&!n&&(function(t){try{if(!f())return;!function(t){const e=f();if(!e)return;const n=_(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){_(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:u})),t.elements[u].value=e}(t,e),function(t,e){const n=f();if(!n)return;const o=[...t.querySelectorAll(`input[type='${i}']`)].map((({name:t})=>t)),c=[...d,...o],r={};for(const[a,s]of new FormData(t).entries())c.includes(a)||(r[a]=s);n.setItem(e,JSON.stringify({[m]:1,action:t.action,data:r}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(e),e.submit())}));const S=(t,e)=>{t&&!t.dataset[E]&&(n(t,e.some((e=>e===t))),T(t))};for(const o of['focusin','change'])t.addEventListener(o,(t=>{const e=I(t);D(e)&&S(e,y())}));const B=e.get('form_key'),M=e.get(l),P=B&&M;t.addEventListener('DOMContentLoaded',(()=>{const t=y();if(P)for(const e of t)e.elements[l].value===M&&p(e,B);[...new Set([...A(),...v().filter((t=>'true'===t.dataset.shopifyCaptcha))])].forEach((e=>S(e,t)))}))}(h,new URLSearchParams(w.location.search),n,t,e,['guest_login'])})(!0,!0)}();</script>
+<script integrity="sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//medicalsupplycanada.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js" crossorigin="anonymous"></script>
+<script>(function () {var userAgent = navigator.userAgent;var platform = navigator.platform;var maxTouchPoints = navigator.maxTouchPoints || 0;var isIOS = /iPad|iPhone|iPod/.test(platform) || (platform === 'MacIntel' && maxTouchPoints > 1);var isMacSafari = platform.indexOf('Mac') === 0 && /Safari/.test(userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(userAgent);var isAppleSafari = isIOS || isMacSafari;if (isAppleSafari) {fetch('/sf_private_access_tokens' + location.search).catch(function () {});}function browserMajorVersion(pattern) {var match = userAgent.match(pattern);return match ? parseInt(match[1], 10) : null;}function shouldLoadAutosizesPolyfill() {if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {return false;}var chromeVersion = browserMajorVersion(/Chrome\/(\d+)/);if (chromeVersion !== null) {return chromeVersion < 126;}var firefoxVersion = browserMajorVersion(/Firefox\/(\d+)/);if (firefoxVersion !== null) {return firefoxVersion < 150;}var safariVersion = isAppleSafari ? browserMajorVersion(/Version\/(\d+).*Safari\//) : null;if (safariVersion !== null) {return safariVersion < 27;}return true;}if (shouldLoadAutosizesPolyfill()) {var autosizesScript = document.createElement('script');autosizesScript.async = true;autosizesScript.crossOrigin = 'anonymous';autosizesScript.src = "//medicalsupplycanada.com/cdn/shopifycloud/storefront/assets/storefront/autosizes-84416378.js";(document.head || document.documentElement).appendChild(autosizesScript);}window.ShopifyAnalytics = window.ShopifyAnalytics || {};window.ShopifyAnalytics.performance = window.ShopifyAnalytics.performance || {};(function () {var LONG_FRAME_THRESHOLD = 50;var longAnimationFrames = [];var activeRafId = null;function collectLongFrames() {var previousTime = null;function rafMonitor(now) {if (activeRafId === null) {return;}var delta = now - previousTime;if (delta > LONG_FRAME_THRESHOLD) {longAnimationFrames.push({startTime: previousTime,endTime: now,});}previousTime = now;activeRafId = requestAnimationFrame(rafMonitor);}previousTime = performance.now();activeRafId = requestAnimationFrame(rafMonitor);}if (!window.PerformanceObserver?.supportedEntryTypes?.includes('long-animation-frame')) {collectLongFrames();var timeoutId = setTimeout(function () {cancelAnimationFrame(activeRafId);}, 10000);window.ShopifyAnalytics.performance.getLongAnimationFrames = function (stopCollection) {if (stopCollection === undefined) {stopCollection = false;}if (stopCollection) {clearTimeout(timeoutId);cancelAnimationFrame(activeRafId);}return longAnimationFrames;};}})();})();</script><script id="shopify-origin-trials" async="async" integrity="sha256-hfGAxKJ6MFnGQCYgUfqgtJBsk7WSUo2LPuoHgEkokSg=" src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js" crossorigin="anonymous" onload="window.__shopifyOriginTrialsDone = true" onerror="window.__shopifyOriginTrialsDone = true"></script>
+<script>(()=>{var d="shopify:webmcp_adapter_loaded",n=Symbol.for("shopify.webmcp_adapter_loading");function s(c,a,{win:r=window,doc:o=document}={}){function p(){try{return r.localStorage.getItem(d)==="true"}catch{return!1}}function l(){try{r.localStorage.setItem(d,"true")}catch{}}function u(){return typeof(o.modelContext||r.navigator?.modelContext)?.registerTool=="function"}function f(){if(r[n]||!u())return;let t=o.head||o.getElementsByTagName("head")[0];if(!t)return;let e=o.createElement("script");e.type="module",e.crossOrigin="anonymous",a&&(e.integrity=a),e.src=c,e.addEventListener("load",l,{once:!0}),e.addEventListener("error",()=>{r[n]=!1},{once:!0}),t.appendChild(e),r[n]=!0}function _(t){let e=o.getElementById("shopify-origin-trials");if(!e||r.__shopifyOriginTrialsDone){t();return}e.addEventListener("load",t,{once:!0}),e.addEventListener("error",t,{once:!0})}function i(){_(()=>r.setTimeout(f,0))}function m(){o.addEventListener("DOMContentLoaded",i,{once:!0})}p()?i():m()}s("\/\/medicalsupplycanada.com\/cdn\/shopifycloud\/storefront\/assets\/storefront\/webmcp-f2c7e115.js","sha256-yxTnz8MXPs9PsqZUgco5NBrdINJtbRzOHPFz1IUHz+w=");})();
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.dynamic.init">var Shopify=Shopify||{};Shopify.PaymentButton=Shopify.PaymentButton||{isStorefrontPortableWallets:!0,init:function(){window.Shopify.PaymentButton.init=function(){};var t=document.createElement("script");t.src="https://medicalsupplycanada.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js",t.type="module",document.head.appendChild(t)}};
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.buyer_consent">
+  function portableWalletsFindBuyerConsent(e){if(!e)return[document.getElementById("shopify-buyer-consent"),document.getElementById("shopify-subscription-policy-button")];let t=e.parentNode?.firstElementChild;for(;t&&"shopify-buyer-consent"!==t.id;)t=t.nextElementSibling;return[t,t?.querySelector("#shopify-subscription-policy-button")]}function portableWalletsOpenPolicy(e){let t=(e.target.closest?.("#shopify-subscription-policy-button")?.closest("#shopify-buyer-consent:not(.hidden)"))?.parentNode?.firstElementChild;for(;t&&!t.portableWalletsPolicyCallback;)t=t.nextElementSibling;t?.portableWalletsPolicyCallback(e)}function portableWalletsSetPolicyCallback(e,t){t?.isConnected&&e&&(t.portableWalletsPolicyCallback=e,(e=t.getRootNode()).removeEventListener("click",e.portableWalletsPolicyListener,!0),e.portableWalletsPolicyListener=portableWalletsOpenPolicy,e.addEventListener("click",portableWalletsOpenPolicy,!0))}function portableWalletsHideBuyerConsent(e,t){var[l,o]=portableWalletsFindBuyerConsent(t);portableWalletsSetPolicyCallback(e,t),l&&o&&(l.classList.add("hidden"),l.setAttribute("aria-hidden","true"),o.removeEventListener("click",e))}function portableWalletsShowBuyerConsent(e,t){var[l,o]=portableWalletsFindBuyerConsent(t);portableWalletsSetPolicyCallback(e,t),l&&o&&(l.classList.remove("hidden"),l.removeAttribute("aria-hidden"),t||o.addEventListener("click",e))}window.Shopify?.PaymentButton&&(window.Shopify.PaymentButton.hideBuyerConsent=portableWalletsHideBuyerConsent,window.Shopify.PaymentButton.showBuyerConsent=portableWalletsShowBuyerConsent);
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
+</script>
+<script id="sections-script" data-sections="header" defer="defer" src="//medicalsupplycanada.com/cdn/shop/t/1/compiled_assets/scripts.js?v=184325197989695213571737484911"></script>
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+
+
+    <style data-shopify="">
+      @font-face {
+  font-family: Questrial;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//medicalsupplycanada.com/cdn/fonts/questrial/questrial_n4.66abac5d8209a647b4bf8089b0451928ef144c07.woff2") format("woff2"),
+       url("//medicalsupplycanada.com/cdn/fonts/questrial/questrial_n4.e86c53e77682db9bf4b0ee2dd71f214dc16adda4.woff") format("woff");
+}
+
+      
+      
+      
+      @font-face {
+  font-family: Questrial;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//medicalsupplycanada.com/cdn/fonts/questrial/questrial_n4.66abac5d8209a647b4bf8089b0451928ef144c07.woff2") format("woff2"),
+       url("//medicalsupplycanada.com/cdn/fonts/questrial/questrial_n4.e86c53e77682db9bf4b0ee2dd71f214dc16adda4.woff") format("woff");
+}
+
+
+      
+        :root,
+        .color-scheme-1 {
+          --color-background: 255,255,255;
+        
+          --gradient-background: #ffffff;
+        
+
+        
+
+        --color-foreground: 18,18,18;
+        --color-background-contrast: 191,191,191;
+        --color-shadow: 18,18,18;
+        --color-button: 18,18,18;
+        --color-button-text: 255,255,255;
+        --color-secondary-button: 255,255,255;
+        --color-secondary-button-text: 18,18,18;
+        --color-link: 18,18,18;
+        --color-badge-foreground: 18,18,18;
+        --color-badge-background: 255,255,255;
+        --color-badge-border: 18,18,18;
+        --payment-terms-background-color: rgb(255 255 255);
+      }
+      
+        
+        .color-scheme-2 {
+          --color-background: 243,243,243;
+        
+          --gradient-background: #f3f3f3;
+        
+
+        
+
+        --color-foreground: 18,18,18;
+        --color-background-contrast: 179,179,179;
+        --color-shadow: 18,18,18;
+        --color-button: 18,18,18;
+        --color-button-text: 243,243,243;
+        --color-secondary-button: 243,243,243;
+        --color-secondary-button-text: 18,18,18;
+        --color-link: 18,18,18;
+        --color-badge-foreground: 18,18,18;
+        --color-badge-background: 243,243,243;
+        --color-badge-border: 18,18,18;
+        --payment-terms-background-color: rgb(243 243 243);
+      }
+      
+        
+        .color-scheme-3 {
+          --color-background: 36,40,51;
+        
+          --gradient-background: #242833;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 47,52,66;
+        --color-shadow: 18,18,18;
+        --color-button: 255,255,255;
+        --color-button-text: 0,0,0;
+        --color-secondary-button: 36,40,51;
+        --color-secondary-button-text: 255,255,255;
+        --color-link: 255,255,255;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 36,40,51;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(36 40 51);
+      }
+      
+        
+        .color-scheme-4 {
+          --color-background: 18,18,18;
+        
+          --gradient-background: #121212;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 146,146,146;
+        --color-shadow: 18,18,18;
+        --color-button: 255,255,255;
+        --color-button-text: 18,18,18;
+        --color-secondary-button: 18,18,18;
+        --color-secondary-button-text: 255,255,255;
+        --color-link: 255,255,255;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 18,18,18;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(18 18 18);
+      }
+      
+        
+        .color-scheme-5 {
+          --color-background: 51,79,180;
+        
+          --gradient-background: #334fb4;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 23,35,81;
+        --color-shadow: 18,18,18;
+        --color-button: 255,255,255;
+        --color-button-text: 51,79,180;
+        --color-secondary-button: 51,79,180;
+        --color-secondary-button-text: 255,255,255;
+        --color-link: 255,255,255;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 51,79,180;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(51 79 180);
+      }
+      
+
+      body, .color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-4, .color-scheme-5 {
+        color: rgba(var(--color-foreground), 0.75);
+        background-color: rgb(var(--color-background));
+      }
+
+      :root {
+        --font-body-family: Questrial, sans-serif;
+        --font-body-style: normal;
+        --font-body-weight: 400;
+        --font-body-weight-bold: 700;
+
+        --font-heading-family: Questrial, sans-serif;
+        --font-heading-style: normal;
+        --font-heading-weight: 400;
+
+        --font-body-scale: 1.0;
+        --font-heading-scale: 1.0;
+
+        --media-padding: px;
+        --media-border-opacity: 0.05;
+        --media-border-width: 1px;
+        --media-radius: 10px;
+        --media-shadow-opacity: 0.0;
+        --media-shadow-horizontal-offset: 0px;
+        --media-shadow-vertical-offset: 4px;
+        --media-shadow-blur-radius: 5px;
+        --media-shadow-visible: 0;
+
+        --page-width: 150rem;
+        --page-width-margin: 0rem;
+
+        --product-card-image-padding: 0.0rem;
+        --product-card-corner-radius: 0.0rem;
+        --product-card-text-alignment: center;
+        --product-card-border-width: 0.0rem;
+        --product-card-border-opacity: 0.1;
+        --product-card-shadow-opacity: 0.0;
+        --product-card-shadow-visible: 0;
+        --product-card-shadow-horizontal-offset: 0.0rem;
+        --product-card-shadow-vertical-offset: 0.4rem;
+        --product-card-shadow-blur-radius: 0.5rem;
+
+        --collection-card-image-padding: 0.0rem;
+        --collection-card-corner-radius: 0.0rem;
+        --collection-card-text-alignment: center;
+        --collection-card-border-width: 0.0rem;
+        --collection-card-border-opacity: 0.1;
+        --collection-card-shadow-opacity: 0.0;
+        --collection-card-shadow-visible: 0;
+        --collection-card-shadow-horizontal-offset: 0.0rem;
+        --collection-card-shadow-vertical-offset: 0.4rem;
+        --collection-card-shadow-blur-radius: 0.5rem;
+
+        --blog-card-image-padding: 0.0rem;
+        --blog-card-corner-radius: 0.0rem;
+        --blog-card-text-alignment: center;
+        --blog-card-border-width: 0.0rem;
+        --blog-card-border-opacity: 0.1;
+        --blog-card-shadow-opacity: 0.0;
+        --blog-card-shadow-visible: 0;
+        --blog-card-shadow-horizontal-offset: 0.0rem;
+        --blog-card-shadow-vertical-offset: 0.4rem;
+        --blog-card-shadow-blur-radius: 0.5rem;
+
+        --badge-corner-radius: 4.0rem;
+
+        --popup-border-width: 1px;
+        --popup-border-opacity: 0.1;
+        --popup-corner-radius: 10px;
+        --popup-shadow-opacity: 0.05;
+        --popup-shadow-horizontal-offset: 0px;
+        --popup-shadow-vertical-offset: 4px;
+        --popup-shadow-blur-radius: 5px;
+
+        --drawer-border-width: 1px;
+        --drawer-border-opacity: 0.1;
+        --drawer-shadow-opacity: 0.0;
+        --drawer-shadow-horizontal-offset: 0px;
+        --drawer-shadow-vertical-offset: 4px;
+        --drawer-shadow-blur-radius: 5px;
+
+        --spacing-sections-desktop: 12px;
+        --spacing-sections-mobile: 12px;
+
+        --grid-desktop-vertical-spacing: 8px;
+        --grid-desktop-horizontal-spacing: 8px;
+        --grid-mobile-vertical-spacing: 4px;
+        --grid-mobile-horizontal-spacing: 4px;
+
+        --text-boxes-border-opacity: 0.1;
+        --text-boxes-border-width: 0px;
+        --text-boxes-radius: 10px;
+        --text-boxes-shadow-opacity: 0.0;
+        --text-boxes-shadow-visible: 0;
+        --text-boxes-shadow-horizontal-offset: 0px;
+        --text-boxes-shadow-vertical-offset: 4px;
+        --text-boxes-shadow-blur-radius: 5px;
+
+        --buttons-radius: 10px;
+        --buttons-radius-outset: 11px;
+        --buttons-border-width: 1px;
+        --buttons-border-opacity: 1.0;
+        --buttons-shadow-opacity: 0.0;
+        --buttons-shadow-visible: 0;
+        --buttons-shadow-horizontal-offset: 0px;
+        --buttons-shadow-vertical-offset: 4px;
+        --buttons-shadow-blur-radius: 5px;
+        --buttons-border-offset: 0.3px;
+
+        --inputs-radius: 10px;
+        --inputs-border-width: 1px;
+        --inputs-border-opacity: 0.55;
+        --inputs-shadow-opacity: 0.0;
+        --inputs-shadow-horizontal-offset: 0px;
+        --inputs-margin-offset: 0px;
+        --inputs-shadow-vertical-offset: 4px;
+        --inputs-shadow-blur-radius: 5px;
+        --inputs-radius-outset: 11px;
+
+        --variant-pills-radius: 40px;
+        --variant-pills-border-width: 1px;
+        --variant-pills-border-opacity: 0.55;
+        --variant-pills-shadow-opacity: 0.0;
+        --variant-pills-shadow-horizontal-offset: 0px;
+        --variant-pills-shadow-vertical-offset: 4px;
+        --variant-pills-shadow-blur-radius: 5px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: inherit;
+      }
+
+      html {
+        box-sizing: border-box;
+        font-size: calc(var(--font-body-scale) * 62.5%);
+        height: 100%;
+      }
+
+      body {
+        display: grid;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-columns: 100%;
+        min-height: 100%;
+        margin: 0;
+        font-size: 1.5rem;
+        letter-spacing: 0.06rem;
+        line-height: calc(1 + 0.8 / var(--font-body-scale));
+        font-family: var(--font-body-family);
+        font-style: var(--font-body-style);
+        font-weight: var(--font-body-weight);
+      }
+
+      @media screen and (min-width: 750px) {
+        body {
+          font-size: 1.6rem;
+        }
+      }
+    </style>
+
+    <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/base.css?v=114770925206567122881737575068" rel="stylesheet" type="text/css" media="all">
+    <link rel="stylesheet" href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-cart-items.css?v=123238115697927560811737484894" media="all" onload="this.media='all'"><link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-cart-drawer.css?v=112801333748515159671737484894" rel="stylesheet" type="text/css" media="all">
+      <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-cart.css?v=164708765130180853531737484894" rel="stylesheet" type="text/css" media="all">
+      <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-totals.css?v=15906652033866631521737484894" rel="stylesheet" type="text/css" media="all">
+      <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-price.css?v=70172745017360139101737484894" rel="stylesheet" type="text/css" media="all">
+      <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-discounts.css?v=152760482443307489271737484894" rel="stylesheet" type="text/css" media="all">
+
+      <link rel="preload" as="font" href="//medicalsupplycanada.com/cdn/fonts/questrial/questrial_n4.66abac5d8209a647b4bf8089b0451928ef144c07.woff2" type="font/woff2" crossorigin="">
+      
+
+      <link rel="preload" as="font" href="//medicalsupplycanada.com/cdn/fonts/questrial/questrial_n4.66abac5d8209a647b4bf8089b0451928ef144c07.woff2" type="font/woff2" crossorigin="">
+      
+<link rel="stylesheet" href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-predictive-search.css?v=118923337488134913561737484894" media="all" onload="this.media='all'"><script>
+      if (Shopify.designMode) {
+        document.documentElement.classList.add('shopify-design-mode');
+      }
+    </script>
+  <!-- BEGIN app block: shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b --><link rel="modulepreload" href="https://cdn.shopify.com/storefront/web-components/chat.js" crossorigin="" fetchpriority="low">
+
+<script id="shopify-chat-app-embed-data" type="application/json">
+  {
+    "settings": {
+      "invertActivatorColors": true,
+      "greetingMessage": "",
+      "showFeaturedProducts": true,
+      "featuredProducts": [],
+      "horizontalPosition": "bottom_right",
+      "icon": "chat_bubble",
+      "buttonLabel": "Chat"
+    }
+  }
+</script>
+
+<style data-shopify="">
+  
+
+  /* Shadow DOM content does not prevent theme-wide :empty rules from matching the host. */
+  shopify-chat:defined:empty {
+    display: grid;
+  }
+
+  :root {
+    --shopify-chat-bg-color: #FFFFFF;
+    --shopify-chat-text-color: #000000;
+    --shopify-chat-accent-bg-color: #000000;
+    --shopify-chat-accent-text-color: #FFFFFF;
+    --shopify-chat-activator-offset: 20px;
+
+    
+
+    --shopify-chat-activator-font-size: 16px;
+    --shopify-chat-border-radius: 16px;
+  }
+
+  
+</style>
+
+<script src="https://cdn.shopify.com/storefront/web-components/chat.js" type="module" crossorigin="" fetchpriority="low" async=""></script>
+
+
+<!-- END app block --><link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
+<script>
+  window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
+</script>
+<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,t=/bytedance/i;function i(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var t=0,i=e.split(";");t<i.length;t++){var n=i[t],r=n.indexOf("=");if(-1!==r){var o=n.slice(0,r).trim();if(o){var a=void 0;try{a=decodeURIComponent(o)}catch(e){a=o}if("_shopify_s"===a){var d=n.slice(r+1).trim();try{return decodeURIComponent(d)}catch(e){return d}}}}}return}catch(e){return}}function n(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}function r(e,t){return"string"==typeof e&&e.length>0&&e.length<=t?e:void 0}function o(e){var t;switch(null==(t=null==e?void 0:e.navigation)?void 0:t.type){case 0:return"navigate";case 1:return"reload";case 2:return"back_forward";default:return}}function a(){var e,t,i;try{var n=null==(i=null==(t=null==(e=self.ShopifyAnalytics)?void 0:e.lib)?void 0:t.trekkie)?void 0:i.state;return"awaiting-consent"===n||"initialized"===n?n:void 0}catch(e){return}}return function(d,s,u,l){var c=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{};try{var p=c.trekkieShim;!0!==p&&"true"!==p||null!=window.__TREKKIE_SHIM_QUEUE||(window.__TREKKIE_SHIM_QUEUE=[])}catch(e){}var f,v,h,y,g=(v=(f={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,h=f.legacy,(y=navigator.userAgent).match(e)?"bot":y.match(v)?"modern":y.match(h)?"legacy":y.match(t)?"bot":"unknown"),m=function(e){var t,i,n=r(e,128);try{var a=window.performance,d=null==(t=null==a?void 0:a.getEntriesByType)?void 0:t.call(a,"navigation")[0];if(!d)return{requestId:n,navigationType:o(a)};var s="type"in d?r(d.type,64):void 0,u="serverTiming"in d&&Array.isArray(d.serverTiming)?d.serverTiming:[];return{requestId:null!=n?n:r(null==(i=u.find(function(e){return"requestID"===e.name}))?void 0:i.description,128),navigationType:s}}catch(e){return{requestId:n}}}(c.requestId),w=function(e){var t=e.version,r=e.browserTarget,o=e.surface,a=e.shopId,d=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var u=e.status,l=e.errorMsg,c=e.failureReason,p=e.useKeepaliveFallback,f=void 0!==p&&p,v=e.navigationType,h=e.pagehidePersisted,y=e.requestId,g=e.trekkieState;if(d){var m,w;try{var b=(new Date).getTime();m=JSON.stringify({metadata:{event_sent_at_ms:b},events:[{schema_id:"web_pixels_manager_load/3.3",payload:{version:t,bundle_target:r,page_url:s,status:u,surface:o,error_msg:l,failure_reason:c,navigation_type:v,pagehide_persisted:h,request_id:y,trekkie_state:g,shop_id:a,visit_token:i()},metadata:{event_created_at_ms:b}}]})}catch(e){return}try{if("function"==typeof window.navigator.sendBeacon&&-1===(w=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===w.indexOf("iPad; CPU OS 12_")&&-1===w.indexOf("iPod touch; CPU iPhone OS 12_")&&window.navigator.sendBeacon.bind(window.navigator)(d,m))return}catch(e){}if(f)try{"function"==typeof window.fetch&&window.fetch(d,{method:"POST",headers:{"Content-Type":"text/plain"},body:m,keepalive:!0}).catch(function(){})}catch(e){}else try{var _=new XMLHttpRequest;_.open("POST",d,!0),_.setRequestHeader("Content-Type","text/plain"),_.send(m)}catch(e){n("[Web Pixels Manager] Got an unhandled error while logging to Monorail.")}}else n("[Web Pixels Manager] No Monorail endpoint provided, skipping logging.")}}}({version:u,browserTarget:g,surface:d.surface,shopId:d.shopId,monorailEndpoint:d.monorailEndpoint});if(Boolean(null==(_=null==(b=window.Shopify)?void 0:b.analytics)?void 0:_.replayQueue))w.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var b,_;w.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var S=window.Shopify;S.analytics=S.analytics||{};var P=S.analytics;P.replayQueue=[],P.publish=function(e,t,i){return P.replayQueue.push([e,t,i]),!0};try{self.performance.mark("wpm:start")}catch(e){}var k,C="modern"===g?"modern":"legacy",E=(null!=l?l:{modern:"",legacy:""})[C],I=[(k={baseUrl:s,hashVersion:u,buildTarget:C}).baseUrl,"/wpm","/b",k.hashVersion,"modern"===k.buildTarget?"m":"l",".js"].join(""),O=!1,T=!1;try{c.browserTarget=g,function(){O=!0;try{window.addEventListener("pagehide",M)}catch(e){O=!1}}(),R(function(){try{R(x)}catch(e){D(e)}}),w.emit({status:"loading",requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()})}catch(e){D(e)}}function U(){var e;if(q(),!function(){var e,t;return Boolean(null==(t=null==(e=window.Shopify)?void 0:e.analytics)?void 0:t.initialized)}()){var t,i,n;try{if("function"!=typeof(null==(e=window.webPixelsManager)?void 0:e.init))return void A();if(!(null!==(n=i=t=window.webPixelsManager.init(d))&&"function"!=typeof n&&Object(n)===n&&"publish"in i&&"function"==typeof i.publish&&"publishCustomEvent"in i&&"function"==typeof i.publishCustomEvent&&"visitor"in i&&"function"==typeof i.visitor))return void A()}catch(e){return void A(e)}var r=window.Shopify.analytics;r.replayQueue.forEach(function(e){var i=e[0],n=e[1],r=e[2];t.publishCustomEvent(i,n,r)}),r.replayQueue=[],r.publish=t.publishCustomEvent,r.visitor=t.visitor,r.initialized=!0}}function A(e){B("manager_api_unavailable",void 0===e?void 0:Q(e))}function x(){B("script_load_failed","".concat(I," has failed to load"))}function B(e,t){T||(T=!0,q(),w.emit({status:"failed",errorMsg:t,failureReason:e,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function M(e){O&&(q(),w.emit({status:"pagehide-while-loading",useKeepaliveFallback:!0,pagehidePersisted:e.persisted,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function q(){O=!1;try{window.removeEventListener("pagehide",M)}catch(e){}}function R(e){var t;!function(e){var t=e.src,i=e.async,n=void 0===i||i,r=e.onload,o=e.onerror,a=e.sri,d=e.scriptDataAttributes,s=void 0===d?{}:d,u=document.createElement("script"),l=document.querySelector("head"),c=document.querySelector("body");if(u.async=n,u.src=t,a&&(u.integrity=a,u.crossOrigin="anonymous"),s)for(var p in s)if(Object.prototype.hasOwnProperty.call(s,p))try{u.dataset[p]=String(s[p])}catch(e){}if(r&&u.addEventListener("load",r),o&&u.addEventListener("error",o),l)l.appendChild(u);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(u)}}({src:I,async:!0,onload:U,onerror:e,sri:(t=E,"string"==typeof t&&/^sha384-[A-Za-z0-9+/=]+$/.test(t)?E:""),scriptDataAttributes:c})}function D(e){B("script_append_failed",Q(e))}function Q(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: 64105971782,storefrontBaseUrl: "https://medicalsupplycanada.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://medicalsupplycanada.com/.well-known/shopify/monorail/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["7b21cf0b","b13923a8","4c64608a","08197dfb"],webPixelsConfigList: [{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0540","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0540","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"Medical Supply Canada","paymentSettings":{"currencyCode":"CAD"},"myshopifyDomain":"b2futr-jx.myshopify.com","countryCode":"CA","storefrontUrl":"https:\/\/medicalsupplycanada.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[],"products":[],"purchasingCompany":null},},"https://medicalsupplycanada.com/cdn","997a76bdw6b2572e2pb4e93427m632f4b2a",{"modern":"","legacy":""},{"trekkieShim":true,"agentContext":true,"apiClientId":"580111","facebookCapiEnabled":"true","themeId":"135006814278","themeStoreId":"887","themePublished":"true","eventMetadataId":"26c10dbb-aeb4-4c8f-ad3e-55617f34b5fb","pageType":"home","shopId":"64105971782","storefrontBaseUrl":"https:\/\/medicalsupplycanada.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"7b21cf0b\", \"b13923a8\", \"4c64608a\", \"08197dfb\"]","isMerchantRequest":"false","hashVersion":"997a76bdw6b2572e2pb4e93427m632f4b2a","publish":"custom","events":"[[\"page_viewed\",{}]]"});})();</script><script async="" src="https://medicalsupplycanada.com/cdn/wpm/b997a76bdw6b2572e2pb4e93427m632f4b2am.js" data-trekkie-shim="true" data-agent-context="true" data-api-client-id="580111" data-facebook-capi-enabled="true" data-theme-id="135006814278" data-theme-store-id="887" data-theme-published="true" data-event-metadata-id="26c10dbb-aeb4-4c8f-ad3e-55617f34b5fb" data-page-type="home" data-shop-id="64105971782" data-storefront-base-url="https://medicalsupplycanada.com" data-extension-base-url="https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager" data-surface="storefront-renderer" data-enabled-beta-flags="[&quot;7b21cf0b&quot;, &quot;b13923a8&quot;, &quot;4c64608a&quot;, &quot;08197dfb&quot;]" data-is-merchant-request="false" data-hash-version="997a76bdw6b2572e2pb4e93427m632f4b2a" data-publish="custom" data-events="[[&quot;page_viewed&quot;,{}]]" data-browser-target="modern"></script><script>
+  window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+  window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+  window.ShopifyAnalytics.meta.currency = 'CAD';
+  var meta = {"page":{"pageType":"home","requestId":"eed3b402-608c-48e5-b429-52378e038f3f-1794980718"}};
+  for (var attr in meta) {
+    window.ShopifyAnalytics.meta[attr] = meta[attr];
+  }
+</script>
+<script class="analytics">
+  (function () {
+    var customDocumentWrite = function(content) {
+      var jquery = null;
+
+      if (window.jQuery) {
+        jquery = window.jQuery;
+      } else if (window.Checkout && window.Checkout.$) {
+        jquery = window.Checkout.$;
+      }
+
+      if (jquery) {
+        jquery('body').append(content);
+      }
+    };
+
+    var hasLoggedConversion = function(token) {
+      if (token) {
+        return document.cookie.indexOf('loggedConversion=' + token) !== -1;
+      }
+      return false;
+    }
+
+    var setCookieIfConversion = function(token) {
+      if (token) {
+        var twoMonthsFromNow = new Date(Date.now());
+        twoMonthsFromNow.setMonth(twoMonthsFromNow.getMonth() + 2);
+
+        document.cookie = 'loggedConversion=' + token + '; expires=' + twoMonthsFromNow;
+      }
+    }
+
+    var trekkie = window.ShopifyAnalytics.lib = window.trekkie = window.trekkie || [];
+    window.ShopifyAnalytics.lib.trekkie = window.trekkie;
+    if (trekkie.integrations) {
+      return;
+    }
+    trekkie.methods = [
+      'identify',
+      'page',
+      'ready',
+      'track',
+      'trackForm',
+      'trackLink'
+    ];
+    trekkie.factory = function(method) {
+      return function() {
+        var args = Array.prototype.slice.call(arguments);
+        args.unshift(method);
+        trekkie.push(args);
+        if (method == 'track' || method == 'page') {
+          var pageUrl;
+          try {
+            pageUrl = window.location.href;
+          } catch (e) {}
+          var pageReferrer;
+          try {
+            pageReferrer = document.referrer;
+          } catch (e) {}
+          try {
+            if (window.__TREKKIE_SHIM_QUEUE == null) {
+              window.__TREKKIE_SHIM_QUEUE = [];
+            }
+            window.__TREKKIE_SHIM_QUEUE.push({
+              from: 'trekkie-stub',
+              method: method,
+              args: args.slice(1),
+              pageContext: {
+                url: pageUrl,
+                referrer: pageReferrer
+              }
+            });
+          } catch (e) {
+            // no-op
+          }
+        }
+        return trekkie;
+      };
+    };
+    for (var i = 0; i < trekkie.methods.length; i++) {
+      var key = trekkie.methods[i];
+      trekkie[key] = trekkie.factory(key);
+    }
+    trekkie.load = function(config) {
+      trekkie.config = config || {};
+      trekkie.config.initialDocumentCookie = document.cookie;
+      
+    };
+    trekkie.load(
+      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":64105971782,"isMerchantRequest":null,"themeId":135006814278,"themeCityHash":"2296047759169224574","contentLanguage":"en","currency":"CAD","eventMetadataId":"26c10dbb-aeb4-4c8f-ad3e-55617f34b5fb"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["7b21cf0b","b13923a8","4c64608a"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":true,"source":"trekkie-storefront-renderer","apiClientId":580111}}
+    );
+
+    var loaded = false;
+    trekkie.ready(function() {
+      if (loaded) return;
+      loaded = true;
+
+      window.ShopifyAnalytics.lib = window.trekkie;
+
+      var originalDocumentWrite = document.write;
+      document.write = customDocumentWrite;
+      try { window.ShopifyAnalytics.merchantGoogleAnalytics.call(this); } catch(error) {};
+      document.write = originalDocumentWrite;
+
+      var match = window.location.pathname.match(/checkouts\/(.+)\/(thank_you|post_purchase)/)
+      var token = match? match[1]: undefined;
+      if (!hasLoggedConversion(token)) {
+        setCookieIfConversion(token);
+        
+      }
+    });
+
+    window.ShopifyAnalytics.lib.page(null,{"pageType":"home","requestId":"eed3b402-608c-48e5-b429-52378e038f3f-1794980718","shopifyEmitted":true});
+
+    var eventsListenerScript = document.createElement('script');
+    eventsListenerScript.async = true;
+    eventsListenerScript.src = "//medicalsupplycanada.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js";
+    document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
+})();</script><script async="" src="//medicalsupplycanada.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js"></script>
+<script defer="" src="https://medicalsupplycanada.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.0.min.js" data-application="storefront-renderer" data-shop-id="64105971782" data-render-region="gcp-us-east1" data-page-type="index" data-theme-instance-id="135006814278" data-theme-name="Dawn" data-theme-version="15.2.0" data-monorail-region="shop_domain" data-resource-timing-sampling-rate="10" data-shs="true" data-shs-beacon="true" data-shs-export-with-fetch="true" data-shs-logs-sample-rate="1" data-shs-beacon-endpoint="https://medicalsupplycanada.com/api/collect"></script>
+<script id="shopify-chat-page-data" type="application/json">{"greetingMessage":"Welcome to Medical Supply Canada. How can I help?","customerServiceEmail":"infomedsupplycanada@gmail.com","onlineStorePasswordProtected":false,"exportCommand":false,"shopName":"Medical Supply Canada","translations":[{"key":"agent_chat.panel.open_chat","value":"Open chat"},{"key":"agent_chat.panel.open_chat_with_label","value":"{{label}}. {{open_chat}}"},{"key":"agent_chat.panel.ask_anything","value":"Ask anything"},{"key":"agent_chat.panel.title","value":"Storekick"},{"key":"agent_chat.panel.unread_replies","value":"Unread replies"},{"key":"agent_chat.panel.back_to_chat","value":"Back to chat"},{"key":"agent_chat.panel.see_history","value":"See chat history"},{"key":"agent_chat.panel.new_chat","value":"Create a new chat"},{"key":"agent_chat.panel.close","value":"Close chat"},{"key":"agent_chat.panel.undock","value":"Undock chat"},{"key":"agent_chat.panel.dock","value":"Dock chat"},{"key":"agent_chat.panel.expand","value":"Expand chat"},{"key":"agent_chat.panel.contract","value":"Contract chat"},{"key":"agent_chat.panel.jump_to_latest","value":"Jump to latest"},{"key":"agent_chat.panel.loading_chat","value":"Loading chat"},{"key":"agent_chat.new_chat_prompt.title","value":"Start a new chat?"},{"key":"agent_chat.new_chat_prompt.description","value":"Sign in to save your chat history, or continue without signing in."},{"key":"agent_chat.new_chat_prompt.continue","value":"Continue without signing in"},{"key":"agent_chat.input.label","value":"Type your message"},{"key":"agent_chat.input.placeholder","value":"Ask anything..."},{"key":"agent_chat.input.send","value":"Send"},{"key":"agent_chat.input.stop","value":"Stop generating"},{"key":"agent_chat.input.read_only","value":"This conversation is read-only."},{"key":"agent_chat.floating_input.open_chat","value":"Open chat"},{"key":"agent_chat.floating_input.search_placeholder","value":"Ask about your search…"},{"key":"agent_chat.floating_input.search_origin","value":"From your search: {{query}}"},{"key":"agent_chat.floating_input.earlier_conversation","value":"Earlier conversation"},{"key":"agent_chat.floating_input.search_thinking","value":"Looking through your search…"},{"key":"agent_chat.floating_input.chat_about_item","value":"Chat about this item"},{"key":"agent_chat.floating_input.chat_about_items","value":"Chat about these items"},{"key":"agent_chat.floating_input.chat_about_search","value":"Chat about your search"},{"key":"agent_chat.floating_input.search_greeting","value":"Let’s explore {{query}}"},{"key":"agent_chat.floating_input.search_subheading","value":"Take a closer look at these results, or explore something else."},{"key":"agent_chat.floating_input.search_subheading_one","value":"Take a closer look at this result, or explore something else."},{"key":"agent_chat.agent_response.working","value":"Working on it..."},{"key":"agent_chat.thinking","value":"Thinking..."},{"key":"agent_chat.first_response_delayed","value":"Agent is taking longer to respond…"},{"key":"agent_chat.searching","value":"Searching..."},{"key":"agent_chat.message.sent_timestamp","value":"Sent · {{time}}"},{"key":"agent_chat.message.automated_label","value":"Automated"},{"key":"agent_chat.message.automated_timestamp","value":"Automated · {{time}}"},{"key":"agent_chat.message.speaker_you","value":"You:"},{"key":"agent_chat.message.speaker_assistant","value":"Assistant:"},{"key":"agent_chat.message.speaker_team","value":"Support team:"},{"key":"agent_chat.message.speaker_named","value":"{{name}}:"},{"key":"agent_chat.message.speaker_automated","value":"Automated message:"},{"key":"agent_chat.liveAgentHandoff","value":"Someone from our team will be with you shortly"},{"key":"agent_chat.human_handoff.action","value":"Chat with our team"},{"key":"agent_chat.human_handoff.request","value":"I’d like to talk to someone from your team"},{"key":"agent_chat.human_handoff.ai_assistant","value":"AI assistant"},{"key":"agent_chat.greeting.default","value":"Hi there!"},{"key":"agent_chat.greeting.with_name","value":"Hi {{name}}!"},{"key":"agent_chat.greeting.welcome","value":"You can ask questions about shopping, sizing\/dimensions, shipping, returns, or order status."},{"key":"agent_chat.greeting.welcome_back","value":"Welcome back to %{shop_name}! How can I help?"},{"key":"agent_chat.greeting.welcome_back_no_shop","value":"Welcome back! How can I help?"},{"key":"agent_chat.greeting.welcome_to_shop","value":"Welcome to %{shop_name}. How can I help?"},{"key":"agent_chat.greeting.generic","value":"How can I help?"},{"key":"agent_chat.disclaimer.text","value":"This chat is powered by AI from Shopify and may make mistakes. Your messages are visible to {{shop_name}}. See"},{"key":"agent_chat.disclaimer.text_human","value":"Your messages are visible to {{shop_name}} and to Shopify for the provision and improvement of the services. See"},{"key":"agent_chat.disclaimer.link_text","value":"privacy policy"},{"key":"agent_chat.error.response_unavailable","value":"Response unavailable"},{"key":"agent_chat.error.generic","value":"Something went wrong."},{"key":"agent_chat.error.response_failed","value":"Couldn’t load this message"},{"key":"agent_chat.error.message_send_failed","value":"Your message couldn’t be sent"},{"key":"agent_chat.error.attachment_upload_failed","value":"Your attachment didn’t upload"},{"key":"agent_chat.error.first_response_stalled","value":"Agent couldn’t respond"},{"key":"agent_chat.error.try_again","value":"Try again"},{"key":"agent_chat.error.unavailable","value":"Chat isn't available right now - try again later"},{"key":"agent_chat.error.usage_limit","value":"Message limit reached — try again later or email us at {{email}}"},{"key":"agent_chat.error.usage_limit_no_email","value":"Message limit reached — try again later"},{"key":"agent_chat.error.cost_quota_unhandled","value":"Chat isn’t available right now—email us at {{email}}"},{"key":"agent_chat.error.cost_quota_unhandled_no_email","value":"Chat isn’t available right now"},{"key":"agent_chat.error.cost_quota_handover","value":"AI assistant isn’t available right now — our team will reply shortly"},{"key":"agent_chat.unavailable.title","value":"Chat isn’t available right now"},{"key":"agent_chat.unavailable.description","value":"Something went wrong while loading the chat."},{"key":"agent_chat.history.heading","value":"Chat history"},{"key":"agent_chat.history.loading","value":"Loading conversation history"},{"key":"agent_chat.history.aria_label","value":"Conversation history"},{"key":"agent_chat.history.no_conversations","value":"No conversations"},{"key":"agent_chat.history.conversation.one","value":"conversation"},{"key":"agent_chat.history.conversation.other","value":"conversations"},{"key":"agent_chat.history.error_message","value":"Something went wrong."},{"key":"agent_chat.history.try_again","value":"Try again"},{"key":"agent_chat.history.no_past","value":"No past conversations"},{"key":"agent_chat.history.start_new","value":"Start a new chat"},{"key":"agent_chat.history.untitled","value":"Untitled conversation"},{"key":"agent_chat.history.resume","value":"Resume: {{title}}"},{"key":"agent_chat.history.resume_with_time","value":"Resume: {{title}}, {{time}}"},{"key":"agent_chat.history.delete","value":"Delete conversation: {{title}}"},{"key":"agent_chat.history.delete_failed","value":"Could not delete conversation"},{"key":"agent_chat.feedback.group_label","value":"Message feedback"},{"key":"agent_chat.feedback.thumbs_up","value":"Thumbs up"},{"key":"agent_chat.feedback.thumbs_down","value":"Thumbs down"},{"key":"agent_chat.feedback.add_comment","value":"Add comment"},{"key":"agent_chat.feedback.thanks","value":"Thanks for your feedback"},{"key":"agent_chat.feedback.placeholder_up","value":"Tell us what went well"},{"key":"agent_chat.feedback.placeholder_down","value":"Tell us what could have been better"},{"key":"agent_chat.feedback.comment_label","value":"Feedback comment"},{"key":"agent_chat.feedback.cancel","value":"Cancel"},{"key":"agent_chat.feedback.submit","value":"Submit"},{"key":"agent_chat.feedback.character_count","value":"{{current}}\/{{max}}"},{"key":"agent_chat.feedback.character_limit_reached","value":"Maximum length reached. Feedback is limited to {{max}} characters."},{"key":"agent_chat.buyer_profile.button.open","value":"Buyer Profile"},{"key":"agent_chat.buyer_profile.title","value":"Buyer Profile"},{"key":"agent_chat.buyer_profile.empty","value":"No buyer profile available."},{"key":"agent_chat.buyer_profile.close","value":"Close"},{"key":"agent_chat.customer_identity.profile","value":"Profile"},{"key":"agent_chat.customer_identity.sign_out","value":"Sign out"},{"key":"agent_chat.suggestions.empty_state_label","value":"Suggested questions"},{"key":"agent_chat.suggestions.quick_reply_label","value":"Suggested replies"},{"key":"agent_chat.auth.sign_in_to_continue","value":"Sign in to continue"},{"key":"agent_chat.auth.sign_in","value":"Sign in"},{"key":"agent_chat.auth.skip_and_chat","value":"Skip and start chatting"},{"key":"agent_chat.auth.pre_chat_title","value":"Sign in to personalize and save your chats"},{"key":"agent_chat.auth.pre_chat_subtitle","value":"Sign in or create an account"},{"key":"agent_chat.auth.staff_chat_required_title","value":"Don't miss a reply"},{"key":"agent_chat.auth.staff_chat_required_subtitle","value":"Sign in to chat with our team. We'll email you if you leave the chat."},{"key":"agent_chat.auth.share_disclaimer","value":"By continuing, Shop will share your name and email with this store. See their {{terms_link}} and {{privacy_link}}"},{"key":"agent_chat.auth.terms_link","value":"terms"},{"key":"agent_chat.auth.privacy_link","value":"privacy policy"},{"key":"agent_chat.auth.declined_pre_chat","value":"I can’t connect you with the store unless you sign in."},{"key":"agent_chat.reply_by_email.continuation_prompt","value":"If you leave the chat, we’ll email you when there’s a reply."},{"key":"agent_chat.reply_by_email.sign_in_prompt","value":"Sign in to get emailed when there’s a reply."},{"key":"agent_chat.order_lookup.track_order","value":"Track my order"},{"key":"agent_chat.order_lookup.track_another_order","value":"Track another order"},{"key":"agent_chat.order_lookup.new_conversation","value":"New conversation"},{"key":"agent_chat.order_lookup.follow_up_label","value":"Order lookup actions"},{"key":"agent_chat.order_lookup.enter_order_information","value":"Enter order information"},{"key":"agent_chat.order_lookup.prompt","value":"To see your order status, please provide your order details."},{"key":"agent_chat.order_lookup.form_title","value":"Track my order"},{"key":"agent_chat.order_lookup.form_subtitle","value":"Please provide your information."},{"key":"agent_chat.order_lookup.order_number_label","value":"Order number"},{"key":"agent_chat.order_lookup.email_label","value":"Email address"},{"key":"agent_chat.order_lookup.submit","value":"Track my order"},{"key":"agent_chat.order_lookup.cancel","value":"Cancel"},{"key":"agent_chat.order_lookup.invalid_order_number","value":"Please enter a valid order number with only numbers and letters, no spaces (e.g. 1006)."},{"key":"agent_chat.order_lookup.invalid_order_number_whitespace","value":"Please enter a valid order number with only numbers and letters, no spaces (e.g. 1006)."},{"key":"agent_chat.order_lookup.invalid_email","value":"Please enter a valid email address"},{"key":"agent_chat.order_lookup.generic_error","value":"There was a problem looking up your order. Please try again."},{"key":"agent_chat.order_lookup.rate_limited_error","value":"Too many attempts. Try again later."},{"key":"agent_chat.order_lookup.locked_composer_status","value":"Order lookup is in progress. Start a new conversation to ask something else."},{"key":"agent_chat.legacy_contact.form_title","value":"Before we get started"},{"key":"agent_chat.legacy_contact.form_subtitle","value":"Please provide your information so we can reply to you if you leave the chat."},{"key":"agent_chat.legacy_contact.first_name_label","value":"First name"},{"key":"agent_chat.legacy_contact.last_name_label","value":"Last name"},{"key":"agent_chat.legacy_contact.email_label","value":"Email"},{"key":"agent_chat.legacy_contact.marketing_opt_in","value":"Email me with news and offers"},{"key":"agent_chat.legacy_contact.submit","value":"Start chat"},{"key":"agent_chat.legacy_contact.cancel","value":"Cancel"},{"key":"agent_chat.legacy_contact.invalid_first_name","value":"Enter a valid first name."},{"key":"agent_chat.legacy_contact.invalid_last_name","value":"Enter a valid last name."},{"key":"agent_chat.legacy_contact.invalid_email","value":"Enter a valid email address."},{"key":"agent_chat.legacy_contact.invalid_email_length","value":"Email address is too long."},{"key":"agent_chat.legacy_contact.generic_error","value":"Something went wrong."},{"key":"agent_chat.legacy_contact.rate_limited_error","value":"Too many attempts. Try again later."},{"key":"agent_chat.discountCard.useDiscount","value":"Use discount"},{"key":"agent_chat.discountCard.discountApplicationContext","value":"Applies automatically at checkout"},{"key":"agent_chat.cart.checkout","value":"Checkout"},{"key":"agent_chat.product.add_to_cart","value":"Add to cart"},{"key":"agent_chat.product.view_details","value":"View details"},{"key":"agent_chat.product.out_of_stock","value":"Out of stock"},{"key":"agent_chat.product.compare_suggestions","value":"Compare suggestions"},{"key":"agent_chat.product.hide_suggestions","value":"Hide suggestions"},{"key":"agent_chat.product.sold_out","value":"Sold out"},{"key":"agent_chat.order.item.one","value":"item"},{"key":"agent_chat.order.item.other","value":"items"},{"key":"agent_chat.order.less_items.one","value":"- hide {{count}} item"},{"key":"agent_chat.order.less_items.other","value":"- hide {{count}} items"},{"key":"agent_chat.order.more_items.one","value":"+ {{count}} more item"},{"key":"agent_chat.order.more_items.other","value":"+ {{count}} more items"},{"key":"agent_chat.order.view_order","value":"View order {{orderId}}"},{"key":"agent_chat.order.track_shipment","value":"Track shipment"},{"key":"agent_chat.order.of_total","value":"{{index}} of {{total}}"},{"key":"agent_chat.order.label","value":"Order {{number}}"},{"key":"agent_chat.order.count.one","value":"{{count}} Order"},{"key":"agent_chat.order.count.other","value":"{{count}} Orders"},{"key":"agent_chat.order.ordered_on","value":"Ordered {{date}}"},{"key":"agent_chat.order.select","value":"Select order {{number}}"},{"key":"agent_chat.return.heading","value":"Select items to return"},{"key":"agent_chat.return.toggle_item","value":"Select {{name}}"},{"key":"agent_chat.return.select_item_non_returnable","value":"{{name}}, not returnable"},{"key":"agent_chat.return.quantity_label","value":"Return quantity"},{"key":"agent_chat.return.reason_label","value":"Reason for return"},{"key":"agent_chat.return.reason_placeholder","value":"Select a reason"},{"key":"agent_chat.return.confirm","value":"Request return"},{"key":"agent_chat.return.confirmed","value":"Return requested"},{"key":"agent_chat.return.reason.size_too_small","value":"Size too small"},{"key":"agent_chat.return.reason.size_too_large","value":"Size too large"},{"key":"agent_chat.return.reason.unwanted","value":"Unwanted"},{"key":"agent_chat.return.reason.not_as_described","value":"Not as described"},{"key":"agent_chat.return.reason.wrong_item","value":"Wrong item"},{"key":"agent_chat.return.reason.defective","value":"Defective"},{"key":"agent_chat.return.reason.style","value":"Style"},{"key":"agent_chat.return.reason.color","value":"Color"},{"key":"agent_chat.return.reason.other_reason","value":"Other"},{"key":"agent_chat.scroll.previous","value":"Previous"},{"key":"agent_chat.scroll.next","value":"Next"}]}</script>
+<script id="shopify-customer-account-data" type="application/json">{"customer":null,"shop":{"id":"64105971782","customerAccountTranslations":[{"key":"account_menu.signed_out_state.sheet_title","value":"Sign in or create account"},{"key":"account_menu.signed_out_state.section_divider","value":"More ways to sign in"},{"key":"account_menu.signed_out_state.alternate_divider","value":"OR"},{"key":"account_menu.signed_out_state.email_field_label","value":"Email"},{"key":"account_menu.signed_out_state.orders_button","value":"Orders"},{"key":"account_menu.signed_out_state.profile_button","value":"Profile"},{"key":"account_menu.signed_out_state.shop_login_button","value":"Sign in with Shop"},{"key":"account_menu.signed_out_state.continue_with_google","value":"Continue with Google"},{"key":"account_menu.signed_out_state.continue_with_facebook","value":"Continue with Facebook"},{"key":"account_menu.signed_out_state.marketing_consent_label","value":"Email me with news and offers"},{"key":"account_menu.signed_in_state.greeting_with_name","value":"Hi, {{first_name}}"},{"key":"account_menu.signed_in_state.greeting_without_name","value":"Account"},{"key":"account_menu.signed_in_state.orders_button","value":"Orders"},{"key":"account_menu.signed_in_state.profile_button","value":"Profile"},{"key":"account_menu.location_picker.sheet_title","value":"Locations"},{"key":"account_menu.location_picker.search_field_placeholder","value":"Search"},{"key":"account_menu.aria_labels.close_menu","value":"Close menu"},{"key":"account_menu.aria_labels.back_to_main_menu","value":"Back to main menu from {{title}}"},{"key":"account_menu.aria_labels.open_submenu","value":"{{title}}, opens submenu"},{"key":"account_menu.aria_labels.loading_menu","value":"Loading menu"},{"key":"account_menu.aria_labels.loading","value":"Loading"},{"key":"account_menu.aria_labels.account","value":"Account"},{"key":"account_menu.aria_labels.sign_in_with_email","value":"Sign in with email"},{"key":"account_menu.aria_labels.sign_in","value":"Sign in"}],"socialLoginProviders":[{"handle":"Shop"}],"legacyCustomerAccounts":false,"signInLinksVisible":true,"b2bEnabled":false,"marketingConsentSigninEnabled":true,"marketingConsentPreselected":false},"visitor":{"country":"CA","language":"en"}}</script>
+<meta name="shopify-y" content="6fb77723-c901-4de6-b7fa-c6de45784f4c" data-expiration="1826538318000"><meta name="shopify-s" content="ccbae76b-e335-4c81-8024-77e3be21ef87" data-expiration="1794982518000"><meta name="request-id" content="eed3b402-608c-48e5-b429-52378e038f3f-1794980718">
+<meta http-equiv="origin-trial" content="A1duO9QWZ/3h+eq5jQsvYqOTVq5h5q2AoGInpwNr4FT22/JUt3BxFERXHAo5iKhs6doOavi6G5hno0oBANPzSgIAAABxeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiUHJlcmVuZGVyVW50aWxTY3JpcHQiLCJleHBpcnkiOjE3ODg4MjU2MDAsImlzVGhpcmRQYXJ0eSI6dHJ1ZX0="><meta http-equiv="origin-trial" content="AwnTE1hYg9Bsa5x0wEDsbG6tOdZ3j6ebKzXxbr/2TnTilsCRK9FwndlhAyFVnnBH1qQAqpOPJxVWiKGUqBnOmAYAAAB8eyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiTG9uZ0FuaW1hdGlvbkZyYW1lU3R5bGVEdXJhdGlvbiIsImV4cGlyeSI6MTc5MTI0NDgwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="><meta http-equiv="origin-trial" content="A+zTzlvtZfJJHLtFvewT2STwlvFJzNpjvUQja2PqM7NLVOsgTs028rLqz4it0JW3CbT6Shw1ud005fDC0MlSlAIAAABjeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViTUNQIiwiZXhwaXJ5IjoxODA2MzY0ODAwLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A6e3LyLTRHYavDNl+0dFO6b26ACNuYrLK3hPibouO4vVdfl6NlmRaQl/I9Nwh5ww4hS/C3Wg/rDv+Xps89azjQcAAABzeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiU3BlY3VsYXRpb25NZWFzdXJlbWVudCIsImV4cGlyeSI6MTc5OTEwNzIwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="><meta http-equiv="origin-trial" content="Ax9yX6wXQN8G5IFmAMuROwlLDFBpw1CUnFgsIGNYqJJ4H6td1fqjIYkL02d7HpmOAFMFSi3/1kym00LEfYqOdwYAAACOeyJvcmlnaW4iOiJodHRwczovL2Nkbi5zaG9waWZ5LmNvbTo0NDMiLCJmZWF0dXJlIjoiU3BlY3VsYXRpb25SdWxlc01vZGVyYXRlVmlld3BvcnRIZXVyaXN0aWNzQ29udHJvbCIsImV4cGlyeSI6MTc5NjY4ODAwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="><script type="speculationrules">{}</script><script type="module" crossorigin="anonymous" integrity="sha256-yxTnz8MXPs9PsqZUgco5NBrdINJtbRzOHPFz1IUHz+w=" src="//medicalsupplycanada.com/cdn/shopifycloud/storefront/assets/storefront/webmcp-f2c7e115.js"></script><link rel="modulepreload" as="script" crossorigin="" href="https://cdn.shopify.com/storefront/web-components/chat/agent-runtime-CynKRBXP.js"><link rel="modulepreload" as="script" crossorigin="" href="https://cdn.shopify.com/storefront/web-components/chat/shopify-chat-telemetry-CiLDHd16.js"><link rel="modulepreload" as="script" crossorigin="" href="https://cdn.shopify.com/storefront/web-components/chat/host-monorail-CNwataaZ.js"><link rel="modulepreload" as="script" crossorigin="" href="https://cdn.shopify.com/storefront/web-components/chat/search-results-page-Dg_eB5fR.js"><link rel="modulepreload" as="script" crossorigin="" href="https://cdn.shopify.com/storefront/web-components/chat/history-events-Rx0lCXfB.js"><link rel="modulepreload" as="script" crossorigin="" href="https://cdn.shopify.com/storefront/web-components/chat/icon-submit-Ck2fSUVy.js"><style data-description="gravity-font-faces">
+@font-face {
+  font-family: 'GTStandard-M';
+  src: url('https://cdn.shopify.com/shop-assets/static_uploads/shoplift/GTStandard-MRegular.woff2')
+    format('woff2');
+  font-style: normal;
+  font-weight: 450;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GTStandard-M';
+  src: url('https://cdn.shopify.com/shop-assets/static_uploads/shoplift/GTStandard-MMedium.woff2')
+    format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GTStandard-M';
+  src: url('https://cdn.shopify.com/shop-assets/static_uploads/shoplift/GTStandard-MSemibold.woff2')
+    format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}</style><link rel="dns-prefetch preconnect" href="https://cdn.shopify.com" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/polyfills.BmwiweTg.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/app.B4j7K_V3.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/630ba094.ChkLBdSY.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/4509beb0.bapJYsFq.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6.CfC5qXMA.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/f025431a.BlsbPO0-.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.CFuNzECQ.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.Dr55uSTV.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.CO0n077j.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786.BUdw79Uv.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/0f5b1987.BAgTS7fG.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/9e5d8eb8.LM7m9FaB.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/a45fed45.D2OOglyB.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/c328865d.BCB1O5to.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/f1384cc2.BX1JbjgR.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/4618373b.DDrveWCD.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/486c3fda.B1rYqjtN.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/17f6d6d8.DvTv5Q5e.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/19286c78.D0hHTjRl.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/cb6adac5.Bl30j75Z.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/c7b92b97.BG_mYAXg.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/faece749.DdEf3Sm4.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/77d9e668.CSv0ZFGv.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/2c7267bc.DNc50TQN.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/b71b03d1.d9MU4J07.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/928dbd30.DizNh9tG.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/77821758.CIHBOvKY.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/82d59f8f.DU07IjYd.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/a8202753.DvbFo0hZ.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/dfb65aab.BOIqXlJC.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/e1177f6f.CV5d_1s9.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/2f5db8a5.CssEfpwc.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/c0466e46.BPuhq_rc.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/8d7e1337.D1SAQfdV.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67.CUk0i2Qu.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7.tz3OMk7d.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3.CGn5-2RK.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/53e8828a.DoBuh7PR.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e.C9vRSYUq.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/a541bc81.DyENxgCE.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.BtMbcLrk.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/9c33421f.t63PbTLs.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/37c3ef79.Dnq2svSl.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/651bb548.CNCM5cyV.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/5f07060a.Bl8TNnE6.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/83f74304.BWPA_iTP.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d.4WX8WRol.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/ce604576.DRj3vMAG.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/b01c110b.YUOdGGay.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/f1754c88.Brd5q1On.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/5d731017.C7iqEFUd.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/f00fed33.D2eQ3GEV.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/94493b3a.1uuoPipQ.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/99cd9b25.CsHSLOpV.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/676eb8e9.GUEg8gHd.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/a9ee22a0.BqCzcyZd.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/56132226.BK7_gkXR.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/0e3247a0.DTIjCzBB.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/1dbf806c.Bz6OE5WJ.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/a56386a6.ZymFb892.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/674595ba.Ceb-FCoc.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/0d85278a.BgY6vnIf.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/173d1fdf.DCNo1HgW.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/16138b9e.CUTmIZ_m.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/55432860.BrslxVQv.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/0be192b6.BfBB-FIG.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/2bce9289.BKlRSlwO.js" crossorigin=""><link rel="prefetch" fetchpriority="low" as="script" href="/cdn/shopifycloud/checkout-web/assets/c1/62a11d3e.DfoIvZzY.js" crossorigin=""></head>
+
+  <body class="gradient">
+    <a class="skip-to-content-link button visually-hidden" href="#MainContent">
+      Skip to content
+    </a>
+
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quantity-popover.css?v=129068967981937647381737484896" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-card.css?v=120341546515895839841737484894" rel="stylesheet" type="text/css" media="all">
+
+<script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/cart.js?v=53973376719736494311737484894" defer="defer"></script>
+<script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/quantity-popover.js?v=987015268078116491737484896" defer="defer"></script>
+
+<style>
+  .drawer {
+    visibility: hidden;
+  }
+</style>
+
+<cart-drawer class="drawer is-empty">
+  <div id="CartDrawer" class="cart-drawer">
+    <div id="CartDrawer-Overlay" class="cart-drawer__overlay"></div>
+    <div class="drawer__inner gradient color-scheme-1" role="dialog" aria-modal="true" aria-label="Your cart" tabindex="-1"><div class="drawer__inner-empty">
+          <div class="cart-drawer__warnings center">
+            <div class="cart-drawer__empty-content">
+              <h2 class="cart__empty-text">Your cart is empty</h2>
+              <button class="drawer__close" type="button" onclick="this.closest('cart-drawer').close()" aria-label="Close">
+                <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"></path></svg>
+</span>
+              </button>
+              <a href="/collections/all" class="button">
+                Continue shopping
+              </a><p class="cart__login-title h3">Have an account?</p>
+                <p class="cart__login-paragraph">
+                  <a href="https://medicalsupplycanada.com/customer_authentication/redirect?locale=en&amp;region_country=CA" class="link underlined-link">Log in</a> to check out faster.
+                </p></div>
+          </div></div><div class="drawer__header">
+        <h2 class="drawer__heading">Your cart</h2>
+        <button class="drawer__close" type="button" onclick="this.closest('cart-drawer').close()" aria-label="Close">
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"></path></svg>
+</span>
+        </button>
+      </div>
+      <cart-drawer-items class=" is-empty">
+        <form action="/cart" id="CartDrawer-Form" class="cart__contents cart-drawer__form" method="post">
+          <div id="CartDrawer-CartItems" class="drawer__contents js-contents"><p id="CartDrawer-LiveRegionText" class="visually-hidden" role="status"></p>
+            <p id="CartDrawer-LineItemStatus" class="visually-hidden" aria-hidden="true" role="status">
+              Loading...
+            </p>
+          </div>
+          <div id="CartDrawer-CartErrors" role="alert"></div>
+        </form>
+      </cart-drawer-items>
+      <div class="drawer__footer"><!-- Start blocks -->
+        <!-- Subtotals -->
+
+        <div class="cart-drawer__footer">
+          <div></div>
+
+          <div class="totals" role="status">
+            <h2 class="totals__total">Estimated total</h2>
+            <p class="totals__total-value">$0.00 CAD</p>
+          </div>
+
+          <small class="tax-note caption-large rte">Taxes, discounts and <a href="/policies/shipping-policy">shipping</a> calculated at checkout.
+</small>
+        </div>
+
+        <!-- CTAs -->
+
+        <div class="cart__ctas">
+          <button type="submit" id="CartDrawer-Checkout" class="cart__checkout-button button" name="checkout" form="CartDrawer-Form" disabled="">
+            Check out
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</cart-drawer>
+<!-- BEGIN sections: header-group -->
+<div id="shopify-section-sections--16997152522310__announcement-bar" class="shopify-section shopify-section-group-header-group announcement-bar-section"><link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-slideshow.css?v=17933591812325749411737484894" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-slider.css?v=14039311878856620671737484894" rel="stylesheet" type="text/css" media="all">
+
+
+<div class="utility-bar color-scheme-5 gradient utility-bar--bottom-border">
+  <div class="page-width utility-bar__grid"><slideshow-component class="announcement-bar" role="region" aria-roledescription="Carousel" aria-label="Announcement bar">
+        <div class="announcement-bar-slider slider-buttons">
+          <button type="button" class="slider-button slider-button--prev" name="previous" aria-label="Previous announcement" aria-controls="Slider-sections--16997152522310__announcement-bar">
+            <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path></svg>
+</span>
+          </button>
+          <div class="grid grid--1-col slider slider--everywhere" id="Slider-sections--16997152522310__announcement-bar" aria-live="polite" aria-atomic="true" data-autoplay="false" data-speed="5"><div class="slideshow__slide slider__slide grid__item grid--1-col" id="Slide-sections--16997152522310__announcement-bar-1" role="group" aria-roledescription="Announcement" aria-label="1 of 2" aria-hidden="false">
+                <div class="announcement-bar__announcement" role="region" aria-label="Announcement"><a href="/collections/all" class="announcement-bar__link link link--text focus-inset animate-arrow"><p class="announcement-bar__message h5">
+                      <span>Free Shipping On Orders Over $400+</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</p></a></div>
+              </div><div class="slideshow__slide slider__slide grid__item grid--1-col" id="Slide-sections--16997152522310__announcement-bar-2" role="group" aria-roledescription="Announcement" aria-label="2 of 2" tabindex="-1" aria-hidden="true">
+                <div class="announcement-bar__announcement" role="region" aria-label="Announcement"><a href="/collections/all" class="announcement-bar__link link link--text focus-inset animate-arrow" tabindex="-1"><p class="announcement-bar__message h5">
+                      <span>Shop New Products Now!</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</p></a></div>
+              </div></div>
+          <button type="button" class="slider-button slider-button--next" name="next" aria-label="Next announcement" aria-controls="Slider-sections--16997152522310__announcement-bar">
+            <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path></svg>
+</span>
+          </button>
+        </div>
+      </slideshow-component><div class="localization-wrapper">
+</div>
+  </div>
+</div>
+
+
+</div><div id="shopify-section-sections--16997152522310__header" class="shopify-section shopify-section-group-header-group section-header"><link rel="stylesheet" href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-list-menu.css?v=151968516119678728991737484894" media="all" onload="this.media='all'">
+<link rel="stylesheet" href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-search.css?v=165164710990765432851737484894" media="all" onload="this.media='all'">
+<link rel="stylesheet" href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-menu-drawer.css?v=147478906057189667651737484894" media="all" onload="this.media='all'">
+<link rel="stylesheet" href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-cart-notification.css?v=54116361853792938221737484894" media="all" onload="this.media='all'"><link rel="stylesheet" href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-price.css?v=70172745017360139101737484894" media="all" onload="this.media='all'"><style>
+  header-drawer {
+    justify-self: start;
+    margin-left: -1.2rem;
+  }@media screen and (min-width: 990px) {
+      header-drawer {
+        display: none;
+      }
+    }.menu-drawer-container {
+    display: flex;
+  }
+
+  .list-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .list-menu--inline {
+    display: inline-flex;
+    flex-wrap: wrap;
+  }
+
+  summary.list-menu__item {
+    padding-right: 2.7rem;
+  }
+
+  .list-menu__item {
+    display: flex;
+    align-items: center;
+    line-height: calc(1 + 0.3 / var(--font-body-scale));
+  }
+
+  .list-menu__item--link {
+    text-decoration: none;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+    line-height: calc(1 + 0.8 / var(--font-body-scale));
+  }
+
+  @media screen and (min-width: 750px) {
+    .list-menu__item--link {
+      padding-bottom: 0.5rem;
+      padding-top: 0.5rem;
+    }
+  }
+</style><style data-shopify="">.header {
+    padding: 10px 3rem 10px 3rem;
+  }
+
+  .section-header {
+    position: sticky; /* This is for fixing a Safari z-index issue. PR #2147 */
+    margin-bottom: 0px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-header {
+      margin-bottom: 0px;
+    }
+  }
+
+  @media screen and (min-width: 990px) {
+    .header {
+      padding-top: 20px;
+      padding-bottom: 20px;
+    }
+  }</style><script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/cart-notification.js?v=133508293167896966491737484894" defer="defer"></script><sticky-header data-sticky-type="on-scroll-up" class="header-wrapper color-scheme-1 gradient header-wrapper--border-bottom"><header class="header header--middle-left header--mobile-center page-width header--has-menu header--has-account">
+
+<header-drawer data-breakpoint="tablet">
+  <details id="Details-menu-drawer-container" class="menu-drawer-container">
+    <summary class="header__icon header__icon--menu header__icon--summary link focus-inset" aria-label="Menu" role="button" aria-expanded="false" aria-controls="menu-drawer">
+      <span><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-hamburger" viewBox="0 0 18 16"><path fill="currentColor" d="M1 .5a.5.5 0 1 0 0 1h15.71a.5.5 0 0 0 0-1zM.5 8a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1A.5.5 0 0 1 .5 8m0 7a.5.5 0 0 1 .5-.5h15.71a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5"></path></svg>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"></path></svg>
+</span>
+    </summary>
+    <div id="menu-drawer" class="gradient menu-drawer motion-reduce color-scheme-1">
+      <div class="menu-drawer__inner-container">
+        <div class="menu-drawer__navigation-container">
+          <nav class="menu-drawer__navigation">
+            <ul class="menu-drawer__menu has-submenu list-menu" role="list"><li><a id="HeaderDrawer-home" href="/" class="menu-drawer__menu-item list-menu__item link link--text focus-inset menu-drawer__menu-item--active" aria-current="page">
+                      Home
+                    </a></li><li><details id="Details-menu-drawer-menu-item-2">
+                      <summary id="HeaderDrawer-shop" class="menu-drawer__menu-item list-menu__item link link--text focus-inset" role="button" aria-expanded="false" aria-controls="link-shop">
+                        Shop
+                        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+                        <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path></svg>
+</span>
+                      </summary>
+                      <div id="link-shop" class="menu-drawer__submenu has-submenu gradient motion-reduce" tabindex="-1">
+                        <div class="menu-drawer__inner-submenu">
+                          <button class="menu-drawer__close-button link link--text focus-inset" aria-expanded="true">
+                            <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+                            Shop
+                          </button>
+                          <ul class="menu-drawer__menu list-menu" role="list" tabindex="-1"><li><a id="HeaderDrawer-shop-shop-all" href="/collections/all" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Shop All
+                                  </a></li><li><a id="HeaderDrawer-shop-mobility-aids" href="/collections/assistive-devices" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Mobility Aids
+                                  </a></li><li><a id="HeaderDrawer-shop-bathroom-safety" href="/collections/bathroom-safety" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Bathroom Safety
+                                  </a></li><li><a id="HeaderDrawer-shop-hospital-beds-mattresses" href="/collections/hospital-beds-mattresses" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Hospital Beds &amp; Mattresses
+                                  </a></li><li><details id="Details-menu-drawer-shop-daily-living-personal-care">
+                                    <summary id="HeaderDrawer-shop-daily-living-personal-care" class="menu-drawer__menu-item link link--text list-menu__item focus-inset" role="button" aria-expanded="false" aria-controls="childlink-daily-living-personal-care">
+                                      Daily Living &amp; Personal Care
+                                      <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+                                      <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path></svg>
+</span>
+                                    </summary>
+                                    <div id="childlink-daily-living-personal-care" class="menu-drawer__submenu has-submenu gradient motion-reduce">
+                                      <button class="menu-drawer__close-button link link--text focus-inset" aria-expanded="true">
+                                        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+                                        Daily Living &amp; Personal Care
+                                      </button>
+                                      <ul class="menu-drawer__menu list-menu" role="list" tabindex="-1"><li>
+                                            <a id="HeaderDrawer-shop-daily-living-personal-care-kitchen-dining-aids" href="/collections/kitchen-assistive-devices" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                              Kitchen &amp; Dining Aids
+                                            </a>
+                                          </li><li>
+                                            <a id="HeaderDrawer-shop-daily-living-personal-care-household-aids-cleaning" href="/collections/household-cleaning-supplies" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                              Household Aids &amp; Cleaning
+                                            </a>
+                                          </li></ul>
+                                    </div>
+                                  </details></li><li><details id="Details-menu-drawer-shop-patient-care">
+                                    <summary id="HeaderDrawer-shop-patient-care" class="menu-drawer__menu-item link link--text list-menu__item focus-inset" role="button" aria-expanded="false" aria-controls="childlink-patient-care">
+                                      Patient Care
+                                      <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+                                      <span class="svg-wrapper"><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path></svg>
+</span>
+                                    </summary>
+                                    <div id="childlink-patient-care" class="menu-drawer__submenu has-submenu gradient motion-reduce">
+                                      <button class="menu-drawer__close-button link link--text focus-inset" aria-expanded="true">
+                                        <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+                                        Patient Care
+                                      </button>
+                                      <ul class="menu-drawer__menu list-menu" role="list" tabindex="-1"><li>
+                                            <a id="HeaderDrawer-shop-patient-care-medical-furniture" href="/collections/medical-furniture" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                              Medical Furniture
+                                            </a>
+                                          </li></ul>
+                                    </div>
+                                  </details></li><li><a id="HeaderDrawer-shop-braces-orthopedic-supports" href="/collections/orthopedic-supplies" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Braces &amp; Orthopedic Supports
+                                  </a></li><li><a id="HeaderDrawer-shop-pain-relief-therapy" href="/collections/pain-relief-therapy" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Pain Relief &amp; Therapy
+                                  </a></li><li><a id="HeaderDrawer-shop-ergonomics-comfort" href="/collections/ergonomic" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Ergonomics &amp; Comfort
+                                  </a></li><li><a id="HeaderDrawer-shop-health-monitoring-equipment" href="/collections/health-monitoring-equipment" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Health Monitoring Equipment
+                                  </a></li><li><a id="HeaderDrawer-shop-wound-care-first-aid" href="/collections/wound-care" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    Wound Care &amp; First Aid
+                                  </a></li><li><a id="HeaderDrawer-shop-general-medical-supplies" href="/collections/general-medical-supplies" class="menu-drawer__menu-item link link--text list-menu__item focus-inset">
+                                    General Medical Supplies
+                                  </a></li></ul>
+                        </div>
+                      </div>
+                    </details></li><li><a id="HeaderDrawer-contact-us" href="/pages/contact" class="menu-drawer__menu-item list-menu__item link link--text focus-inset">
+                      Contact Us
+                    </a></li></ul>
+          </nav>
+          <div class="menu-drawer__utility-links"><a href="https://medicalsupplycanada.com/customer_authentication/redirect?locale=en&amp;region_country=CA" class="menu-drawer__account link focus-inset h5 medium-hide large-up-hide" rel="nofollow"><account-icon><span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-account" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35" clip-rule="evenodd"></path></svg>
+</span></account-icon>Log in</a><div class="menu-drawer__localization header-localization">
+</div><ul class="list list-social list-unstyled" role="list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </details>
+</header-drawer>
+<h1 class="header__heading"><a href="/" class="header__heading-link link link--text focus-inset"><div class="header__heading-logo-wrapper">
+                
+                <img src="//medicalsupplycanada.com/cdn/shop/files/MSClogo_e2cb375c-2409-436d-9e8a-c77fcce0aecd.png?v=1737566318&amp;width=600" alt="Medical Supply Canada" srcset="//medicalsupplycanada.com/cdn/shop/files/MSClogo_e2cb375c-2409-436d-9e8a-c77fcce0aecd.png?v=1737566318&amp;width=270 270w, //medicalsupplycanada.com/cdn/shop/files/MSClogo_e2cb375c-2409-436d-9e8a-c77fcce0aecd.png?v=1737566318&amp;width=405 405w, //medicalsupplycanada.com/cdn/shop/files/MSClogo_e2cb375c-2409-436d-9e8a-c77fcce0aecd.png?v=1737566318&amp;width=540 540w" width="270" height="67.5" loading="eager" class="header__heading-logo motion-reduce" sizes="(max-width: 540px) 50vw, 270px">
+              </div></a></h1>
+
+<nav class="header__inline-menu">
+  <ul class="list-menu list-menu--inline" role="list"><li><a id="HeaderMenu-home" href="/" class="header__menu-item list-menu__item link link--text focus-inset" aria-current="page">
+            <span class="header__active-menu-item">Home</span>
+          </a></li><li><header-menu>
+            <details id="Details-HeaderMenu-2">
+              <summary id="HeaderMenu-shop" class="header__menu-item list-menu__item link focus-inset" role="button" aria-expanded="false" aria-controls="HeaderMenu-MenuList-2">
+                <span>Shop</span><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path></svg>
+</summary>
+              <ul id="HeaderMenu-MenuList-2" class="header__submenu list-menu list-menu--disclosure color-scheme-1 gradient caption-large motion-reduce global-settings-popup" role="list" tabindex="-1"><li><a id="HeaderMenu-shop-shop-all" href="/collections/all" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Shop All
+                      </a></li><li><a id="HeaderMenu-shop-mobility-aids" href="/collections/assistive-devices" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Mobility Aids
+                      </a></li><li><a id="HeaderMenu-shop-bathroom-safety" href="/collections/bathroom-safety" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Bathroom Safety
+                      </a></li><li><a id="HeaderMenu-shop-hospital-beds-mattresses" href="/collections/hospital-beds-mattresses" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Hospital Beds &amp; Mattresses
+                      </a></li><li><details id="Details-HeaderSubMenu-shop-daily-living-personal-care">
+                        <summary id="HeaderMenu-shop-daily-living-personal-care" class="header__menu-item link link--text list-menu__item focus-inset caption-large" role="button" aria-expanded="false" aria-controls="HeaderMenu-SubMenuList-shop-daily-living-personal-care-">
+                          <span>Daily Living &amp; Personal Care</span><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path></svg>
+</summary>
+                        <ul id="HeaderMenu-SubMenuList-shop-daily-living-personal-care-" class="header__submenu list-menu motion-reduce"><li>
+                              <a id="HeaderMenu-shop-daily-living-personal-care-kitchen-dining-aids" href="/collections/kitchen-assistive-devices" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                                Kitchen &amp; Dining Aids
+                              </a>
+                            </li><li>
+                              <a id="HeaderMenu-shop-daily-living-personal-care-household-aids-cleaning" href="/collections/household-cleaning-supplies" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                                Household Aids &amp; Cleaning
+                              </a>
+                            </li></ul>
+                      </details></li><li><details id="Details-HeaderSubMenu-shop-patient-care">
+                        <summary id="HeaderMenu-shop-patient-care" class="header__menu-item link link--text list-menu__item focus-inset caption-large" role="button" aria-expanded="false" aria-controls="HeaderMenu-SubMenuList-shop-patient-care-">
+                          <span>Patient Care</span><svg class="icon icon-caret" viewBox="0 0 10 6"><path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path></svg>
+</summary>
+                        <ul id="HeaderMenu-SubMenuList-shop-patient-care-" class="header__submenu list-menu motion-reduce"><li>
+                              <a id="HeaderMenu-shop-patient-care-medical-furniture" href="/collections/medical-furniture" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                                Medical Furniture
+                              </a>
+                            </li></ul>
+                      </details></li><li><a id="HeaderMenu-shop-braces-orthopedic-supports" href="/collections/orthopedic-supplies" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Braces &amp; Orthopedic Supports
+                      </a></li><li><a id="HeaderMenu-shop-pain-relief-therapy" href="/collections/pain-relief-therapy" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Pain Relief &amp; Therapy
+                      </a></li><li><a id="HeaderMenu-shop-ergonomics-comfort" href="/collections/ergonomic" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Ergonomics &amp; Comfort
+                      </a></li><li><a id="HeaderMenu-shop-health-monitoring-equipment" href="/collections/health-monitoring-equipment" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Health Monitoring Equipment
+                      </a></li><li><a id="HeaderMenu-shop-wound-care-first-aid" href="/collections/wound-care" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        Wound Care &amp; First Aid
+                      </a></li><li><a id="HeaderMenu-shop-general-medical-supplies" href="/collections/general-medical-supplies" class="header__menu-item list-menu__item link link--text focus-inset caption-large">
+                        General Medical Supplies
+                      </a></li></ul>
+            </details>
+          </header-menu></li><li><a id="HeaderMenu-contact-us" href="/pages/contact" class="header__menu-item list-menu__item link link--text focus-inset">
+            <span>Contact Us</span>
+          </a></li></ul>
+</nav>
+
+<div class="header__icons header__icons--localization header-localization">
+      <div class="desktop-localization-wrapper">
+</div>
+      
+
+<details-modal class="header__search">
+  <details>
+    <summary class="header__icon header__icon--search header__icon--summary link focus-inset modal__toggle" aria-haspopup="dialog" aria-label="Search" role="button">
+      <span>
+        <span class="svg-wrapper"><svg fill="none" class="icon icon-search" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M11.03 11.68A5.784 5.784 0 1 1 2.85 3.5a5.784 5.784 0 0 1 8.18 8.18m.26 1.12a6.78 6.78 0 1 1 .72-.7l5.4 5.4a.5.5 0 1 1-.71.7z" clip-rule="evenodd"></path></svg>
+</span>
+        <span class="svg-wrapper header__icon-close"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"></path></svg>
+</span>
+      </span>
+    </summary>
+    <div class="search-modal modal__content gradient" role="dialog" aria-modal="true" aria-label="Search">
+      <div class="modal-overlay"></div>
+      <div class="search-modal__content search-modal__content-bottom" tabindex="-1"><predictive-search class="search-modal__form" data-loading-text="Loading..."><form action="/search" method="get" role="search" class="search search-modal__form">
+          <div class="field">
+            <input class="search__input field__input" id="Search-In-Modal" type="search" name="q" value="" placeholder="Search" role="combobox" aria-expanded="false" aria-owns="predictive-search-results" aria-controls="predictive-search-results" aria-haspopup="listbox" aria-autocomplete="list" autocorrect="off" autocomplete="off" autocapitalize="off" spellcheck="false">
+            <label class="field__label" for="Search-In-Modal">Search</label>
+            <input type="hidden" name="options[prefix]" value="last">
+            <button type="reset" class="reset__button field__button hidden" aria-label="Clear search term">
+              <span class="svg-wrapper"><svg fill="none" stroke="currentColor" class="icon icon-close" viewBox="0 0 18 18"><circle cx="9" cy="9" r="8.5" stroke-opacity=".2"></circle><path stroke-linecap="round" stroke-linejoin="round" d="M11.83 11.83 6.172 6.17M6.229 11.885l5.544-5.77"></path></svg>
+</span>
+            </button>
+            <button class="search__button field__button" aria-label="Search">
+              <span class="svg-wrapper"><svg fill="none" class="icon icon-search" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M11.03 11.68A5.784 5.784 0 1 1 2.85 3.5a5.784 5.784 0 0 1 8.18 8.18m.26 1.12a6.78 6.78 0 1 1 .72-.7l5.4 5.4a.5.5 0 1 1-.71.7z" clip-rule="evenodd"></path></svg>
+</span>
+            </button>
+          </div><div class="predictive-search predictive-search--header" tabindex="-1" data-predictive-search="">
+
+<div class="predictive-search__loading-state">
+  <svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"></circle></svg>
+
+</div>
+</div>
+
+            <span class="predictive-search-status visually-hidden" role="status" aria-hidden="true"></span></form></predictive-search><button type="button" class="search-modal__close-button modal__close-button link link--text focus-inset" aria-label="Close">
+          <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17"><path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"></path></svg>
+</span>
+        </button>
+      </div>
+    </div>
+  </details>
+</details-modal>
+
+<a href="https://medicalsupplycanada.com/customer_authentication/redirect?locale=en&amp;region_country=CA" class="header__icon header__icon--account link focus-inset small-hide" rel="nofollow"><account-icon><span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-account" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35" clip-rule="evenodd"></path></svg>
+</span></account-icon><span class="visually-hidden">Log in</span>
+        </a><a href="/cart" class="header__icon header__icon--cart link focus-inset" id="cart-icon-bubble" role="button" aria-haspopup="dialog">
+          
+            <span class="svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-cart-empty" viewBox="0 0 40 40"><path fill="currentColor" fill-rule="evenodd" d="M15.75 11.8h-3.16l-.77 11.6a5 5 0 0 0 4.99 5.34h7.38a5 5 0 0 0 4.99-5.33L28.4 11.8zm0 1h-2.22l-.71 10.67a4 4 0 0 0 3.99 4.27h7.38a4 4 0 0 0 4-4.27l-.72-10.67h-2.22v.63a4.75 4.75 0 1 1-9.5 0zm8.5 0h-7.5v.63a3.75 3.75 0 1 0 7.5 0z"></path></svg>
+</span>
+          
+        <span class="visually-hidden">Cart</span></a>
+    </div>
+  </header>
+</sticky-header>
+
+<script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "Organization",
+    "name": "Medical Supply Canada",
+    
+      "logo": "https:\/\/medicalsupplycanada.com\/cdn\/shop\/files\/MSClogo_e2cb375c-2409-436d-9e8a-c77fcce0aecd.png?v=1737566318\u0026width=500",
+    
+    "sameAs": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "url": "https:\/\/medicalsupplycanada.com"
+  }
+</script>
+  <script type="application/ld+json">
+    {
+      "@context": "http://schema.org",
+      "@type": "WebSite",
+      "name": "Medical Supply Canada",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https:\/\/medicalsupplycanada.com\/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      },
+      "url": "https:\/\/medicalsupplycanada.com"
+    }
+  </script>
+</div>
+<!-- END sections: header-group -->
+
+    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+      <section id="shopify-section-template--16997152030790__image_banner" class="shopify-section section"><link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/section-image-banner.css?v=124819179385751388401737484896" rel="stylesheet" type="text/css" media="all">
+<style data-shopify="">#Banner-template--16997152030790__image_banner::after {
+    opacity: 0.4;
+  }</style><div id="Banner-template--16997152030790__image_banner" class="banner banner--content-align-center banner--content-align-mobile-center banner--medium banner--desktop-transparent scroll-trigger animate--fade-in"><div class="banner__media media scroll-trigger animate--fade-in"><img src="//medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=3840" alt="" srcset="//medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=375 375w, //medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=550 550w, //medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=750 750w, //medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=1100 1100w, //medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=1500 1500w, //medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=1780 1780w, //medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=2000 2000w, //medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=3000 3000w, //medicalsupplycanada.com/cdn/shop/files/patient-in-wheelchair.jpg?v=1737566403&amp;width=3840 3840w" width="4096" height="2731.0000000000005" sizes="100vw" fetchpriority="high">
+    </div><div class="banner__content banner__content--bottom-center page-width scroll-trigger animate--slide-in">
+    <div class="banner__box content-container content-container--full-width-mobile color-scheme-3 gradient"><h2 class="banner__heading inline-richtext h1">
+              Enhance Your Wellbeing Now!
+            </h2><div class="banner__buttons"><a href="/collections/all" class="button button--secondary">Shop all</a></div></div>
+  </div>
+</div>
+
+
+</section><section id="shopify-section-template--16997152030790__collection_list_mTMpN6" class="shopify-section section section-collection-list"><link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/section-collection-list.css?v=70863279319435850561737484896" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-card.css?v=120341546515895839841737484894" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-slider.css?v=14039311878856620671737484894" rel="stylesheet" type="text/css" media="all">
+<style data-shopify="">.section-template--16997152030790__collection_list_mTMpN6-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-template--16997152030790__collection_list_mTMpN6-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }</style><div class="color-scheme-1 gradient">
+  <div class="collection-list-wrapper page-width isolate no-mobile-link section-template--16997152030790__collection_list_mTMpN6-padding"><div class="title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin">
+        <h2 id="SectionHeading-template--16997152030790__collection_list_mTMpN6" class="collection-list-title inline-richtext h1 scroll-trigger animate--slide-in">
+          Find the Right Medical Supplies Today
+        </h2></div><slider-component class="slider-mobile-gutter scroll-trigger animate--slide-in scroll-trigger--offscreen">
+      <ul class="collection-list contains-card contains-card--collection contains-card--standard grid grid--4-col-desktop grid--1-col-tablet-down collection-list--4-items" id="Slider-template--16997152030790__collection_list_mTMpN6" role="list"><li id="Slide-template--16997152030790__collection_list_mTMpN6-1" class="collection-list__item grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="" style="--animation-order: 1;">
+<div class="card-wrapper animate-arrow collection-card-wrapper">
+  <div class="
+      card
+      card--standard
+       card--media
+      
+      
+      
+    " style="--ratio-percent: 100%;">
+    <div class="card__inner color-scheme-2 gradient ratio" style="--ratio-percent: 100%;"><div class="card__media">
+          <div class="media media--transparent media--hover-effect">
+            <img srcset="//medicalsupplycanada.com/cdn/shop/collections/grab-bars-bathroom-safety.jpg?v=1737573126&amp;width=165 165w,//medicalsupplycanada.com/cdn/shop/collections/grab-bars-bathroom-safety.jpg?v=1737573126&amp;width=330 330w,//medicalsupplycanada.com/cdn/shop/collections/grab-bars-bathroom-safety.jpg?v=1737573126&amp;width=535 535w,//medicalsupplycanada.com/cdn/shop/collections/grab-bars-bathroom-safety.jpg?v=1737573126&amp;width=750 750w,//medicalsupplycanada.com/cdn/shop/collections/grab-bars-bathroom-safety.jpg?v=1737573126 795w
+              " src="//medicalsupplycanada.com/cdn/shop/collections/grab-bars-bathroom-safety.jpg?v=1737573126&amp;width=1500" sizes="
+                (min-width: 1500px) 466px,
+                (min-width: 750px) calc((100vw - 10rem) / 2),
+                calc(100vw - 3rem)
+              " alt="Bathroom Safety" height="500" width="795" loading="lazy" class="motion-reduce">
+          </div>
+        </div><div class="card__content">
+          <div class="card__information">
+            <h3 class="card__heading">
+              <a href="/collections/bathroom-safety" class="full-unstyled-link">Bathroom Safety
+              </a>
+            </h3><p class="card__caption">Items related to bathroom safety&nbsp;<span class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+              </p></div>
+        </div></div><div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading">
+            <a href="/collections/bathroom-safety" class="full-unstyled-link">Bathroom Safety<span class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+            </a>
+          </h3></div>
+      </div></div>
+</div>
+
+          </li><li id="Slide-template--16997152030790__collection_list_mTMpN6-2" class="collection-list__item grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="" style="--animation-order: 2;">
+<div class="card-wrapper animate-arrow collection-card-wrapper">
+  <div class="
+      card
+      card--standard
+       card--media
+      
+      
+      
+    " style="--ratio-percent: 100%;">
+    <div class="card__inner color-scheme-2 gradient ratio" style="--ratio-percent: 100%;"><div class="card__media">
+          <div class="media media--transparent media--hover-effect">
+            <img srcset="//medicalsupplycanada.com/cdn/shop/collections/mobilitydevices10.06.23.webp?v=1737573516&amp;width=165 165w,//medicalsupplycanada.com/cdn/shop/collections/mobilitydevices10.06.23.webp?v=1737573516&amp;width=330 330w,//medicalsupplycanada.com/cdn/shop/collections/mobilitydevices10.06.23.webp?v=1737573516&amp;width=535 535w,//medicalsupplycanada.com/cdn/shop/collections/mobilitydevices10.06.23.webp?v=1737573516&amp;width=750 750w,//medicalsupplycanada.com/cdn/shop/collections/mobilitydevices10.06.23.webp?v=1737573516&amp;width=1000 1000w,//medicalsupplycanada.com/cdn/shop/collections/mobilitydevices10.06.23.webp?v=1737573516 1000w
+              " src="//medicalsupplycanada.com/cdn/shop/collections/mobilitydevices10.06.23.webp?v=1737573516&amp;width=1500" sizes="
+                (min-width: 1500px) 466px,
+                (min-width: 750px) calc((100vw - 10rem) / 2),
+                calc(100vw - 3rem)
+              " alt="Mobility Aids" height="667" width="1000" loading="lazy" class="motion-reduce">
+          </div>
+        </div><div class="card__content">
+          <div class="card__information">
+            <h3 class="card__heading">
+              <a href="/collections/assistive-devices" class="full-unstyled-link">Mobility Aids
+              </a>
+            </h3><p class="card__caption">Devices to support and aid with mobility while completing daily activities<span class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+              </p></div>
+        </div></div><div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading">
+            <a href="/collections/assistive-devices" class="full-unstyled-link">Mobility Aids<span class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+            </a>
+          </h3></div>
+      </div></div>
+</div>
+
+          </li><li id="Slide-template--16997152030790__collection_list_mTMpN6-3" class="collection-list__item grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="" style="--animation-order: 3;">
+<div class="card-wrapper animate-arrow collection-card-wrapper">
+  <div class="
+      card
+      card--standard
+       card--media
+      
+      
+      
+    " style="--ratio-percent: 100%;">
+    <div class="card__inner color-scheme-2 gradient ratio" style="--ratio-percent: 100%;"><div class="card__media">
+          <div class="media media--transparent media--hover-effect">
+            <img srcset="//medicalsupplycanada.com/cdn/shop/collections/zero-waste-beauty-products.jpg?v=1737573320&amp;width=165 165w,//medicalsupplycanada.com/cdn/shop/collections/zero-waste-beauty-products.jpg?v=1737573320&amp;width=330 330w,//medicalsupplycanada.com/cdn/shop/collections/zero-waste-beauty-products.jpg?v=1737573320&amp;width=535 535w,//medicalsupplycanada.com/cdn/shop/collections/zero-waste-beauty-products.jpg?v=1737573320&amp;width=750 750w,//medicalsupplycanada.com/cdn/shop/collections/zero-waste-beauty-products.jpg?v=1737573320&amp;width=1000 1000w,//medicalsupplycanada.com/cdn/shop/collections/zero-waste-beauty-products.jpg?v=1737573320 1024w
+              " src="//medicalsupplycanada.com/cdn/shop/collections/zero-waste-beauty-products.jpg?v=1737573320&amp;width=1500" sizes="
+                (min-width: 1500px) 466px,
+                (min-width: 750px) calc((100vw - 10rem) / 2),
+                calc(100vw - 3rem)
+              " alt="Daily Living &amp; Personal Care" height="683" width="1024" loading="lazy" class="motion-reduce">
+          </div>
+        </div><div class="card__content">
+          <div class="card__information">
+            <h3 class="card__heading">
+              <a href="/collections/personal-care" class="full-unstyled-link">Daily Living &amp; Personal Care
+              </a>
+            </h3><p class="card__caption">Products and supplies related to personal care and hygiene&nbsp;<span class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+              </p></div>
+        </div></div><div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading">
+            <a href="/collections/personal-care" class="full-unstyled-link">Daily Living &amp; Personal Care<span class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+            </a>
+          </h3></div>
+      </div></div>
+</div>
+
+          </li><li id="Slide-template--16997152030790__collection_list_mTMpN6-4" class="collection-list__item grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="" style="--animation-order: 4;">
+<div class="card-wrapper animate-arrow collection-card-wrapper">
+  <div class="
+      card
+      card--standard
+       card--media
+      
+      
+      
+    " style="--ratio-percent: 100%;">
+    <div class="card__inner color-scheme-2 gradient ratio" style="--ratio-percent: 100%;"><div class="card__media">
+          <div class="media media--transparent media--hover-effect">
+            <img srcset="//medicalsupplycanada.com/cdn/shop/collections/DALL_E_2024-01-30_14.44.37_-_Create_a_photorealistic_image_for_a_blog_article_titled_Hospital_Bed_vs_Adjustable_Bed__Understanding_the_Differences_._The_image_should_depict_both_840x_f4b8484d-c6c6-40aa-8f1f-1ea7d6302c01.webp?v=1737573743&amp;width=165 165w,//medicalsupplycanada.com/cdn/shop/collections/DALL_E_2024-01-30_14.44.37_-_Create_a_photorealistic_image_for_a_blog_article_titled_Hospital_Bed_vs_Adjustable_Bed__Understanding_the_Differences_._The_image_should_depict_both_840x_f4b8484d-c6c6-40aa-8f1f-1ea7d6302c01.webp?v=1737573743&amp;width=330 330w,//medicalsupplycanada.com/cdn/shop/collections/DALL_E_2024-01-30_14.44.37_-_Create_a_photorealistic_image_for_a_blog_article_titled_Hospital_Bed_vs_Adjustable_Bed__Understanding_the_Differences_._The_image_should_depict_both_840x_f4b8484d-c6c6-40aa-8f1f-1ea7d6302c01.webp?v=1737573743&amp;width=535 535w,//medicalsupplycanada.com/cdn/shop/collections/DALL_E_2024-01-30_14.44.37_-_Create_a_photorealistic_image_for_a_blog_article_titled_Hospital_Bed_vs_Adjustable_Bed__Understanding_the_Differences_._The_image_should_depict_both_840x_f4b8484d-c6c6-40aa-8f1f-1ea7d6302c01.webp?v=1737573743&amp;width=750 750w,//medicalsupplycanada.com/cdn/shop/collections/DALL_E_2024-01-30_14.44.37_-_Create_a_photorealistic_image_for_a_blog_article_titled_Hospital_Bed_vs_Adjustable_Bed__Understanding_the_Differences_._The_image_should_depict_both_840x_f4b8484d-c6c6-40aa-8f1f-1ea7d6302c01.webp?v=1737573743 840w
+              " src="//medicalsupplycanada.com/cdn/shop/collections/DALL_E_2024-01-30_14.44.37_-_Create_a_photorealistic_image_for_a_blog_article_titled_Hospital_Bed_vs_Adjustable_Bed__Understanding_the_Differences_._The_image_should_depict_both_840x_f4b8484d-c6c6-40aa-8f1f-1ea7d6302c01.webp?v=1737573743&amp;width=1500" sizes="
+                (min-width: 1500px) 466px,
+                (min-width: 750px) calc((100vw - 10rem) / 2),
+                calc(100vw - 3rem)
+              " alt="Patient Care" height="840" width="840" loading="lazy" class="motion-reduce">
+          </div>
+        </div><div class="card__content">
+          <div class="card__information">
+            <h3 class="card__heading">
+              <a href="/collections/patient-care" class="full-unstyled-link">Patient Care
+              </a>
+            </h3><p class="card__caption">Items related to caring for patients in home and in clinic<span class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+              </p></div>
+        </div></div><div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading">
+            <a href="/collections/patient-care" class="full-unstyled-link">Patient Care<span class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path></svg>
+</span>
+            </a>
+          </h3></div>
+      </div></div>
+</div>
+
+          </li></ul></slider-component></div>
+</div>
+
+
+<style> #shopify-section-template--16997152030790__collection_list_mTMpN6 img {border-radius: 25px; background-color: #fff; padding: 2px; box-shadow: 10px;} </style></section><section id="shopify-section-template--16997152030790__featured_collection" class="shopify-section section"><link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-card.css?v=120341546515895839841737484894" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-price.css?v=70172745017360139101737484894" rel="stylesheet" type="text/css" media="all">
+
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-slider.css?v=14039311878856620671737484894" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/template-collection.css?v=58558206033505836701737484896" rel="stylesheet" type="text/css" media="all">
+
+<style data-shopify="">.section-template--16997152030790__featured_collection-padding {
+    padding-top: 33px;
+    padding-bottom: 27px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-template--16997152030790__featured_collection-padding {
+      padding-top: 44px;
+      padding-bottom: 36px;
+    }
+  }</style><div class="color-scheme-1 isolate gradient">
+  <div class="collection section-template--16997152030790__featured_collection-padding" id="collection-template--16997152030790__featured_collection" data-id="template--16997152030790__featured_collection">
+    <div class="collection__title title-wrapper title-wrapper--no-top-margin page-width"><h2 class="title inline-richtext h2 scroll-trigger animate--slide-in scroll-trigger--offscreen">
+          Featured products
+        </h2></div>
+
+    <slider-component class="slider-mobile-gutter page-width page-width-desktop scroll-trigger animate--slide-in scroll-trigger--offscreen">
+      <ul id="Slider-template--16997152030790__featured_collection" data-id="template--16997152030790__featured_collection" class="grid product-grid contains-card contains-card--product contains-card--standard grid--4-col-desktop grid--2-col-tablet-down" role="list" aria-label="Slider">
+        
+<li class="grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="" style="--animation-order: 1;">
+              
+
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-rating.css?v=179577762467860590411737484894" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-volume-pricing.css?v=111870094811454961941737484894" rel="stylesheet" type="text/css" media="all">
+
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-price.css?v=70172745017360139101737484894" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quick-order-list.css?v=129932180309343703061737484896" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quantity-popover.css?v=129068967981937647381737484896" rel="stylesheet" type="text/css" media="all">
+<div class="card-wrapper product-card-wrapper underline-links-hover">
+    <div class="
+        card card--standard
+        
+        
+        
+      " style="--ratio-percent: 100%;">
+      <div class="card__inner color-scheme-2 gradient ratio">
+        <div class="card__media ">
+          <div class="media media--transparent"><svg class="placeholder-svg" preserveAspectRatio="xMidYMid slice" width="448" height="448" viewBox="0 0 448 448" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_662_1338)"><path d="M448 0H0v448h448V0Z" fill="#F2F2F2"></path><path d="m354.53 165.19-33.31-35.87a59.971 59.971 0 0 0-32.2-18.01l-20.99-4.2c-2.72-.49-5.45-.93-8.17-1.33l-.01.01v-.01c-1.29-.21-2.58-.31-3.88-.29-1.3.01-2.6.14-3.88.38l-7.25 1.36-7.08 1.33c-4.54.85-9.13 1.28-13.72 1.27-4.59 0-9.19-.42-13.72-1.27l-7.08-1.33-7.25-1.36c-1.28-.24-2.58-.37-3.88-.38-1.3-.02-2.6.08-3.88.29v.01l-.01-.01c-2.73.4-5.46.83-8.17 1.33l-20.99 4.2a59.971 59.971 0 0 0-32.2 18.01l-33.31 35.87c-3.03 3.26-2.81 8.37.48 11.36l32.37 29.43c3.16 2.87 8.02 2.76 11.04-.26l9.48-9.48c1.89-1.89 5.12-.55 5.12 2.12v136.76c0 4.42 3.58 8 8 8h128c4.42 0 8-3.58 8-8V198.36c0-2.67 3.23-4.01 5.12-2.12l9.48 9.48a7.994 7.994 0 0 0 11.04.26l32.37-29.43c3.29-2.99 3.51-8.1.48-11.36Zm-130.5-26.08h-.34.7H224.03Z" fill="#D6912B"></path><path d="m195.98 116.55 14.34 2.7c9.04 1.7 18.31 1.7 27.35 0l14.34-2.7c1.78-.33 3.58-.44 5.38-.33 1.27-3.27 2.09-6.77 2.35-10.43-2.56-.42-5.18-.39-7.73.09l-14.34 2.7c-9.04 1.7-18.31 1.7-27.35 0l-14.34-2.7c-2.55-.48-5.17-.51-7.73-.09.27 3.66 1.08 7.16 2.35 10.43 1.8-.1 3.61 0 5.38.33Z" fill="#D6912B"></path><path d="M296 299.11H152v12h144v-12ZM296 275.11H152v12h144v-12ZM296 251.11H152v12h144v-12ZM296 227.11H152v12h144v-12ZM296 203.11H152v12h144v-12ZM154.36 191.11h139.42c1.38 0 2.2-1.51 1.48-2.68-1.59-2.6-2.94-5.33-4.02-8.17-.26-.68-.9-1.14-1.64-1.14H158.53c-.73 0-1.38.46-1.64 1.14a48.009 48.009 0 0 1-4.02 8.17c-.72 1.18.1 2.68 1.48 2.68h.01Z" fill="#E8AF57"></path><path opacity=".1" d="M96.9 179.11h-.07l13.2 12h.07l-13.2-12ZM308.96 119.11h.03a60.273 60.273 0 0 0-6.34-3.4 59.83 59.83 0 0 1 6.31 3.4ZM300.63 114.83c.63.27 1.26.54 1.89.83-.62-.29-1.25-.56-1.89-.83ZM293.78 112.42c.68.19 1.36.4 2.03.62-.67-.22-1.35-.42-2.03-.62ZM298.42 113.95c.62.23 1.24.47 1.85.73-.61-.25-1.23-.49-1.85-.73ZM125.26 131.11h-.08l-11.15 12h.09l11.14-12Z" fill="#000"></path><path d="M161.82 155.11c-.97 0-1.75.78-1.75 1.75v6.15c0 .76-.02 1.52-.06 2.27-.05 1 .75 1.83 1.74 1.83h124.63c1 0 1.79-.83 1.74-1.83-.04-.76-.06-1.51-.06-2.27v-6.15c0-.97-.78-1.75-1.75-1.75h-124.5.01Z" fill="#E8AF57"></path><path opacity=".1" d="M102.97 155.11h-.08l-11.14 12h.08l11.14-12Z" fill="#000"></path><path d="M286.32 131.11h-124.5a1.75 1.75 0 0 0-1.75 1.75v8.5c0 .966.783 1.75 1.75 1.75h124.5a1.75 1.75 0 0 0 1.75-1.75v-8.5a1.75 1.75 0 0 0-1.75-1.75ZM188.44 107.86h-12.02c-5.47 1.09-10.95 2.17-16.42 3.26v.02h.07v6.22c0 .97.78 1.75 1.75 1.75h30.04a35.97 35.97 0 0 1-3.42-11.25ZM271.75 107.86h-12.2a35.97 35.97 0 0 1-3.42 11.25h30.11c.97 0 1.75-.78 1.75-1.75v-6.29c-5.42-1.07-10.83-2.14-16.25-3.2l.01-.01Z" fill="#E8AF57"></path><path d="m252.03 105.69-14.35 2.69a74.08 74.08 0 0 1-27.37 0l-14.35-2.69c-2.56-.48-5.17-.51-7.74-.09 1.36 18.63 16.85 33.32 35.78 33.32s34.41-14.69 35.78-33.32c-2.57-.42-5.18-.39-7.74.09h-.01Z" fill="#BD772A"></path><path d="m195.96 116.36 14.34 2.7c9.04 1.7 18.31 1.7 27.35 0l14.34-2.7c1.78-.33 3.58-.44 5.38-.33 1.27-3.27 2.09-6.77 2.35-10.43-2.56-.42-5.18-.39-7.73.09l-14.34 2.7c-9.04 1.7-18.31 1.7-27.35 0l-14.34-2.7c-2.55-.48-5.17-.51-7.73-.09.27 3.66 1.08 7.16 2.35 10.43 1.8-.1 3.61 0 5.38.33Z" fill="#D6912B"></path><path d="M232.38 119.11h-16.76a1.62 1.62 0 0 0-1.62 1.62v7.76c0 .895.725 1.62 1.62 1.62h16.76a1.62 1.62 0 0 0 1.62-1.62v-7.76a1.62 1.62 0 0 0-1.62-1.62Z" fill="#fff"></path><path d="M185.16 103.07c1.65-.29 3.18.86 3.45 2.52 2.73 17.09 17.53 30.16 35.39 30.16s32.66-13.06 35.39-30.16c.26-1.66 1.79-2.81 3.45-2.52l5.93 1.04c1.59.28 2.68 1.78 2.43 3.38-3.64 22.79-23.38 40.21-47.2 40.21-23.82 0-43.56-17.42-47.2-40.21-.25-1.6.84-3.1 2.43-3.38l5.93-1.04Z" fill="#995927"></path><path d="M293.86 202.51a74.154 74.154 0 0 0-10.11 51.02l.04.27c.53 3.19 1.18 6.58 1.84 10.38 1.52 8.8 2.26 17.72 2.26 26.65V302c0 14-9.37 26.26-22.87 29.95a89.888 89.888 0 0 1-42.54 1.17l-15.36-3.29a90.172 90.172 0 0 0-38.42.15l-16.73 3.73v1.41c0 4.42 3.58 8 8 8h128c4.42 0 8-3.58 8-8v-136l-2.1 3.4-.01-.01ZM354.53 165.19l-33.31-35.87a59.971 59.971 0 0 0-32.2-18.01l-17.92-3.58c-.57 3.35-1.49 6.59-2.72 9.67l12.12 2.42a59.971 59.971 0 0 1 32.2 18.01l33.31 35.87c2.32 2.49 2.73 6.07 1.32 8.95l6.71-6.1c3.29-2.99 3.51-8.1.48-11.36h.01Z" fill="#E8AF57"></path><path opacity=".35" d="M287.89 301.99c0 3.16-.5 6.22-1.39 9.12h9.47v-12h-8.07v2.88h-.01ZM287.84 287.11h8.12v-12h-8.85c.4 3.99.64 7.99.73 12ZM283.74 253.53l.04.27c.47 2.89 1.06 5.95 1.65 9.31h10.52v-12h-12.56c.11.81.21 1.61.34 2.42h.01ZM282.82 239.11h13.14v-12h-11.78c-.78 3.95-1.23 7.96-1.36 12ZM295.96 203.11h-2.46a73.944 73.944 0 0 0-5.86 12h8.32v-12Z" fill="#fff"></path><path d="M152 323.11h144v12c0 4.42-3.58 8-8 8H160c-4.42 0-8-3.58-8-8v-12Z" fill="#995927"></path><path opacity=".15" d="M265.01 331.94a89.888 89.888 0 0 1-42.54 1.17l-15.36-3.29a90.172 90.172 0 0 0-38.42.15l-16.7 3.72v1.42c0 4.42 3.58 8 8 8h127.96c4.42 0 8-3.58 8-8v-12h-16.39a30.96 30.96 0 0 1-14.56 8.83h.01Z" fill="#E8AF57"></path></g><defs><clipPath id="clip0_662_1338"><path fill="#fff" d="M0 0h448v448H0z"></path></clipPath></defs></svg>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading card__heading--placeholder h5">
+            <a role="link" aria-disabled="true" class="full-unstyled-link">
+              Example product title
+            </a>
+          </h3>
+          <div class="card-information">
+<div class="
+      price price--sold-out">
+    <div class="price__container"><div class="price__regular"><span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span class="price-item price-item--regular">
+            $19.99 CAD
+          </span></div>
+      <div class="price__sale">
+          <span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span>
+            <s class="price-item price-item--regular">
+              
+                
+              
+            </s>
+          </span><span class="visually-hidden visually-hidden--inline">Sale price</span>
+        <span class="price-item price-item--sale price-item--last">
+          $19.99 CAD
+        </span>
+      </div>
+      <small class="unit-price caption hidden">
+        <span class="visually-hidden">Unit price</span>
+        <span class="price-item price-item--last">
+          <span></span>
+          <span aria-hidden="true">/</span>
+          <span class="visually-hidden">&nbsp;per&nbsp;</span>
+          <span>
+          </span>
+        </span>
+      </small>
+    </div></div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+            </li><li class="grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="" style="--animation-order: 2;">
+              
+
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-rating.css?v=179577762467860590411737484894" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-volume-pricing.css?v=111870094811454961941737484894" rel="stylesheet" type="text/css" media="all">
+
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-price.css?v=70172745017360139101737484894" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quick-order-list.css?v=129932180309343703061737484896" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quantity-popover.css?v=129068967981937647381737484896" rel="stylesheet" type="text/css" media="all">
+<div class="card-wrapper product-card-wrapper underline-links-hover">
+    <div class="
+        card card--standard
+        
+        
+        
+      " style="--ratio-percent: 100%;">
+      <div class="card__inner color-scheme-2 gradient ratio">
+        <div class="card__media ">
+          <div class="media media--transparent"><svg class="placeholder-svg" preserveAspectRatio="xMidYMid slice" width="449" height="448" viewBox="0 0 449 448" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_662_1337)"><path d="M448.04 0H.04v448h448V0Z" fill="#F2F2F2"></path><path d="m354.57 165.19-33.31-35.87a59.971 59.971 0 0 0-32.2-18.01l-20.99-4.2c-2.72-.49-5.45-.93-8.17-1.33l-.01.01v-.01c-1.29-.21-2.58-.31-3.88-.29-1.3.01-2.6.14-3.88.38l-7.25 1.36-7.08 1.33c-4.54.85-9.13 1.28-13.72 1.27-4.59 0-9.19-.42-13.72-1.27l-7.08-1.33-7.25-1.36c-1.28-.24-2.58-.37-3.88-.38-1.3-.02-2.6.08-3.88.29v.01l-.01-.01c-2.73.4-5.46.83-8.17 1.33l-20.99 4.2a59.971 59.971 0 0 0-32.2 18.01l-33.31 35.87c-3.03 3.26-2.81 8.37.48 11.36l32.37 29.43c3.16 2.87 8.02 2.76 11.04-.26l9.48-9.48c1.89-1.89 5.12-.55 5.12 2.12v136.76c0 4.42 3.58 8 8 8h128c4.42 0 8-3.58 8-8V198.36c0-2.67 3.23-4.01 5.12-2.12l9.48 9.48a7.994 7.994 0 0 0 11.04.26l32.37-29.43c3.29-2.99 3.51-8.1.48-11.36Zm-130.5-26.08h-.34.7H224.07Z" fill="#6C7278"></path><path d="m252.07 105.87-14.35 2.69a74.08 74.08 0 0 1-27.37 0L196 105.87c-2.56-.48-5.17-.51-7.74-.09 1.36 18.63 16.85 33.32 35.78 33.32s34.41-14.69 35.78-33.32c-2.57-.42-5.18-.39-7.74.09h-.01Z" fill="#5B6167"></path><path d="m196.02 116.55 14.34 2.7c9.04 1.7 18.31 1.7 27.35 0l14.34-2.7c1.78-.33 3.58-.44 5.38-.33 1.27-3.27 2.09-6.77 2.35-10.43-2.56-.42-5.18-.39-7.73.09l-14.34 2.7c-9.04 1.7-18.31 1.7-27.35 0l-14.34-2.7c-2.55-.48-5.17-.51-7.73-.09.27 3.66 1.08 7.16 2.35 10.43 1.8-.1 3.61 0 5.38.33Z" fill="#6C7278"></path><path d="M232.42 119.11h-16.76a1.62 1.62 0 0 0-1.62 1.62v7.76c0 .895.725 1.62 1.62 1.62h16.76a1.62 1.62 0 0 0 1.62-1.62v-7.76a1.62 1.62 0 0 0-1.62-1.62Z" fill="#fff"></path><path d="M160.04 162.95v-51.88l-.95.19a60.02 60.02 0 0 0-32.2 18l-31.06 33.45 44.22 40.37 5.74-5.74a48.64 48.64 0 0 0 14.25-34.39ZM321.19 129.27a59.984 59.984 0 0 0-32.2-18l-.95-.19v51.88c0 12.9 5.12 25.27 14.25 34.39l5.79 5.76 44.2-40.36-31.09-33.48Z" fill="#818990"></path><path d="M174.04 233.11c0 2.82.24 5.59.69 8.29.16.98 1 1.71 1.99 1.71h94.65c.99 0 1.83-.73 1.99-1.71.45-2.7.69-5.47.69-8.29v-.02c0-1.1-.91-1.98-2.01-1.98h-95.98c-1.1 0-2.01.88-2.01 1.98v.02h-.01ZM270.5 223.11c1.31 0 2.28-1.24 1.95-2.52-5.56-21.56-25.13-37.48-48.42-37.48-23.29 0-42.86 15.93-48.42 37.48a2.02 2.02 0 0 0 1.95 2.52H270.5ZM178.58 253.95c.53 1.15 1.1 2.29 1.71 3.39.61 1.1 1.73 1.77 2.97 1.77h81.55c1.24 0 2.37-.69 2.97-1.77.6-1.08 1.18-2.24 1.71-3.39.61-1.33-.38-2.84-1.84-2.84h-87.22c-1.46 0-2.45 1.51-1.84 2.84h-.01ZM197.57 271.11c-1.99 0-2.78 2.59-1.12 3.69a49.713 49.713 0 0 0 27.59 8.31c10.2 0 19.68-3.06 27.59-8.31 1.66-1.1.87-3.69-1.12-3.69h-52.94Z" fill="#EB836F"></path><path d="m95.85 162.74-2.23 2.4c-3.03 3.26-2.81 8.37.48 11.36l32.37 29.43c3.16 2.87 8.02 2.76 11.04-.26l2.56-2.56-44.22-40.37ZM185.2 103.07c1.65-.29 3.18.86 3.45 2.52 2.73 17.09 17.53 30.16 35.39 30.16s32.66-13.06 35.39-30.16c.26-1.66 1.79-2.81 3.45-2.52l5.93 1.04c1.59.28 2.68 1.78 2.43 3.38-3.64 22.79-23.38 40.21-47.2 40.21-23.82 0-43.56-17.42-47.2-40.21-.25-1.6.84-3.1 2.43-3.38l5.93-1.04Z" fill="#42474C"></path><path d="M293.9 202.51a74.154 74.154 0 0 0-10.11 51.02l.04.27c.53 3.19 1.18 6.58 1.84 10.38 1.52 8.8 2.26 17.72 2.26 26.65V302c0 14-9.37 26.26-22.87 29.95a89.888 89.888 0 0 1-42.54 1.17l-15.36-3.29a90.172 90.172 0 0 0-38.42.15l-16.73 3.73v1.41c0 4.42 3.58 8 8 8h128c4.42 0 8-3.58 8-8v-136l-2.1 3.4-.01-.01Z" fill="#818990"></path><path d="m354.57 165.19-33.31-35.87a59.971 59.971 0 0 0-32.2-18.01l-17.92-3.58c-.57 3.35-1.49 6.59-2.72 9.67l12.12 2.42a59.971 59.971 0 0 1 32.2 18.01l33.31 35.87c2.32 2.49 2.73 6.07 1.32 8.95l6.71-6.1c3.29-2.99 3.51-8.1.48-11.36h.01Z" fill="#9FA5AB" opacity=".4"></path><path d="m352.29 162.74 2.23 2.4c3.03 3.26 2.81 8.37-.48 11.36l-32.37 29.43c-3.16 2.87-8.02 2.76-11.04-.26l-2.56-2.56 44.22-40.37Z" fill="#42474C"></path></g><defs><clipPath id="clip0_662_1337"><path fill="#fff" d="M.04 0h448v448H.04z"></path></clipPath></defs></svg>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading card__heading--placeholder h5">
+            <a role="link" aria-disabled="true" class="full-unstyled-link">
+              Example product title
+            </a>
+          </h3>
+          <div class="card-information">
+<div class="
+      price price--sold-out">
+    <div class="price__container"><div class="price__regular"><span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span class="price-item price-item--regular">
+            $19.99 CAD
+          </span></div>
+      <div class="price__sale">
+          <span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span>
+            <s class="price-item price-item--regular">
+              
+                
+              
+            </s>
+          </span><span class="visually-hidden visually-hidden--inline">Sale price</span>
+        <span class="price-item price-item--sale price-item--last">
+          $19.99 CAD
+        </span>
+      </div>
+      <small class="unit-price caption hidden">
+        <span class="visually-hidden">Unit price</span>
+        <span class="price-item price-item--last">
+          <span></span>
+          <span aria-hidden="true">/</span>
+          <span class="visually-hidden">&nbsp;per&nbsp;</span>
+          <span>
+          </span>
+        </span>
+      </small>
+    </div></div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+            </li><li class="grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="" style="--animation-order: 3;">
+              
+
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-rating.css?v=179577762467860590411737484894" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-volume-pricing.css?v=111870094811454961941737484894" rel="stylesheet" type="text/css" media="all">
+
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-price.css?v=70172745017360139101737484894" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quick-order-list.css?v=129932180309343703061737484896" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quantity-popover.css?v=129068967981937647381737484896" rel="stylesheet" type="text/css" media="all">
+<div class="card-wrapper product-card-wrapper underline-links-hover">
+    <div class="
+        card card--standard
+        
+        
+        
+      " style="--ratio-percent: 100%;">
+      <div class="card__inner color-scheme-2 gradient ratio">
+        <div class="card__media ">
+          <div class="media media--transparent"><svg class="placeholder-svg" preserveAspectRatio="xMidYMid slice" width="449" height="448" viewBox="0 0 449 448" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_894_1503)"><path d="M448.04 0H.04v448h448V0Z" fill="#F2F2F2"></path><path d="m354.57 165.19-33.31-35.87a59.971 59.971 0 0 0-32.2-18.01l-20.99-4.2c-2.72-.49-5.45-.93-8.17-1.33l-.01.01v-.01c-1.29-.21-2.58-.31-3.88-.29-1.3.01-2.6.14-3.88.38l-7.25 1.36-7.08 1.33c-4.54.85-9.13 1.28-13.72 1.27-4.59 0-9.19-.42-13.72-1.27l-7.08-1.33-7.25-1.36c-1.28-.24-2.58-.37-3.88-.38-1.3-.02-2.6.08-3.88.29v.01l-.01-.01c-2.73.4-5.46.83-8.17 1.33l-20.99 4.2a59.971 59.971 0 0 0-32.2 18.01l-33.31 35.87c-3.03 3.26-2.81 8.37.48 11.36l32.37 29.43c3.16 2.87 8.02 2.76 11.04-.26l9.48-9.48c1.89-1.89 5.12-.55 5.12 2.12v136.76c0 4.42 3.58 8 8 8h128c4.42 0 8-3.58 8-8V198.36c0-2.67 3.23-4.01 5.12-2.12l9.48 9.48a7.994 7.994 0 0 0 11.04.26l32.37-29.43c3.29-2.99 3.51-8.1.48-11.36Zm-130.5-26.08h-.34.7H224.07Z" fill="#1F8A84"></path><path d="m252.071 105.87-14.35 2.69a74.08 74.08 0 0 1-27.37 0l-14.35-2.69c-2.56-.48-5.17-.51-7.74-.09 1.36 18.63 16.85 33.32 35.78 33.32s34.41-14.69 35.78-33.32c-2.57-.42-5.18-.39-7.74.09h-.01Z" fill="#187F80"></path><path d="m196.02 116.55 14.34 2.7c9.04 1.7 18.31 1.7 27.35 0l14.34-2.7c1.78-.33 3.58-.44 5.38-.33 1.27-3.27 2.09-6.77 2.35-10.43-2.56-.42-5.18-.39-7.73.09l-14.34 2.7c-9.04 1.7-18.31 1.7-27.35 0l-14.34-2.7c-2.55-.48-5.17-.51-7.73-.09.27 3.66 1.08 7.16 2.35 10.43 1.8-.1 3.61 0 5.38.33Z" fill="#1F8A84"></path><path d="M232.42 119.11h-16.76a1.62 1.62 0 0 0-1.62 1.62v7.76c0 .895.725 1.62 1.62 1.62h16.76a1.62 1.62 0 0 0 1.62-1.62v-7.76a1.62 1.62 0 0 0-1.62-1.62Z" fill="#fff"></path><path d="M185.2 103.07c1.65-.29 3.18.86 3.45 2.52 2.73 17.09 17.53 30.16 35.39 30.16s32.66-13.06 35.39-30.16c.26-1.66 1.79-2.81 3.45-2.52l5.93 1.04c1.59.28 2.68 1.78 2.43 3.38-3.64 22.79-23.38 40.21-47.2 40.21-23.82 0-43.56-17.42-47.2-40.21-.25-1.6.84-3.1 2.43-3.38l5.93-1.04ZM95.85 162.74l-2.23 2.4c-3.03 3.26-2.81 8.37.48 11.36l32.371 29.43c3.16 2.87 8.02 2.76 11.04-.26l2.56-2.56-44.22-40.37ZM352.29 162.74l2.23 2.4c3.03 3.26 2.81 8.37-.48 11.36l-32.37 29.43c-3.16 2.87-8.02 2.76-11.04-.26l-2.56-2.56 44.22-40.37Z" fill="#59B1AB"></path><path d="m267.02 225.12-10.37 4.15a12.378 12.378 0 0 1-9.23 0l-10.37-4.15a7.985 7.985 0 0 1-5.02-7.41v-35.6c0-1.66 1.34-3 3-3h34c1.66 0 3 1.34 3 3v35.6c0 3.26-1.99 6.2-5.02 7.41h.01Z" fill="#3A9C97"></path><path d="M235.04 179h34c1.66 0 3 1.34 3 3v9h-40v-9c0-1.66 1.34-3 3-3Z" fill="#59B1AB"></path><path d="M288 291.11H152.04v28h130.8a30.944 30.944 0 0 0 5.16-17.12v-10.88ZM152.04 271.11v8h135.53c-.2-2.67-.46-5.34-.79-8H152.04ZM283.86 253.53c-.13-.77-.22-1.54-.33-2.3H152.04v8h132.82c-.34-1.89-.67-3.69-.95-5.42l-.04-.27-.01-.01Z" fill="#106770"></path><path opacity=".5" d="M293.97 202.51a74.12 74.12 0 0 0-10.44 48.71h12.51v8h-11.18c.29 1.58.59 3.22.89 4.95.4 2.3.74 4.62 1.03 6.94h9.26v8h-8.47c.29 3.9.44 7.8.44 11.71v.29h8.04v28h-13.2a30.999 30.999 0 0 1-17.71 12.83 89.888 89.888 0 0 1-42.54 1.17l-15.36-3.29a90.172 90.172 0 0 0-38.42.15l-16.73 3.73v1.41c0 4.42 3.58 8 8 8h128c4.42 0 8-3.58 8-8v-136l-2.1 3.4h-.02Z" fill="#59B1AB"></path><path d="M296.04 291.11H288v10.88c0 6.26-1.88 12.16-5.16 17.12h13.2v-28ZM296.04 271.11h-9.26c.33 2.66.59 5.33.79 8h8.47v-8ZM296.04 251.22h-12.51c.1.77.2 1.54.33 2.3l.04.27c.29 1.74.61 3.54.95 5.42h11.18v-8l.01.01Z" fill="#59B1AB"></path><path d="M296.04 291.11H288v10.88c0 6.26-1.88 12.16-5.16 17.12h13.2v-28ZM296.04 271.11h-9.26c.33 2.66.59 5.33.79 8h8.47v-8ZM296.04 251.22h-12.51c.1.77.2 1.54.33 2.3l.04.27c.29 1.74.61 3.54.95 5.42h11.18v-8l.01.01Z" fill="#1F8A84"></path><path d="m354.57 165.19-33.31-35.87a59.971 59.971 0 0 0-32.2-18.01l-17.92-3.58c-.57 3.35-1.49 6.59-2.72 9.67l12.12 2.42a59.971 59.971 0 0 1 32.2 18.01l33.31 35.87c2.32 2.49 2.73 6.07 1.32 8.95l6.71-6.1c3.29-2.99 3.51-8.1.48-11.36h.01Z" fill="#59B1AB" opacity=".5"></path></g><defs><clipPath id="clip0_894_1503"><path fill="#fff" d="M.04 0h448v448H.04z"></path></clipPath></defs></svg>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading card__heading--placeholder h5">
+            <a role="link" aria-disabled="true" class="full-unstyled-link">
+              Example product title
+            </a>
+          </h3>
+          <div class="card-information">
+<div class="
+      price price--sold-out">
+    <div class="price__container"><div class="price__regular"><span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span class="price-item price-item--regular">
+            $19.99 CAD
+          </span></div>
+      <div class="price__sale">
+          <span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span>
+            <s class="price-item price-item--regular">
+              
+                
+              
+            </s>
+          </span><span class="visually-hidden visually-hidden--inline">Sale price</span>
+        <span class="price-item price-item--sale price-item--last">
+          $19.99 CAD
+        </span>
+      </div>
+      <small class="unit-price caption hidden">
+        <span class="visually-hidden">Unit price</span>
+        <span class="price-item price-item--last">
+          <span></span>
+          <span aria-hidden="true">/</span>
+          <span class="visually-hidden">&nbsp;per&nbsp;</span>
+          <span>
+          </span>
+        </span>
+      </small>
+    </div></div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+            </li><li class="grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="" style="--animation-order: 4;">
+              
+
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-rating.css?v=179577762467860590411737484894" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-volume-pricing.css?v=111870094811454961941737484894" rel="stylesheet" type="text/css" media="all">
+
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-price.css?v=70172745017360139101737484894" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quick-order-list.css?v=129932180309343703061737484896" rel="stylesheet" type="text/css" media="all">
+  <link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/quantity-popover.css?v=129068967981937647381737484896" rel="stylesheet" type="text/css" media="all">
+<div class="card-wrapper product-card-wrapper underline-links-hover">
+    <div class="
+        card card--standard
+        
+        
+        
+      " style="--ratio-percent: 100%;">
+      <div class="card__inner color-scheme-2 gradient ratio">
+        <div class="card__media ">
+          <div class="media media--transparent"><svg class="placeholder-svg" preserveAspectRatio="xMidYMid slice" width="448" height="448" viewBox="0 0 448 448" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_894_1529)"><path d="M448 0H0v448h448V0Z" fill="#F2F2F2"></path><path d="m354.54 165.19-33.31-35.87a59.971 59.971 0 0 0-32.2-18.01l-20.99-4.2c-2.72-.49-5.45-.93-8.17-1.33l-.01.01v-.01c-1.29-.21-2.58-.31-3.88-.29-1.3.01-2.6.14-3.88.38l-7.25 1.36-7.08 1.33c-4.54.85-9.13 1.28-13.72 1.27-4.59 0-9.19-.42-13.72-1.27l-7.08-1.33-7.25-1.36c-1.28-.24-2.58-.37-3.88-.38-1.3-.02-2.6.08-3.88.29v.01l-.01-.01c-2.73.4-5.46.83-8.17 1.33l-20.99 4.2a59.971 59.971 0 0 0-32.2 18.01l-33.31 35.87c-3.03 3.26-2.81 8.37.48 11.36l32.37 29.43c3.16 2.87 8.02 2.76 11.04-.26l9.48-9.48c1.89-1.89 5.12-.55 5.12 2.12v136.76c0 4.42 3.58 8 8 8h128c4.42 0 8-3.58 8-8V198.36c0-2.67 3.23-4.01 5.12-2.12l9.48 9.48a7.994 7.994 0 0 0 11.04.26l32.37-29.43c3.29-2.99 3.51-8.1.48-11.36Zm-130.5-26.08h-.34.7H224.04Z" fill="#DD6A5A"></path><path d="m252.03 105.87-14.35 2.69a74.08 74.08 0 0 1-27.37 0l-14.35-2.69c-2.56-.48-5.17-.51-7.74-.09 1.36 18.63 16.85 33.32 35.78 33.32s34.41-14.69 35.78-33.32c-2.57-.42-5.18-.39-7.74.09h-.01Z" fill="#C03D37"></path><path d="m195.99 116.55 14.34 2.7c9.04 1.7 18.31 1.7 27.35 0l14.34-2.7c1.78-.33 3.58-.44 5.38-.33 1.27-3.27 2.09-6.77 2.35-10.43-2.56-.42-5.18-.39-7.73.09l-14.34 2.7c-9.04 1.7-18.31 1.7-27.35 0l-14.34-2.7c-2.55-.48-5.17-.51-7.73-.09.27 3.66 1.08 7.16 2.35 10.43 1.8-.1 3.61 0 5.38.33Z" fill="#CC5747"></path><path d="M232.38 119.11h-16.76a1.62 1.62 0 0 0-1.62 1.62v7.76c0 .895.725 1.62 1.62 1.62h16.76a1.62 1.62 0 0 0 1.62-1.62v-7.76a1.62 1.62 0 0 0-1.62-1.62Z" fill="#fff"></path><path d="M185.16 102.82c1.65-.29 3.18.86 3.45 2.52 2.73 17.09 17.53 30.16 35.39 30.16s32.66-13.06 35.39-30.16c.26-1.66 1.79-2.81 3.45-2.52l5.93 1.04c1.59.28 2.68 1.78 2.43 3.38-3.64 22.79-23.38 40.21-47.2 40.21-23.82 0-43.56-17.42-47.2-40.21-.25-1.6.84-3.1 2.43-3.38l5.93-1.04ZM95.82 162.74l-2.23 2.4c-3.03 3.26-2.81 8.37.48 11.36l32.37 29.43c3.16 2.87 8.02 2.76 11.04-.26l2.56-2.56-44.22-40.37Z" fill="#E8AF57"></path><path d="m354.541 165.19-33.31-35.87a59.971 59.971 0 0 0-32.2-18.01l-17.92-3.58c-.57 3.35-1.49 6.59-2.72 9.67l12.12 2.42a59.971 59.971 0 0 1 32.2 18.01l33.31 35.87c2.32 2.49 2.73 6.07 1.32 8.95l6.71-6.1c3.29-2.99 3.51-8.1.48-11.36h.01ZM293.9 202.51a74.154 74.154 0 0 0-10.11 51.02l.04.27c.53 3.19 1.18 6.58 1.84 10.38 1.52 8.8 2.26 17.72 2.26 26.65V302c0 14-9.37 26.26-22.87 29.95a89.888 89.888 0 0 1-42.54 1.17l-15.36-3.29a90.172 90.172 0 0 0-38.42.15l-16.73 3.73v1.41c0 4.42 3.58 8 8 8h128c4.42 0 8-3.58 8-8v-136l-2.1 3.4-.01-.01Z" fill="#E87E69"></path><path d="m352.26 162.74 2.23 2.4c3.03 3.26 2.81 8.37-.48 11.36l-32.37 29.43c-3.16 2.87-8.02 2.76-11.04-.26l-2.56-2.56 44.22-40.37Z" fill="#E8AF57"></path></g><defs><clipPath id="clip0_894_1529"><path fill="#fff" d="M0 0h448v448H0z"></path></clipPath></defs></svg>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading card__heading--placeholder h5">
+            <a role="link" aria-disabled="true" class="full-unstyled-link">
+              Example product title
+            </a>
+          </h3>
+          <div class="card-information">
+<div class="
+      price price--sold-out">
+    <div class="price__container"><div class="price__regular"><span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span class="price-item price-item--regular">
+            $19.99 CAD
+          </span></div>
+      <div class="price__sale">
+          <span class="visually-hidden visually-hidden--inline">Regular price</span>
+          <span>
+            <s class="price-item price-item--regular">
+              
+                
+              
+            </s>
+          </span><span class="visually-hidden visually-hidden--inline">Sale price</span>
+        <span class="price-item price-item--sale price-item--last">
+          $19.99 CAD
+        </span>
+      </div>
+      <small class="unit-price caption hidden">
+        <span class="visually-hidden">Unit price</span>
+        <span class="price-item price-item--last">
+          <span></span>
+          <span aria-hidden="true">/</span>
+          <span class="visually-hidden">&nbsp;per&nbsp;</span>
+          <span>
+          </span>
+        </span>
+      </small>
+    </div></div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+            </li></ul></slider-component></div>
+</div>
+
+
+</section>
+    </main>
+
+    <!-- BEGIN sections: footer-group -->
+<div id="shopify-section-sections--16997152489542__footer" class="shopify-section shopify-section-group-footer-group">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/section-footer.css?v=60318643098753476351737484896" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-newsletter.css?v=4727253280200485261737484894" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-list-menu.css?v=151968516119678728991737484894" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-list-payment.css?v=69253961410771838501737484894" rel="stylesheet" type="text/css" media="all">
+<link href="//medicalsupplycanada.com/cdn/shop/t/1/assets/component-list-social.css?v=35792976012981934991737484894" rel="stylesheet" type="text/css" media="all">
+<style data-shopify="">.footer {
+    margin-top: 0px;
+  }
+
+  .section-sections--16997152489542__footer-padding {
+    padding-top: 0px;
+    padding-bottom: 18px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .footer {
+      margin-top: 0px;
+    }
+
+    .section-sections--16997152489542__footer-padding {
+      padding-top: 0px;
+      padding-bottom: 24px;
+    }
+  }</style><footer class="footer color-scheme-1 gradient section-sections--16997152489542__footer-padding"><div class="footer__content-bottom scroll-trigger animate--slide-in scroll-trigger--offscreen" data-cascade="">
+    <div class="footer__content-bottom-wrapper page-width">
+      <div class="footer__column footer__localization isolate"></div>
+      <div class="footer__column footer__column--info"><div class="footer__payment">
+            <span class="visually-hidden">Payment methods</span>
+            <ul class="list list-payment" role="list"></ul>
+          </div></div>
+    </div>
+    <div class="footer__content-bottom-wrapper page-width">
+      <div class="footer__copyright caption">
+        <small class="copyright__content">© 2026, <a href="/" title="">Medical Supply Canada</a></small>
+        <small class="copyright__content"><a target="_blank" rel="nofollow" href="https://www.shopify.com?utm_campaign=poweredby&amp;utm_medium=shopify&amp;utm_source=onlinestore">Powered by Shopify</a></small><ul class="policies list-unstyled"><li>
+                  <small class="copyright__content"><a href="/policies/privacy-policy">Privacy policy</a></small>
+                </li><li>
+                  <small class="copyright__content"><a href="/policies/terms-of-service">Terms of service</a></small>
+                </li><li>
+                  <small class="copyright__content"><a href="/policies/refund-policy">Refund policy</a></small>
+                </li><li>
+                  <small class="copyright__content"><a href="/policies/shipping-policy">Shipping policy</a></small>
+                </li><li>
+                  <small class="copyright__content"><a href="/policies/contact-information">Contact information</a></small>
+                </li></ul></div>
+    </div>
+  </div>
+</footer>
+
+
+</div>
+<!-- END sections: footer-group -->
+
+    <ul hidden="">
+      <li id="a11y-refresh-page-message">Choosing a selection results in a full page refresh.</li>
+      <li id="a11y-new-window-message">Opens in a new window.</li>
+    </ul>
+
+    <script>
+      window.shopUrl = 'https://medicalsupplycanada.com';
+      window.routes = {
+        cart_add_url: '/cart/add',
+        cart_change_url: '/cart/change',
+        cart_update_url: '/cart/update',
+        cart_url: '/cart',
+        predictive_search_url: '/search/suggest',
+      };
+
+      window.cartStrings = {
+        error: `There was an error while updating your cart. Please try again.`,
+        quantityError: `You can only add [quantity] of this item to your cart.`,
+      };
+
+      window.variantStrings = {
+        addToCart: `Add to cart`,
+        soldOut: `Sold out`,
+        unavailable: `Unavailable`,
+        unavailable_with_option: `[value] - Unavailable`,
+      };
+
+      window.quickOrderListStrings = {
+        itemsAdded: `[quantity] items added`,
+        itemAdded: `[quantity] item added`,
+        itemsRemoved: `[quantity] items removed`,
+        itemRemoved: `[quantity] item removed`,
+        viewCart: `View cart`,
+        each: `[money]/ea`,
+        min_error: `This item has a minimum of [min]`,
+        max_error: `This item has a maximum of [max]`,
+        step_error: `You can only add this item in increments of [step]`,
+      };
+
+      window.accessibilityStrings = {
+        imageAvailable: `Image [index] is now available in gallery view`,
+        shareSuccess: `Link copied to clipboard`,
+        pauseSlideshow: `Pause slideshow`,
+        playSlideshow: `Play slideshow`,
+        recipientFormExpanded: `Gift card recipient form expanded`,
+        recipientFormCollapsed: `Gift card recipient form collapsed`,
+        countrySelectorSearchCount: `[count] countries/regions found`,
+      };
+    </script><script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/predictive-search.js?v=57209189334897115771737484896" defer="defer"></script><script src="//medicalsupplycanada.com/cdn/shop/t/1/assets/cart-drawer.js?v=169981311261118214701737484894" defer="defer"></script><style> img {border-radius: 25px; background-color: #fff; background: transparent; padding: 2px; box-shadow: 10px;} .banner__media.media {background: transparent;} </style>
+<script src="https://cdn.shopify.com/storefront/standard-actions.js" type="module" data-source-attribution="shopify.standard_actions"></script>
+<!-- BEGIN app block: shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b --><shopify-store store-domain="https://medicalsupplycanada.com" country="CA" language="en"></shopify-store><!-- END app block -->
+<!-- BEGIN app block: shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b --><shopify-chat view="chat" class="needsclick"></shopify-chat><!-- END app block -->
+
+
+<div tabindex="-1" aria-hidden="true" id="web-pixels-manager-sandbox-container" data-shopify-privacy="exclude" style="height: 0px !important; width: 0px !important; position: fixed !important; visibility: hidden !important; overflow: hidden !important; z-index: -100 !important; margin: 0px !important; padding: 0px !important; border: 0px !important;"><iframe tabindex="-1" aria-hidden="true" name="web-pixel-sandbox-CUSTOM-shopify-custom-pixel-LAX-997a76bdw6b2572e2pb4e93427m632f4b2a" src="https://medicalsupplycanada.com/web-pixels@997a76bdw6b2572e2pb4e93427m632f4b2a/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/" id="web-pixel-sandbox-CUSTOM-shopify-custom-pixel-LAX-997a76bdw6b2572e2pb4e93427m632f4b2a" sandbox="allow-scripts allow-forms" style="height: 0px !important; width: 0px !important; visibility: hidden !important;"></iframe></div><shop-cart-sync data-instance-id="f0b7e192-8a0d-4a14-8f77-ee0f97e0e8d4"></shop-cart-sync></body></html>
